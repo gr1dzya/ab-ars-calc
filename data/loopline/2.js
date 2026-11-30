@@ -262,9 +262,9 @@ lines['loopline']['2'] = [
                     LensesStr: "BYY-2D-GRW-34", LetterK: true, Krons: "MNMN", ColorLens: true, 
                     Routes: [
                         { PogashenieLights: "5-53-53-53-53-1", EnRou: true }, 
-                        { Switches: "KR2-", NextSignal: "*", Lights: "53", ARSCodes: "0004", EnRou: true },
-                        { Switches: "KR2-,KR4+,KR5+", NextSignal: "*", Lights: "53-53-53-53-53-53-53-53-42", PogashenieLights: "53-53-53-53-53-53-53-53-1", ARSCodes: "000444446", EnRou: true },
-                        { Switches: "KR2-,KR4-,KR5-", NextSignal: "*", Lights: "53-53-53-53-53-53-53-53-53-24", PogashenieLights: "53-53-53-53-53-53-53-53-53-1", ARSCodes: "0004444446", EnRou: true }
+                        { Switches: "KR2-", NextSignal: "*", Lights: "5-53", ARSCodes: "2004", EnRou: true },
+                        { Switches: "KR2-,KR4+,KR6+", NextSignal: "*", Lights: "5-53-53-53-53-53-53-53-42", PogashenieLights: "5-53-53-53-53-53-53-53-1", ARSCodes: "200444446", EnRou: true },
+                        { Switches: "KR2-,KR4-,KR5-", NextSignal: "*", Lights: "5-53-53-53-53-53-53-53-53-24", PogashenieLights: "5-53-53-53-53-53-53-53-53-1", ARSCodes: "2004444446", EnRou: true }
                     ] 
                 } 
             },
@@ -409,7 +409,7 @@ lines['loopline']['2'] = [
             { joint: '196',  name: '194', lenses: 'YY-GR', autostop: 1, guard: 35, service: 35,             y: '194в', g: 'NEXT_y', gmod: { Krons: "MM", LetterK: true } },
             { joint: '194в', name: '192', lenses: 'YY-GR', autostop: 1, guard: 80, service: 80, left: true, y: '192а', g: 'NEXT_y' },
             { joint: '192',  name: '190', lenses: 'YY-GR', autostop: 3, guard: 80, service: 80, left: true, y: '190а', g: 'NEXT_y' },
-            { joint: '190', name: 'МР-188', lenses: 'YYG-Rw', autostop: 3, guard: 80, service: 80, y: 'MR2FIX', g: 'NEXT_g', gmod: { Routes: [{},{ Lights: "4-42-42-42-42-42-13", ARSCodes: "247778", NextSignal: "*", Switches: "MR8-,MR6-" }] } },
+            { joint: '190', name: 'МР-188', lenses: 'YYG-Rw', autostop: 3, guard: 80, service: 80, y: 'MR2FIX', g: 'NEXT_g', gmod: { Routes: [{},{ Lights: "4-42-42-42-42-42-13", PogashenieLights: "0", ARSCodes: "247778", NextSignal: "*", Switches: "MR8-,MR6-" }] } },
             { joint: '6', name: 'МР-186', lenses: 'YBY-YGR-Zw', autostop: 3, guard: 80, left: true, g: '1186', 
                 gmod: { 
                     LensesStr: "YBY-M-YGR-XW", Krons: "MNLD", 

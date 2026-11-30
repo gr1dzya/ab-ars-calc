@@ -246,7 +246,7 @@ lines['loopline']['1'] = [
             { joint: '109а', name: '111', lenses: 'YY-GR', guard: 80, service: 80, autostop: 1,          y: '111б',yg: 'NEXT_y', g: 'NEXT_yg' }, 
             { joint: '111а', name: '113', lenses: 'YY-GR', guard: 70, service: 35, autostop: 3,shift: 15,y: '113', yg: 'NEXT_y' },  //, g: 'NEXT_yg'
             { joint: '111б', name: '115', lenses: 'YY-GR', guard: 60, service: 35, autostop: 3,          y: '115', yg: 'NEXT_y' },  //, g: 'NEXT_yg'
-            { joint: '113',  name: '117', lenses: 'YY-GR', guard: 60, service: 35, autostop: 1,          y: '117', yg: 'NEXT_y'},   //, g: 'NEXT_g' 
+            { joint: '113',  name: '117', lenses: 'YY-GR', guard: 60, service: 35, autostop: 1,          y: '117', yg: 'NEXT_y' },   //, g: 'NEXT_g' 
             { joint: '115',  name: '119', lenses: 'YY-GR', guard: 60, service: 35, autostop: 1,shift: 13,y: '119', yg: 'NEXT_yg' },  
             { joint: '117',  name: '121', lenses: 'YY-GR', guard: 60, autostop: 1, shift: 6,            yg:'121' },     
             { joint: '121', name: 'ПР-123М', lenses: 'X',  guard: 35, autostop: 3 },       
@@ -296,9 +296,37 @@ lines['loopline']['1'] = [
             { x: 2518 + 62.5 + 50 + 37.5 + 62.5, name: '145б', limit: 0 },
         ],
         signals: [  
-            { joint: '121',name: 'ПР-123М',lenses:  'WYG-RW',  guard: 35, service: 35, autostop: 3, g: '125', gmod: { Routes: [{ RouteName: "PR1-1" }, { RouteName: "PR1-V", Lights: "4-4-4-4-4-1", PogashenieLights: "0", ARSCodes: "222224", NextSignal: "*", Manual: true }, { RouteName: "PR1-3", Lights: "4-4-4-4-4-4-1", PogashenieLights: "0", ARSCodes: "2222224", NextSignal: "*", Manual: true }] } },       
-            { joint: '123а',name:'ПР-125М',lenses: 'BWY-GRW',  guard: 80, service: 80, autostop: 3, noRY: true, y: '125', g: 'NEXT_y', gmod: { LensesStr: "BWY-M-GRW", Krons: "LD", LetterK: true, Routes: [{ RouteName: "PR1-1", PogashenieLights: "5-5-5-1", PogashenieARS: "2227", Switches: "PR1+,PKD6+" }, { Switches: "PR1-", Lights: "5", ARSCodes: "2" }, { Switches: "PKD6-", Lights: "5", ARSCodes: "2" }, { RouteName: "PR1-V", Lights: "5-5-5-2", Switches: "PR1+", NextSignal: "*", PogashenieLights: "5-5-5-1", ARSCodes: "2224", EnRou: true, PRou: "V", Manual: true }, { RouteName: "PR1-3", Lights: "5-5-5-5-2", Switches: "PR1+,PR3-", NextSignal: "*", PogashenieLights: "5-5-5-5-1", ARSCodes: "22224", EnRou: true, PRou: "3", Manual: true }] } },       
-            { joint: '125', name: 'ПР-127',lenses:'YWY-YGR-BW',guard: 80, service: 80, autostop: 1, y: '127а', g: 'NEXT_y', gmod: { LensesStr: "YWY-M-XGR-BW", Krons: "LNLD", ColorLens: true, Routes: [{ RouteName: "PR1-1", PogashenieLights: "6-7", Switches: "PR3+" }, { Switches: "PR3-", Lights: "6", ARSCodes: "2" }, { RouteName: "PR1-V", Lights: "6-63", NextSignal: "*", ARSCodes: "24", Manual: true }, { RouteName: "PR1-3", Lights: "6-6-2", Switches: "PR3-", NextSignal: "PRFIX7", PogashenieLights: "6-6-7", ARSCodes: "224", PRou: "P", Manual: true }] } },     
+            { joint: '121',name: 'ПР-123М',lenses:  'WYG-RW',  guard: 35, service: 35, autostop: 3, g: '125', 
+                gmod: { 
+                    Routes: [
+                        { RouteName: "PR1-1" }, 
+                        { RouteName: "PR1-V", Lights: "42-42-42-42-42-1", PogashenieLights: "0", ARSCodes: "004", NextSignal: "*", Manual: true },
+                        { RouteName: "PR1-3", Lights: "42-42-42-42-42-42-1", PogashenieLights: "0", ARSCodes: "004", NextSignal: "*", Manual: true }
+                    ] 
+                } 
+            },       
+            { joint: '123а',name:'ПР-125М',lenses: 'BWY-GRW',  guard: 80, service: 80, autostop: 3, noRY: true, y: '125', g: 'NEXT_y', 
+                gmod: { 
+                    LensesStr: "BWY-M-GRW", Krons: "LD", LetterK: true, 
+                    Routes: [
+                        { RouteName: "PR1-1", PogashenieLights: "5-5-5-1", PogashenieARS: "2227", Switches: "PR1+,PKD6+" }, 
+                        { Switches: "PR1-", Lights: "5", ARSCodes: "2" }, { Switches: "PKD6-", Lights: "5", ARSCodes: "2" }, 
+                        { RouteName: "PR1-V", Lights: "5-5-5-2", Switches: "PR1+", NextSignal: "*", PogashenieLights: "5-5-5-1", ARSCodes: "2224", EnRou: true, PRou: "V", Manual: true }, 
+                        { RouteName: "PR1-3", Lights: "5-5-5-5-2", Switches: "PR1+,PR3-", NextSignal: "*", PogashenieLights: "5-5-5-5-1", ARSCodes: "22224", EnRou: true, PRou: "3", Manual: true }
+                    ] 
+                } 
+            },       
+            { joint: '125', name: 'ПР-127',lenses:'YWY-YGR-BW',guard: 80, service: 80, autostop: 1, y: '127а', g: 'NEXT_y', 
+                gmod: { 
+                    LensesStr: "YWY-M-XGR-BW", Krons: "LNLD", ColorLens: true, 
+                    Routes: [
+                        { RouteName: "PR1-1", PogashenieLights: "6-7", Switches: "PR3+" }, 
+                        { Switches: "PR3-", Lights: "6", ARSCodes: "2" }, 
+                        { RouteName: "PR1-V", Lights: "6-63", NextSignal: "*", ARSCodes: "24", Manual: true }, 
+                        { RouteName: "PR1-3", Lights: "6-6-2", Switches: "PR3-", NextSignal: "PRFIX7", PogashenieLights: "6-6-7", ARSCodes: "224", PRou: "P", Manual: true }
+                    ] 
+                } 
+            },     
             { joint: '127а', name: '131',  lenses:  'YY-GR',   guard: 80, service: 80, autostop: 3, y: '131а', g: 'NEXT_y' },       
             { joint: '131а', name: '133',  lenses:  'YY-GR',   guard: 80, service: 80, autostop: 3, y: '133в',yg: 'NEXT_y', g: 'NEXT_yg' },          
             { joint: '133б', name: '135',  lenses:  'YY-GR',   guard: 80, service: 35, autostop: 3, left: true, shift: 10,y: '135', yg: 'NEXT_y', g: 'NEXT_yg' },          
