@@ -1,15 +1,15 @@
  --local R50_MODE = false
 --local RAYS = false
 local NEW_ERA = true
-local pogashenie = false
+local pogashenie = true
 local TwoToSix = false
-local DneprPogash = false
-local sigType = 7
+local DneprPogash = fatruelse
+local sigType = 6
 local PogashenieCommand = 'suka'
 
 local angle_mirror = Angle(0, 180, 0)
 
-local surface = true
+local surface = false
 local SOKOLKA = false
 
 local sokolka_st = {
@@ -198,8 +198,7 @@ local function placeSignal(position, angles, options)
     end
 
     if surface then 
-        ent.Routes[1].PogashenieARS = '1' 
-        ent.Params.PogashenieCommand = PogashenieCommand
+        ent.Routes[1].RezabARS = '1'
     end
     
     if NEW_ERA and not options.noPogashenie and (not options.ARSOnly or DneprPogash) and pogashenie then
@@ -357,10 +356,12 @@ importSignalData("sokolka_TP3.json", 7, true)]]
 
 
 
---importSignalData("signals-imagine-1.json", 9, true)
- --importSignalData("signals-imagine-2.json", 1, true)
- --importSignalData("signals-imagine-1_additional.json", 9, false)
- --importSignalData("signals-imagine-2_additional.json", 1, false)
+--[[importSignalData("signals-imagine-1.json", 9, true)
+importSignalData("signals-imagine-2.json", 1, true)
+importSignalData("IMAGINE_ME3.json", 3, true)
+importSignalData("IMAGINE_ME4.json", 2, true)
+importSignalData("signals-imagine-1_additional.json", 9, false)
+importSignalData("signals-imagine-2_additional.json", 1, false)]]
 
 --[[importSignalData("signals-loopline-1.json", 1, true)
 importSignalData("loopline_ADD1.json", 1, false)
@@ -389,10 +390,10 @@ importSignalData("signals-loopline-3.json", 8, false)]]
 --             importSignalData("Redux_ML4.json", 10, false)
 
 
-importSignalData("signals-surface-1.json", 7, true)
-importSignalData("signals-surface-2.json", 8, true)
-importSignalData("signals-surface-1_additional.json", 7, false)
-importSignalData("signals-surface-2_additional.json", 8, false)
+--[[importSignalData("signals-surface-1.json", 1, true)
+importSignalData("signals-surface-2.json", 2, true)
+importSignalData("signals-surface-1_additional.json", 1, false)
+importSignalData("signals-surface-2_additional.json", 2, false)]]
 
 
 --importSignalData("signals-samara-1.json", 1, true)
@@ -400,7 +401,8 @@ importSignalData("signals-surface-2_additional.json", 8, false)
 --importSignalData("SAMARA_1ADD.json", 1, false)
 --importSignalData("SAMARA_2ADD.json", 2, false)
 
- --    importSignalData("signals-kalina-1.json", 1, true)
+-- importSignalData("signals-kalina-1.json", 1, true)
 
---importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
---importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
+importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
+importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
+importSignalData("malina_FN3.json", 7, true)
