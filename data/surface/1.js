@@ -36,7 +36,7 @@ lines['surface']['1'] = [
             { x: 1187.5 - 50 - 37.5 - 62.5 - 62.5 - 62.5, name: '1872', limit: 60 },
             { x: 1187.5 - 50 - 37.5 - 62.5 - 62.5, name: '1874', limit: 60 },
             { x: 1187.5 - 50 - 37.5 - 62.5, name: '1876', limit: 60, later: { 60: -1 } },
-            { x: 1187.5 - 75, name: '1878', limit: 60, gmod: { RouteNumber: "2" } },
+            { x: 1187.5 - 75, name: '1878', limit: 60, gmod: { RouteNumber: "2", Routes: [{},{ ARSCodes: "4", RezabARS: "1", Switches: "KU2-" }] } },
             { x: 1187.5 - 12.5, name: '1880', limit: 60 },
             { x: 1187.5 + 50, name: '72', limit: 40 },
             { x: 1187.5 + 50 + 75, name: '74', limit: 0 },
@@ -59,13 +59,16 @@ lines['surface']['1'] = [
                     ] 
                 } 
             },
-            { joint: '1876', name: 'КЦ-1816', lenses: 'BWYG-M-YRW', autostop: 1, noRY: true, guard: 60, y: '72', g: '74', 
+            { joint: '1876', name: 'КЦ-1816', lenses: 'BWYG-YRW', autostop: 1, noRY: true, guard: 60, y: '72', g: '74', 
                 gmod: { 
-                    Pole: 3, SignalType: 8, Street: true, ColorLens: true, Krons: "LOL", 
+                    Pole: 3, SignalType: 8, Street: true, ColorLens: true, Krons: "LOL", LensesStr: "BWYG-M-YRW",
                     Routes: [
-                        { Switches: "KU2+,KU3+", RouteName: "KC2-2", Lights: "6-6-6-6-6-3-4" }, 
-                        { Switches: "KU2-,KU3-,KU1+,KU5+", NextSignal: "KUFIX3", Manual: true, RouteName: "KC2-1", Lights: "6-6-6-6-2" }, 
-                        { Switches: "KU2-,KU3-,KU1-,KU5-", Manual: true, NextSignal: "KUFIX3", RouteName: "KC2-3", Lights: "6-6-6-6-35" }
+                        { Switches: "KU2+,KU3+", RouteName: "KC2-2" }, //, Lights: "6-6-6-6-6-3-4"
+                        { Switches: "KU2-", Lights: "6", ARSCodes: "2", RezabARS: "1" }, 
+                        { Switches: "KU2-,KU3-,KU1+,KU5+", NextSignal: "*", Lights: "6", ARSCodes: "2", RezabARS: "1", EnRou: true, PRou: "1" }, 
+                        { Switches: "KU2-,KU3-,KU1-,KU5-", NextSignal: "*", Lights: "6", ARSCodes: "2", RezabARS: "1", EnRou: true, PRou: "3" },
+                        { RouteName: "KC2-1", Switches: "KU2-,KU3-,KU1+,KU5+", NextSignal: "KUFIX3", Manual: true, Lights: "6-6-6-6-2", ARSCodes: "2224", RezabARS: "1" }, 
+                        { RouteName: "KC2-3", Switches: "KU2-,KU3-,KU1-,KU5-", Manual: true, NextSignal: "KUFIX3", Lights: "6-6-6-6-35", ARSCodes: "2224", RezabARS: "1" }
                     ] 
                 } 
             },
@@ -198,8 +201,8 @@ lines['surface']['1'] = [
             { x: 916 - 62.5 - 62.5 - 62.5 - 62.5, name: '108в', limit: 60 },
             { x: 916 - 62.5 - 62.5 - 62.5, name: '110', limit: 60 },
             { x: 916 - 62.5 - 62.5, name: '112', limit: 60 },
-            { x: 916 - 50, name: '114', limit: 60 },
-            { x: 916, name: '116', limit: 60, gmod: {Left: true} },
+            { x: 916 - 50, name: '114', limit: 60, gmod: { Routes: [{}, { Switches: "KB2-", NextSignal: "*", ARSCodes: "0004", RezabARS: "1" }] } },
+            { x: 916, name: '116', limit: 60, gmod: { Left: true, Routes: [{}, { Switches: "KB2-", NextSignal: "*", ARSCodes: "0004", RezabARS: "1" }] } },
             { x: 916 + 62.5, name: '118', limit: 40 },
             { x: 916 + 62.5 + 75, name: '120', limit: 0 },
             { x: 916 + 62.5 + 75 + 325, name: '120а', limit: 0 },
@@ -220,10 +223,11 @@ lines['surface']['1'] = [
                     name: 'AD', Letter: "D", OnPoleZ: 25, 
                     DTM: true, Pole: 3, LensesStr: "WY-RY-M-W", 
                     Routes: [ 
-                        { NextSignal: " ", EnRou: true, PRou: "1", Switches: "KB1-,KB2-,KB3+" }, 
-                        { NextSignal: "", EnRou: true, PRou: "3", Switches: "KB1-,KB2-,KB3-", Lights: "3" }, 
-                        { RouteName: "AD-1", NextSignal: "AFIX5", Manual: true, Switches: "KB1-,KB2-,KB3+", ARSCodes: "1", Lights: "3-3-3-3-3-24" }, 
-                        { RouteName: "AD-3", NextSignal: "AFIX5", Manual: true, Switches: "KB1-,KB2-,KB3-", ARSCodes: "1", Lights: "3-3-3-3-3-1" }
+                        { NextSignal: " ", ARSCodes: "2", RezabARS: "1" }, 
+                        { NextSignal: "", EnRou: true, PRou: "1", Switches: "KB1-,KB2-,KB3+", ARSCodes: "2", RezabARS: "1" }, 
+                        { NextSignal: "", EnRou: true, PRou: "3", Switches: "KB1-,KB2-,KB3-", Lights: "3", ARSCodes: "2", RezabARS: "1" }, 
+                        { RouteName: "AD-1", NextSignal: "AFIX5", Manual: true, Switches: "KB1-,KB2-,KB3+", ARSCodes: "1", Lights: "3-3-3-3-3-24", ARSCodes: "222224", RezabARS: "1" }, 
+                        { RouteName: "AD-3", NextSignal: "AFIX5", Manual: true, Switches: "KB1-,KB2-,KB3-", ARSCodes: "1", Lights: "3-3-3-3-1", ARSCodes: "22224", RezabARS: "1" }
                     ] 
                 } 
             },   

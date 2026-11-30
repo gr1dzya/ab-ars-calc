@@ -107,7 +107,7 @@ lines['surface']['2'] = [
         joints: [
             { x: -0.5, name: '125', limit: 0 },
             { x: 62, name: '123', limit: 40 },
-            { x: 62 + 50, name: '123а', limit: 40, gmod: { Routes: [{Switches: "KB3+"}, {Switches: "KB3-", NextSignal: "AFIX4"}] }},
+            { x: 62 + 50, name: '123а', limit: 40, gmod: { Routes: [{ Switches: "KB3+" }, { Switches: "KB3-", NextSignal: "AFIX4", ARSCodes: "4", RezabARS: "1" }] }},
             { x: 62 + 50 + 37.5, name: '121', limit: 40, gmod: { RouteNumber: "1" }},
             { x: 62 + 50 + 37.5 + 87.5, name: '121а', limit: 40 },
             { x: 887 - 62.5 - 62.5 - 62.5 - 75 - 62.5 - 62.5, name: '119', limit: 60 },
@@ -123,7 +123,17 @@ lines['surface']['2'] = [
             { x: 887 + 62.5 + 87.5 + 325, name: '105', limit: 0 },
         ],
         signals: [
-            { joint: '123',  name: 'А121',lenses: 'WG-RY-w', autostop: 3, noRY: true, guard: 35, yg: '121а', gmod: { Pole: 3, LensesStr: "WY-RY-M-W", OnPoleZ: 10, Routes: [{RouteName: "A1-1", Switches: "KB1+,KB3+"}, { NextSignal: "", Switches: "KB1+,KB3-", EnRou: true, PRou: "3", ARSCodes: "1", Lights: "3" }, { RouteName: "A1-3", NextSignal: "*", Manual: true, Switches: "KB1+,KB3-", ARSCodes: "1", Lights: "3-3-3-1" }, {RouteName: "A1P", Manual: true, NextSignal: "MFIX2", Switches: "KB1+,KB3-", Lights: "3"}] } },
+            { joint: '123',  name: 'А121',lenses: 'WG-RY-w', autostop: 3, noRY: true, guard: 35, yg: '121а', 
+                gmod: { 
+                    Pole: 3, LensesStr: "WY-RY-M-W", OnPoleZ: 10, 
+                    Routes: [
+                        {RouteName: "A1-1", Switches: "KB1+,KB3+"}, 
+                        { NextSignal: "", Switches: "KB1+,KB3-", EnRou: true, PRou: "3", ARSCodes: "2", RezabARS: "1", Lights: "3" }, 
+                        { RouteName: "A1-3", NextSignal: "*", Manual: true, Switches: "KB1+,KB3-", ARSCodes: "2224", RezabARS: "1", Lights: "3-3-3-1" }, 
+                        {RouteName: "A1P", Manual: true, NextSignal: "MFIX2", Switches: "KB1+,KB3-", ARSCodes: "24", Lights: "3", RezabARS: "1" }
+                    ] 
+                } 
+            },
             { joint: '121а', name: '119', lenses:   'YGR',   autostop: 3, noRY: true, guard: 60, y: '119б',yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 3 } },
             { joint: '119',  name: '117', lenses:   'YRG',   autostop: 3, noRY: true, guard: 59, y: '117', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1 } },
             { joint: '119а', name: '115', lenses:   'YRG',   autostop: 3, noRY: true, guard: 60, y: '115', yg: 'NEXT_y', g: 'NEXT_yg' },
@@ -258,7 +268,7 @@ lines['surface']['2'] = [
             { x: 10.5, name: '79', limit: 0 },
             //{ x: 10.5 + 50, name: 'KUFIX4', limit: 60 }, // apr
             { x: 10.5 + 50, name: '1811', limit: 60 }, //, gmod: { DTM: true, Routes: [{Switches: "KU3+"}, {Switches: "KU3-", NextSignal: "KUFIX4" }] }
-            { x: 10.5 + 50 + 75, name: '1813', limit: 60, gmod: { Routes: [{}, {Switches: "KU1-", ARSCodes: "4", RezabARS: "1" }, {Switches: "KU3-", ARSCodes: "4", RezabARS: "1" }] } },
+            { x: 10.5 + 50 + 75, name: '1813', limit: 60, gmod: { Routes: [{}, {Switches: "KU1-", ARSCodes: "4", RezabARS: "1", NextSignal: "*" }, {Switches: "KU3-", ARSCodes: "4", RezabARS: "1" }] } },
             { x: 10.5 + 50 + 75 + 100, name: '1815', limit: 60 },
             { x: 10.5 + 50 + 75 + 100 + 112.5, name: '1817', limit: 60 },
             //{ x: 10.5 + 50 + 75 + 100 + 112.5 + 125, name: '1819', limit: 60 },
@@ -292,7 +302,17 @@ lines['surface']['2'] = [
             { x: 1223 + 50 + 50 + 50 + 75, name: '1921', limit: 0 },
         ],
         signals: [
-            { joint: '1811', name:  'КЦ181',  lenses: 'BWYR-GWM', autostop: 3, noRY: true, guard: 60, y: '1863', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 3, SignalType: 8, Street: true, ColorLens: true, Routes: [{ Switches: "KU3+,KU1+,KU2+,KU5+", RouteName: "KC1-1" }, { Switches: "KU3-,KU1+,KU2-,KU5+",  RouteName: "KC1-2", NextSignal: "*", Manual: true, EnRou: true, PRou: "1", Lights: "4-4-4-4-2"}, { Switches: "KU3+,KU1+,KU2+,KU5+",  RouteName: "KC1-G", NextSignal: "*", Manual: true, EnRou: true, PRou: "G", Lights: "4-4-4-4-2"}, { Switches: "KU3+,KU1+,KU2+,KU5+",  RouteName: "KC1P", NextSignal: "MFIX2", Manual: true, Lights: "4"} ] } },
+            { joint: '1811', name:  'КЦ181',  lenses: 'BWYR-GWM', autostop: 3, noRY: true, guard: 60, y: '1863', yg: 'NEXT_y', g: 'NEXT_yg', 
+                gmod: { 
+                    Pole: 3, SignalType: 8, Street: true, ColorLens: true, 
+                    Routes: [
+                        { Switches: "KU3+,KU1+,KU2+,KU5+", RouteName: "KC1-1" }, 
+                        { Switches: "KU3-,KU1+,KU2-,KU5+",  RouteName: "KC1-2", NextSignal: "KUFIX4", Manual: true, EnRou: true, PRou: "1", Lights: "4-4-4-2", ARSCodes: "2224", RezabARS: "1" }, 
+                        { Switches: "KU3+,KU1+,KU2+,KU5+",  RouteName: "KC1-G", NextSignal: "*", Manual: true, EnRou: true, PRou: "G", Lights: "4-4-4-4-4-2", ARSCodes: "222224", RezabARS: "1" }, 
+                        { Switches: "KU3+,KU1+,KU2+,KU5+",  RouteName: "KC1P", NextSignal: "MFIX2", Manual: true, Lights: "4", ARSCodes: "24", RezabARS: "1" } 
+                    ] 
+                } 
+            },
             { joint: '1817', name:   '183',   lenses:  'YRG',  autostop: 3, noRY: true, guard: 60, y: '1867', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 3, SignalType: 8, Street: true } },
             { joint: '1865', name:   '185',   lenses:  'YRG',  autostop: 3, noRY: true, guard: 60, y: '1869', yg: 'NEXT_y', g: 'SECOND_yg', gmod: { Pole: 3, SignalType: 8, Street: true } },
             { joint: '1867', name: 'AK-187',  lenses: 'YRGW',  autostop: 3, noRY: true, guard: 60, y: '1875', yg: 'NEXT_y', g: 'NEXT_g', shift: 20, gmod: { Pole: 3, SignalType: 8, Street: true } },
