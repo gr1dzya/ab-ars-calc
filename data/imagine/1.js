@@ -3,7 +3,7 @@ lines['imagine'] = lines['imagine'] || {};
 lines['imagine']['1'] = [
     {
         name: 'Касторская',
-        arsDrawBreakpoint: 4,
+        arsDrawBreakpoint: 8,
         arsAllSteps: false,
         tStay: 25,
         K: 1.5,
@@ -39,7 +39,7 @@ lines['imagine']['1'] = [
             { x: 1225 + 25 + 25 + 25 + 25 + 25 + 100, name: '227а', limit: 0 },
         ],
         signals: [
-            { joint: '209', name: 'АС-211', lenses: 'BWYZ-GRwMM', noRY: true, guard: 35, autostop: 3, y: '211б', g: 'NEXT_y', 
+            { joint: '209', name: 'АС-211', lenses: 'BWYZ-GRwMM', noRY: true, guard: 35, autostop: 3, y: '211б', yg: 'NEXT_y', g: 'NEXT_yg', 
                     gmod: { 
                         Pole: 3, ColorLens: true, OW: "[8 0 10]", Krons: "LL", SignalType: 8, 
                         Routes: [
@@ -49,7 +49,7 @@ lines['imagine']['1'] = [
                         ] 
                     } 
             },
-            { joint: '211а', name: 'АС-213', lenses: 'BYY-YGR-w', guard: 60, autostop: 3, y: '213а', yg: 'NEXT_y', g: 'NEXT_yg', 
+            { joint: '211а', name: 'АС-213', lenses: 'BYY-YGR-w', guard: 60, autostop: 3, service: 35, y: '213а', yg: 'NEXT_y', g: 'NEXT_yg', 
                     gmod: { LetterK: true, SignalType: 7, ColorLens: true, 
                         Routes: [
                             { Switches: "D4+", PogashenieLights: "6-6-6-6-6-6-1" }, 
@@ -58,7 +58,7 @@ lines['imagine']['1'] = [
                         ] 
                     } 
             },
-            { joint: '213', name: 'АС-215', lenses: 'BYY-GR-w', guard: 60, autostop: 3, y: '215а', yg: 'NEXT_y', g: 'NEXT_yg', 
+            { joint: '213', name: 'АС-215', lenses: 'BYY-GR-w', guard: 60, autostop: 3, service: 25, y: '215а', yg: 'NEXT_y', g: 'NEXT_yg', 
                     gmod: { 
                         Pole: 3, SignalType: 7, ColorLens: true, 
                         Routes: [
@@ -68,16 +68,16 @@ lines['imagine']['1'] = [
                     }
             },
             //{ joint: '211б', name: '1215', lenses: 'YY-GR', left: true, guard: 60, autostop: 3, y: '215д', yg: 'NEXT_y', g: 'NEXT_yg', shift: 2 },, 
-            { joint: '213а', name: '217', lenses: 'YY-GR', left: true, guard: 65, autostop: 3, y: '217', yg: 'NEXT_y', g: 'SECOND_yg', gmod: {LetterK: true} },
-            { joint: '215', name: 'МЕ-219', lenses: 'YYG-Rw', left: true, guard: 60, service: 25, autostop: 3, y: '219', yg: 'NEXT_y', g: 'NEXT_g', gmod: {OW: "[-5 0 0]"} },
+            { joint: '213а', name: '217', lenses: 'YY-GR', left: true, guard: 65, autostop: 3, service: 25, y: '217', yg: 'NEXT_y', g: 'SECOND_yg', gmod: {LetterK: true} },
+            { joint: '215',  name: 'МЕ-219', lenses: 'YYG-Rw', left: true, guard: 60, service: 25, autostop: 3, y: '219', yg: 'NEXT_y', g: 'NEXT_g', gmod: {OW: "[-5 0 0]"} },
             { joint: '215а', name: 'МЕ-221', lenses: 'YYG-Rw', left: true, guard: 60, service: 25, autostop: 1, y: '221', yg: 'NEXT_y', g: 'NEXT_g', shift: 20, gmod: {LetterK: true} },
-            { joint: '217', name: 'МЕ-223', lenses: 'YYG-Rw', guard: 60, service: 25, autostop: 1, y: '223', g: 'NEXT_g', shift: 18, gmod: {LetterK: true} },
-            { joint: '219', name: 'МЕ-225', lenses: 'BYG-Rw', guard: 60, autostop: 1, g: '225', shift: 20, 
+            { joint: '217',  name: 'МЕ-223', lenses: 'YYG-Rw', guard: 60, service: 25, autostop: 1, y: '223', g: 'NEXT_g', shift: 18, gmod: {LetterK: true} },
+            { joint: '219',  name: 'МЕ-225', lenses: 'BYG-Rw', guard: 60, autostop: 1, g: '225', shift: 20, 
                     gmod: { 
                         Led: true, ColorLens: true, 
                         Routes: [
-                            { Switches: "PM1+", RouteName: "ME1-1", PogashenieLights: "4-1" }, 
-                            { Switches: "PM1-", Lights: "4", ARSCodes: "2" }
+                            { Switches: "ME1+", RouteName: "ME1-1", PogashenieLights: "4-1" }, 
+                            { Switches: "ME1-", Lights: "4", ARSCodes: "2" }
                         ] 
                     } 
             },
@@ -106,8 +106,8 @@ lines['imagine']['1'] = [
             1919: 'T',
         },
         joints: [
-            { x: 17 + 25, name: '221', limit: 0, gmod: {Kanava: true} },
-            { x: 17 + 25 + 37.5, name: '223', limit: 60 },
+            { x: 17 + 25, name: '223', limit: 0, gmod: {Kanava: true} },
+            { x: 17 + 25 + 37.5, name: '225', limit: 60 },
             { x: 17 + 25 + 25 + 25 + 25 + 25 + 12.5, name: '227', limit: 60 },
             { x: 17 + 25 + 25 + 25 + 25 + 25 + 100, name: '227а', limit: 60 },
             { x: 17 + 25 + 25 + 25 + 25 + 25 + 87.5 + 62.5 + 200, name: '227б', limit: 80 },
@@ -126,7 +126,7 @@ lines['imagine']['1'] = [
             { x: 2042 + 12.5 + 62.5 + 50 + 100 + 12.5, name: '245б', limit: 0 },
         ],
         signals: [
-            { joint: '223', name: '227M', lenses: 'ZY-GR', left: true, guard: 35, autostop: 3, g: '227б'},// gmod: { Led: true, Letter: "227M", Routes: [{}, { Manual: true, NextSignal: "GERMFIX1", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
+            { joint: '225', name: '227M', lenses: 'ZY-GR', left: true, guard: 35, autostop: 3, g: '227б'},// gmod: { Led: true, Letter: "227M", Routes: [{}, { Manual: true, NextSignal: "GERMFIX1", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
             { joint: '227б', name: '229', lenses: 'YY-GR', guard: 80, autostop: 3, y: '229', g: 'NEXT_y' },
             { joint: '229', name: '231', lenses: 'YY-GR', left: true, guard: 80, autostop: 3, y: '231', g: 'NEXT_g' },
             { joint: '231', name: '233M', lenses: 'ZY-GR', guard: 80, autostop: 3, g: '233а'},// gmod: { Letter: "233M", Routes: [{}, { Manual: true, NextSignal: "GERMFIX1", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
@@ -174,7 +174,7 @@ lines['imagine']['1'] = [
             { x: 1512 + 75 + 50 + 12.5 + 62.5 + 75, name: '259б', limit: 0 },
         ],
         signals: [
-            { joint: '243', name: '245M', lenses: 'ZY-GR', left: true, guard: 35, autostop: 3, g: '245в'},// gmod: { Letter: "245M", Routes: [{}, { Manual: true, NextSignal: "GERMFIX1", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
+            { joint: '243', name: '245M', lenses: 'ZY-GR', left: true, guard: 35, autostop: 3, g: '245в', gmod: { LetterK: true } },// gmod: { Letter: "245M", Routes: [{}, { Manual: true, NextSignal: "GERMFIX1", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
             { joint: '245в', name: '247M', lenses: 'ZY-GR', guard: 60, autostop: 3, g: '247в' },// gmod: { Letter: "247M", Routes: [{}, { Manual: true, NextSignal: "", RouteName: "Germ", Lights: "4", ARSCodes: "0" }] } },
             { joint: '247а', name: '249', lenses: 'YY-GR', left: true, guard: 80, gmod: { OW: "[-7 0 0]", Krons: "LL" }, autostop: 3, y: '249', yg: 'NEXT_y', g: 'NEXT_yg' },
             { joint: '247б', name: '251', lenses: 'YY-GR', guard: 80, autostop: 1, gmod: { OW: "[-7 0 0]", Krons: "MM" }, y: '251', yg: 'NEXT_y', g: 'NEXT_yg' },
@@ -316,7 +316,7 @@ lines['imagine']['1'] = [
             { x: 2585 - 75, name: '309', limit: 60, gmod: { Routes: [{ ARSCodes: "0046" }]} },
             { x: 2585, name: '311', limit: 40, gmod: {Kanava: true, Routes: [{ ARSCodes: "006" }]} },
             { x: 2585 + 62.5, name: '313', limit: 40, gmod: { Routes: [{ ARSCodes: "004" }]}  },
-            { x: 2585 + 62.5 + 62.5, name: '315', limit: 40, gmod: {Routes: [{ NextSignal: "", Switches: "PR5-", ARSCodes: "0" }, {NextSignal: "*", Switches: "PR5+,PR3+,PR1+,PR2+", ARSCodes: "0004" }, {NextSignal: "TC06", Switches: "PR5+,PR3-,PR2-", ARSCodes: "0004"}]} },
+            { x: 2585 + 62.5 + 62.5, name: '315', limit: 40, gmod: {RouteNumber: "1", Routes: [{ NextSignal: " ", Switches: "PR5-", ARSCodes: "2" }, {NextSignal: "*", Switches: "PR5+,PR3+,PR1+,PR2+", ARSCodes: "0004" }, {NextSignal: "TC06", Switches: "PR5+,PR3-,PR2-", ARSCodes: "0004"}]} },
             { x: 2585 + 62.5 + 150, name: '317', limit: 40, gmod: {DTM: true} },
             // x: 2585 + 62.5 + 50 + 100, name: '315а', limit: 40 },
             // x: 2585 + 62.5 + 50 + 100 + 87.5, name: '315б', limit: 40 },
@@ -342,38 +342,30 @@ lines['imagine']['1'] = [
            { joint: '305', name: '309', lenses: 'YY-GR', guard: 60, autostop: 1, y: '309', yg: 'NEXT_y', g: 'NEXT_g', gmod: { OW: "[-3 0 0]" } },
            { joint: '307', name: '311', lenses: 'YY-GR', guard: 60, autostop: 1, y: '311', g: 'NEXT_yg', shift: 18 },
            { joint: '309', name: '313', lenses: 'YY-GR', guard: 60, autostop: 1, yg: '313', shift: 14 },
-           { joint: '313', name: 'ПИ315', lenses: 'YW-Rw-M', guard: 35, left: true, autostop: 1, ry: '315', 
+           { joint: '313', name: 'ПИ315', lenses: 'YW-Rw-M', guard: 35, left: true, autostop: 3, 
                 gmod: { 
-                    Krons: "LLN", ColorLens: true, 
+                    Krons: "LLN", ColorLens: true, LetterK: true,
                     Routes: [
-                        {}, 
                         { 
-                            RouteName: "pi1-1", NextSignal: "*", Switches: "PR5+,PR3+,PR1+,PR2+", 
-                            Lights: "3-3-3-3-2", ARSCodes: "22224", RezabCommand: "suka", PogashenieLights: "0",  
-                            PRou: "1", EnRou: true, AutostopOffSignals: "PI3"
-                        }, 
-                        { 
-                            RouteName: "pi1-2", NextSignal: "*", Switches: "PR5+,PR3-,PR2-", 
-                            Lights: "3-3-3-3-2", ARSCodes: "22224", RezabCommand: "suka", PogashenieLights: "0",
-                            PRou: "2", EnRou: true, AutostopOffSignals: "PI4"
+                            Lights: "3-31-31-31-2", ARSCodes: "24", PogashenieLights: "0", EnRou: true
                         }
                     ] 
                 } 
             },
            { joint: '315', name: 'ПИ317', lenses: 'BW-Rw', autostop: 1, 
                 gmod: { 
-                    ColorLens: true, noPogashenie: 0, 
+                    ColorLens: true, 
                     Routes: [
-                        {}, 
+                        { noPogashenie: 0 }, 
                         { 
-                            NextSignal: "*", Switches: "PR5+,PR3+,PR1+,PR2+", 
+                            RouteName: "pi1-1", NextSignal: "*", Switches: "PR5+,PR3+,PR1+,PR2+", 
                             Lights: "3-3-3-2", ARSCodes: "2224", 
-                            RezabCommand: "suka", RezabEnabled: false, PogashenieLights: "3-3-3-1" 
+                            PogashenieLights: "3-3-3-1", AutostopOffSignals: "PI3"
                         }, 
                         { 
-                            NextSignal: "*", Switches: "PR5+,PR3-,PR2-", 
+                            RouteName: "pi1-2", NextSignal: "PIFIX2", Switches: "PR5+,PR3-,PR2-", 
                             Lights: "3-3-3-2", ARSCodes: "2224", 
-                            RezabCommand: "suka", RezabEnabled: false, PogashenieLights: "3-3-3-1" 
+                            PogashenieLights: "3-3-3-1", AutostopOffSignals: "PI4"
                         }
                     ] 
                 } 

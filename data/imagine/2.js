@@ -38,7 +38,7 @@ lines['imagine']['2'] = [
            { x: 2487 - 12.5 + 62.5 + 50 + 75 + 137.5, name: '290', limit: 0 },
         ],
         signals: [
-           { joint: '314', name: '312М', lenses: 'ZY-GR', autostop: 3, guard: 35, g: '312б', left: true, gmod: { ColorLens: true } },
+           { joint: '314', name: '312М', lenses: 'ZY-GR', autostop: 3, guard: 35, g: '312б', left: true, gmod: { ColorLens: true, LetterK: true } },
            { joint: '312б', name: '310М', lenses: 'ZY-GR', autostop: 3, guard: 60, g: '310а' },
            { joint: '310а', name: '308', lenses: 'YGR', autostop: 3, guard: 80, g: '308', gmod: { OnPoleZ: 25, Pole: 1 } },
            { joint: '308', name: '306', lenses: 'YGR', autostop: 3, guard: 80, g: '306б' },
@@ -250,7 +250,7 @@ lines['imagine']['2'] = [
         joints: [
             { x: -14, name: '236', limit: 60, gmod: {Kanava: true} },
             { x: -14 + 75.5, name: '234', limit: 60 },
-            { x: -14 + 75 + 75, name: '232', limit: 60, gmod: { Routes: [{ Switches: "PM2+" }, { NextSignal: "*", Switches: "PM2-", ARSCodes: "4" }] } },
+            { x: -14 + 75 + 75, name: '232', limit: 60, gmod: { Routes: [{ Switches: "ME2+" }, { NextSignal: "*", Switches: "ME2-", ARSCodes: "4" }] } },
             { x: -14 + 75 + 75 + 50, name: '232а', limit: 60, gmod: { Routes: [{ Switches: "KS6+" }, { NextSignal: "FIXD", Switches: "KS6-", ARSCodes: "006" }] }},
             { x: -14 + 75 + 75 + 50 + 75, name: '232б', limit: 60 },
             { x: -14 + 75 + 75 + 50 + 75 + 187.5, name: '230', limit: 60 },
@@ -269,10 +269,10 @@ lines['imagine']['2'] = [
                 gmod: { 
                     Kanava: true, ColorLens: true, Pole: 4, Krons: "SSSLN", OW: "[25 0 -10]", 
                     Routes: [
-                        { Switches: "PM2+", RouteName: "ME2-2", PRou: "2", EnRou: true, PogashenieLights: "6-64-64-64-1" }, 
-                        { NextSignal: "TC6", RouteName: "ME2-3", Switches: "PM5-,PM4-,PM2-",     Lights: "6-6-6-2", ARSCodes: "2224", PRou: "3", EnRou: true, AutostopOffSignals: "ME1", PogashenieLights: "6-6-6-1" }, 
-                        { NextSignal: "TC6", RouteName: "ME2-4", Switches: "PM6+,PM4+,PM2-,PM5+",Lights: "6-6-6-2", ARSCodes: "2224", PRou: "4", EnRou: true, AutostopOffSignals: "ME2", PogashenieLights: "6-6-6-1" }, 
-                        { NextSignal: "*", RouteName: "ME2P", Manual: true, Switches: "PM2+", Lights: "6-64", ARSCodes: "24" }
+                        { Switches: "ME2+", RouteName: "ME2-2", PRou: "2", EnRou: true, PogashenieLights: "6-64-64-64-1" }, 
+                        { NextSignal: "MEFIX4", RouteName: "ME2-3", Switches: "ME5-,ME4-,ME2-",     Lights: "6-6-6-6-6-2", ARSCodes: "222224", PRou: "3", EnRou: true, AutostopOffSignals: "ME1", PogashenieLights: "6-6-6-6-6-1" }, 
+                        { NextSignal: "MEFIX4", RouteName: "ME2-4", Switches: "ME6+,ME4+,ME2-,ME5+",Lights: "6-6-6-6-2", ARSCodes: "22224", PRou: "4", EnRou: true, AutostopOffSignals: "ME2", PogashenieLights: "6-6-6-6-1" }, 
+                        { NextSignal: "*", RouteName: "ME2P", Manual: true, Switches: "ME2+", Lights: "6-64", ARSCodes: "24" }
                     ] 
                 } 
             },
