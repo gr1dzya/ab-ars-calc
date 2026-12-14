@@ -204,7 +204,7 @@ local function placeSignal(position, angles, options)
     if NEW_ERA and not options.noPogashenie and (not options.ARSOnly or DneprPogash) and pogashenie then
         ent.Params.PogashenieCommand = PogashenieCommand
         
-        if not ent.Routes[1].PogashenieLights and not options.ARSOnly then 
+        if not ent.Routes[1].PogashenieLights and not options.ARSOnly and not ent.Routes[1].noPogashenie then 
             ent.Routes[1].PogashenieLights = "0" 
         end
         if DneprPogash then ent.Params.PogashenieDnepr = true end
@@ -356,14 +356,17 @@ importSignalData("sokolka_TP3.json", 7, true)]]
 
 
 
---[[importSignalData("signals-imagine-1.json", 9, true)
+--[[
+importSignalData("signals-imagine-1.json", 9, true)
 importSignalData("signals-imagine-2.json", 1, true)
 importSignalData("IMAGINE_ME3.json", 3, true)
 importSignalData("IMAGINE_ME4.json", 2, true)
 importSignalData("signals-imagine-1_additional.json", 9, false)
-importSignalData("signals-imagine-2_additional.json", 1, false)]]
+importSignalData("signals-imagine-2_additional.json", 1, false)
+]]
 
---[[importSignalData("signals-loopline-1.json", 1, true)
+--[[
+importSignalData("signals-loopline-1.json", 1, true)
 importSignalData("loopline_ADD1.json", 1, false)
 importSignalData("loopline_PN3.json", 7, true)
 importSignalData("loopline_PN4.json", 6, true)
@@ -376,21 +379,21 @@ importSignalData("signals-loopline-2.json", 2, true)
 importSignalData("loopline_ADD2.json", 2, false)
 importSignalData("signals-loopline-3.json", 8, false)]]
 
---             importSignalData("signals-crossline-redux_pony10-1.json", 6, true)
---             importSignalData("signals-crossline-redux_pony10-2.json", 7, true)
---             importSignalData("REDUX1_ADD.json", 6, false)
---             importSignalData("REDUX2_ADD.json", 7, false)
---             importSignalData("Redux_MD3.json", 2, false)
---             importSignalData("Redux_MD4.json", 1, false)
---             importSignalData("Redux_OK3.json", 4, false)
---             importSignalData("Redux_OK4.json", 5, false)
---             importSignalData("Redux_OL3.json", 8, false)
---             importSignalData("Redux_PH3.json", 3, false)
---             importSignalData("Redux_ML3.json", 9, false)
---             importSignalData("Redux_ML4.json", 10, false)
+importSignalData("signals-crossline-redux_pony10-1.json", 6, true)
+importSignalData("signals-crossline-redux_pony10-2.json", 7, true)
+importSignalData("REDUX1_ADD.json", 6, false)
+importSignalData("REDUX2_ADD.json", 7, false)
+importSignalData("Redux_MD3.json", 2, false)
+importSignalData("Redux_MD4.json", 1, false)
+importSignalData("Redux_OK3.json", 4, false)
+importSignalData("Redux_OK4.json", 5, false)
+importSignalData("Redux_OL3.json", 8, false)
+importSignalData("Redux_PH3.json", 3, false)
+importSignalData("Redux_ML3.json", 9, false)
+importSignalData("Redux_ML4.json", 10, false)
 
-
---[[importSignalData("signals-surface-1.json", 1, true)
+--[[
+importSignalData("signals-surface-1.json", 1, true)
 importSignalData("signals-surface-2.json", 2, true)
 importSignalData("signals-surface-1_additional.json", 1, false)
 importSignalData("signals-surface-2_additional.json", 2, false)]]
@@ -403,6 +406,6 @@ importSignalData("signals-surface-2_additional.json", 2, false)]]
 
 -- importSignalData("signals-kalina-1.json", 1, true)
 
-importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
+--[[importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
 importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
-importSignalData("malina_FN3.json", 7, true)
+importSignalData("malina_FN3.json", 7, true)]]
