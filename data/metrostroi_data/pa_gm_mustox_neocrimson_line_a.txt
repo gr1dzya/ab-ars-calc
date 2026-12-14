@@ -1086,7 +1086,7 @@
 			"TrackPath": 2,
 			"PAStationHasSwtiches": true,
 			"PADeadlockEnd": false,
-			"TrackX": 278.3915,
+			"TrackX": 278.8215,
 			"PAStationRightDoors": false,
 			"PALastStation": false,
 			"PAStationID": 557,
