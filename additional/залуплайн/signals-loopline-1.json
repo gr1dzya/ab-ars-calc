@@ -1250,7 +1250,8 @@
     "Double": false,
     "DoubleL": false,
     "NonAutoStop": false,
-    "Krons": "MM"
+    "Krons": "MM",
+    "LetterK": true
   },
   "611": {
     "x": 15769.1,
@@ -2307,7 +2308,9 @@
       {
         "Switches": "MR1-",
         "Lights": "5",
-        "ARSCodes": "2"
+        "ARSCodes": "2",
+        "EnRou": true,
+        "PRou": "P"
       },
       {
         "RouteName": "MR1-3",

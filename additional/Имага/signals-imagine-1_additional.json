@@ -29,40 +29,32 @@
   "315_back": {
     "x": 11893.0568,
     "Name": "PI3",
-    "ARSOnly": false,
-    "LensesStr": "BW-RW-M",
-    "SignalType": 0,
-    "Left": false,
-    "noPogashenie": 0,
-    "Approve0": true,
+    "LensesStr": "BWRWM",
+    "SignalType": 8,
+    "Pole": 1,
 		"TwoToSix": true,
-		"ColorLens": true,
     "Back": true,
-    "Krons": "LLN",
     "FrontArsName": "317",
     "Routes": [
       {
-        "NextSignal": "",
         "ARSCodes": "2",
-        "Lights": "3"
+        "Lights": "3", "noPogashenie": 0
       },
       {
-        "NextSignal": "314",
+        "NextSignal": "PIFIX4",
 				"RouteName": "pi3-2",
-        "ARSCodes": "224",
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-1",
-        "Lights": "3-3-2",
+        "ARSCodes": "2224",
+        "PogashenieLights": "3-3-3-1",
+        "Lights": "3-3-3-2",
         "PRou": "2",
         "EnRou": true,
         "Switches": "PR1-,PR4-,PR6+"
       },
       {
-        "NextSignal": "KRAMPUS_GAY",
+        "NextSignal": "RC315",
 				"RouteName": "pi3-3",
-        "ARSCodes": "2224",
-        "Lights": "3-3-3-1",
+        "ARSCodes": "222224",
+        "Lights": "3-3-3-3-3-2",
         "PRou": "3",
         "EnRou": true,
         "Switches": "PR5-,PR3+,PR1+,PR2+"
@@ -94,40 +86,36 @@
       {
         "NextSignal": "",
         "ARSCodes": "2",
+        "noPogashenie": 0,
         "Lights": "3"
       },
       {
-        "NextSignal": "TC5",
+        "NextSignal": "MEFIX3",
 				"RouteName": "MED-3",
         "ARSCodes": "22224",
         "Lights": "3-3-3-3-2",
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-3-3-1",
+        "PogashenieLights": "3-3-3-3-1",
 				"Manual": true,
         "PRou": "3",
         "EnRou": true,
-        "Switches": "PM1-,PM3+,PM5+,PM6+"
+        "Switches": "ME1-,ME3+,ME5+,ME6+"
       },
       {
-        "NextSignal": "TC5",
+        "NextSignal": "MEFIX3",
 				"RouteName": "MED-4",
 				"Manual": true,
-        "ARSCodes": "22224",
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-3-3-1",
-        "Lights": "3-3-3-3-2",
+        "ARSCodes": "222224",
+        "PogashenieLights": "3-3-3-3-3-1",
+        "Lights": "3-3-3-3-3-2",
         "PRou": "4",
         "EnRou": true,
-        "Switches": "PM1-,PM3-,PM5+,PM6-"
+        "Switches": "ME1-,ME3-,ME5+,ME6-"
       }
     ],
     "Name": "MED",
     "LensesStr": "BW-RW-34",
     "SignalType": 0,
 		"NonAutoStop": true,
-    "noPogashenie": 0,
     "ColorLens": true,
     "FrontArsName": "219",
     "Back": true,
@@ -143,15 +131,14 @@
       {
         "NextSignal": "",
         "ARSCodes": "2",
+        "noPogashenie": 0,
         "Lights": "3"
       },
       {
-        "NextSignal": "TC5",
+        "NextSignal": "SVFIX6",
 				"RouteName": "SVV-2",
         "ARSCodes": "2224",
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-3-1",
+        "PogashenieLights": "3-3-3-1",
         "Lights": "3-3-3-2",
 				"Manual": true,
         "Switches": "SV2-,SV1-"
@@ -160,7 +147,6 @@
     "Name": "SVV",
     "LensesStr": "BW-RW",
     "SignalType": 0,
-    "noPogashenie": 0,
     "FrontArsName": "295",
     "Back": true,
     "DTM": true,
@@ -189,14 +175,16 @@
     "ARSOnly": true,
     "LensesStr": "",
     "RouteNumber": "F",
-    "SignalType": 0,
 		"PassOcc": true,
     "DTM": true,
     "Routes": [
       {
-        "NextSignal": "215",
-        "Repeater": true,
-        "Lights": ""
+        "NextSignal": "*",
+        "Repeater": true
+      },
+      {
+        "NextSignal": "*",
+        "Switches": "D3-,KS5+"
       }
     ]
   },
@@ -210,15 +198,13 @@
     "DTM": true,
     "Routes": [
       {
-        "NextSignal": "215",
+        "NextSignal": "*",
         "Repeater": true,
-        "Lights": "",
         "Switches": "D3+"
       },
       {
-        "NextSignal": "215",
-        "ARSCodes": "004",
-        "Lights": "",
+        "NextSignal": "*",
+        "ARSCodes": "00004",
         "Switches": "D3-"
       }
     ]
@@ -265,7 +251,7 @@
     "LensesStr": "",
 		"PassOcc": true,
     "SignalType": 6,
-    "FrontArsName": "KRAMPUS",
+    "FrontArsName": "KRAMPUS_GAY",
     "Kanava": true,
     "Back": true,
     "Routes": [
@@ -283,15 +269,14 @@
       {
         "NextSignal": "",
         "ARSCodes": "2",
+        "noPogashenie": 0,
         "Lights": "3"
       },
       {
         "NextSignal": "KRAMPUS_GAY2",
 				"RouteName": "ASG-1",
         "ARSCodes": "2224",
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-3-1",
+        "PogashenieLights": "3-3-3-1",
         "Lights": "3-3-3-2",
         "PRou": "1",
         "EnRou": true,
@@ -303,9 +288,7 @@
         "ARSCodes": "2224",
         "PRou": "2",
         "EnRou": true,
-        "RezabCommand": "suka",
-        "RezabEnabled": false,
-        "Rezab1": "3-3-3-1",
+        "PogashenieLights": "3-3-3-1",
         "Lights": "3-3-3-2",
         "Switches": "KS2-,KS3-"
       }
@@ -313,7 +296,6 @@
     "Name": "ASG",
     "LensesStr": "BWRWM",
     "SignalType": 8,
-    "noPogashenie": 0,
     "DTM": true,
     "OW": "[-4 0 0]",
     "Back": true,
@@ -346,18 +328,32 @@
       {
         "NextSignal": "*",
         "ARSCodes": "4",
-        "Switches": "PM1-"
+        "Switches": "ME1-"
       },
       {
         "NextSignal": "*",
         "ARSCodes": "1",
-        "Switches": "PM1+"
+        "Switches": "ME1+"
+      }
+    ],
+    "Name": "MEFIX1back",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "Back": true,
+    "DTM": true,
+    "SignalType": 0
+  },
+  "3291": {
+    "x": 1138.12,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "1"
       }
     ],
     "Name": "MEFIX1",
     "ARSOnly": true,
     "LensesStr": "",
-    "Back": true,
     "DTM": true,
     "SignalType": 0
   },
@@ -392,7 +388,7 @@
     "SignalType": 0
   },
   "332": {
-    "x": 11793.05,
+    "x": 11805,
     "Routes": [
       {
         "NextSignal": "*",
@@ -414,7 +410,7 @@
         "ARSCodes": "1"
       }
     ],
-    "Name": "MEFIX3",
+    "Name": "MEFIX333",
     "ARSOnly": true,
     "LensesStr": "",
     "Back": true,
@@ -624,7 +620,7 @@
         "ARSCodes": "1"
       }
     ],
-    "Name": "KSFIX9",
+    "Name": "KSFIX13",
     "ARSOnly": true,
     "LensesStr": "",
     "Back": true,
@@ -880,5 +876,54 @@
     "LensesStr": "",
     "DTM": true,
     "SignalType": 0
+  },
+  "1": {
+    "x": 11856,
+    "Routes": [
+      {
+        "NextSignal": "RC315",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "PIFIX1",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "FrontArsName": "",
+    "Back": true,
+    "Left": true,
+    "PassOcc": true
+  },
+  "2": {
+    "x": 11856,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "PIFIX3",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "Left": true,
+    "DTM": true,
+    "PassOcc": true
+  },
+  "3": {
+    "x": 9172,
+    "Routes": [
+      {
+        "NextSignal": "*"
+      },
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4",
+        "Switches": "SV2-,SV1-"
+      }
+    ],
+    "Name": "SVFIX3",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "DTM": true,
+    "Back": true
   }
 }

@@ -69,7 +69,7 @@
         "ARSCodes": "22224"
       }
     ],
-    "Name": "MJ72",
+    "Name": "MJ72K",
     "ARSOnly": false,
     "LensesStr": "WY-34-GR-I-K-2",
     "SignalType": 0,
@@ -86,7 +86,7 @@
     "x": 17907.061572234343,
     "Routes": [
       {
-        "ARSCodes": "20447",
+        "ARSCodes": "20446",
         "NextSignal": "*",
         "Lights": "4-42-42-13"
       }
@@ -106,8 +106,8 @@
     "x": 17807.061572234343,
     "Routes": [
       {
-        "Rezab1": "5-1",
-        "ARSCodes": "204678",
+        "PogashenieLights": "5-1",
+        "ARSCodes": "200678",
         "NextSignal": "*",
         "Lights": "5-53-53-2-4"
       }
@@ -127,7 +127,7 @@
     "x": 17357.061572234343,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "00068",
         "NextSignal": "*"
       }
     ],
@@ -161,7 +161,7 @@
     "x": 16594.561572234343,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "0008",
         "NextSignal": "*"
       }
     ],
@@ -249,29 +249,30 @@
     "x": 15844.41525002892,
     "Routes": [
       {
-        "ARSCodes": "0004667778",
+        "ARSCodes": "0004467778",
         "NextSignal": "*",
         "Lights": "4-42-42-42-42-1-13-13-3"
       }
     ],
     "Name": "92",
     "ARSOnly": false,
-    "LensesStr": "YYGR",
-    "SignalType": 8,
-    "FrontArsName": "1094A",
+    "LensesStr": "YY-GR",
+    "SignalType": 0,
+    "FrontArsName": "1094",
     "Left": false,
     "Double": false,
     "DoubleL": false,
     "NonAutoStop": true,
-    "Pole": 1
+    "Pole": 1,
+    "Led": true
   },
   "96": {
     "x": 15456.91525002892,
     "Routes": [
       {
-        "ARSCodes": "004678",
+        "ARSCodes": "00678",
         "NextSignal": "*",
-        "Lights": "3-31-31-31-31-31-1-1-12-2"
+        "Lights": "3-31-31-31-31-1-1-12-2"
       }
     ],
     "Name": "94",
@@ -290,9 +291,9 @@
     "x": 15186.91525002892,
     "Routes": [
       {
-        "ARSCodes": "04678",
+        "ARSCodes": "0468",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-1-1-13-13-3"
+        "Lights": "4-42-42-1-1-1-13-13-3"
       }
     ],
     "Name": "1094",
@@ -310,7 +311,7 @@
     "x": 14381.91525002892,
     "Routes": [
       {
-        "ARSCodes": "00467",
+        "ARSCodes": "0007",
         "NextSignal": "*"
       }
     ],
@@ -362,7 +363,7 @@
     "x": 13918.954117438634,
     "Routes": [
       {
-        "ARSCodes": "20467",
+        "ARSCodes": "20467778",
         "NextSignal": "*",
         "Lights": "3-31-31-1-1-12-2"
       }
@@ -384,7 +385,7 @@
     "x": 13556.454117438634,
     "Routes": [
       {
-        "ARSCodes": "00678",
+        "ARSCodes": "00478",
         "NextSignal": "*"
       }
     ],
@@ -397,7 +398,7 @@
     "x": 12743.954117438634,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "0008",
         "NextSignal": "*"
       }
     ],
@@ -410,7 +411,7 @@
     "x": 12519.015057253084,
     "Routes": [
       {
-        "ARSCodes": "0008",
+        "ARSCodes": "00068",
         "NextSignal": "*"
       }
     ],
@@ -444,7 +445,7 @@
     "x": 11881.515057253084,
     "Routes": [
       {
-        "ARSCodes": "066668",
+        "ARSCodes": "000668",
         "NextSignal": "*"
       }
     ],
@@ -478,7 +479,7 @@
     "x": 10906.515057253084,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "0008",
         "NextSignal": "*"
       }
     ],
@@ -491,7 +492,7 @@
     "x": 10706.589917498957,
     "Routes": [
       {
-        "ARSCodes": "008",
+        "ARSCodes": "0068",
         "NextSignal": "*",
         "Lights": "2-2-1"
       }
@@ -544,7 +545,7 @@
     "x": 9444.089917498957,
     "Routes": [
       {
-        "ARSCodes": "008",
+        "ARSCodes": "00008",
         "NextSignal": "*"
       }
     ],
@@ -557,7 +558,7 @@
     "x": 9394.089917498957,
     "Routes": [
       {
-        "ARSCodes": "044446",
+        "ARSCodes": "004446",
         "NextSignal": "*",
         "Lights": "3-31-31-31-31-2"
       }
@@ -617,7 +618,7 @@
     "Routes": [
       {
         "RouteName": "OK2-2",
-        "Rezab1": "5-1",
+        "PogashenieLights": "5-1",
         "Switches": "OK2+",
         "ARSCodes": "204678",
         "NextSignal": "*",
@@ -697,7 +698,7 @@
     "NonAutoStop": false
   },
   "144": {
-    "x": 7869.272593032324,
+    "x": 7881.772593032324,
     "Routes": [
       {
         "ARSCodes": "007",
@@ -710,10 +711,10 @@
     "SignalType": 0
   },
   "146": {
-    "x": 7806.772593032324,
+    "x": 7819.272593032324,
     "Routes": [
       {
-        "ARSCodes": "0006",
+        "ARSCodes": "0046",
         "NextSignal": "*",
         "Lights": "3-31-31-2"
       }
@@ -733,7 +734,7 @@
     "x": 7768.815011780565,
     "Routes": [
       {
-        "ARSCodes": "0006",
+        "ARSCodes": "00046",
         "NextSignal": "*"
       },
       {
@@ -790,7 +791,7 @@
     "x": 7581.315011780565,
     "Routes": [
       {
-        "Rezab1": "5-1",
+        "PogashenieLights": "5-1",
         "RouteName": "RE2-2",
         "Switches": "RE2+",
         "ARSCodes": "204467",
@@ -877,7 +878,7 @@
     "x": 16519.561572234343,
     "Routes": [
       {
-        "ARSCodes": "0046",
+        "ARSCodes": "00446",
         "NextSignal": "*",
         "Lights": "3-31-31-31-1-2"
       }
@@ -933,7 +934,7 @@
     "x": 15556.91525002892,
     "Routes": [
       {
-        "ARSCodes": "004678",
+        "ARSCodes": "06678",
         "NextSignal": "*"
       }
     ],
@@ -946,9 +947,9 @@
     "x": 14830.91525002892,
     "Routes": [
       {
-        "ARSCodes": "04678",
+        "ARSCodes": "0468",
         "NextSignal": "*",
-        "Lights": "3-31-31-1-12-12-2"
+        "Lights": "3-31-31-1-12-2"
       }
     ],
     "Name": "98",
@@ -967,7 +968,7 @@
     "x": 14331.91525002892,
     "Routes": [
       {
-        "ARSCodes": "000467",
+        "ARSCodes": "00007",
         "NextSignal": "*"
       }
     ],
@@ -980,10 +981,10 @@
     "x": 14043.954117438634,
     "Routes": [
       {
-        "Rezab1": "3-2",
+        "PogashenieLights": "3-2",
         "RouteName": "PH2-2",
         "Switches": "PH2+",
-        "ARSCodes": "2044667",
+        "ARSCodes": "20446678",
         "NextSignal": "*",
         "Lights": "3-31-31-31-1-2"
       },
@@ -1010,7 +1011,7 @@
     "x": 12581.515057253084,
     "Routes": [
       {
-        "ARSCodes": "006",
+        "ARSCodes": "0008",
         "NextSignal": "*"
       }
     ],
@@ -1045,7 +1046,7 @@
     "x": 4031.0364403737904,
     "Routes": [
       {
-        "ARSCodes": "00046",
+        "ARSCodes": "0004446",
         "NextSignal": "*",
         "Lights": "4-42-42-42-42-42-1-1-3"
       }
@@ -1065,7 +1066,7 @@
     "x": 4081.0364403737904,
     "Routes": [
       {
-        "ARSCodes": "00047",
+        "ARSCodes": "000007",
         "NextSignal": "*"
       }
     ],
@@ -1078,7 +1079,7 @@
     "x": 4118.53644037379,
     "Routes": [
       {
-        "ARSCodes": "00478",
+        "ARSCodes": "00008",
         "NextSignal": "*"
       }
     ],
@@ -1091,7 +1092,7 @@
     "x": 4181.03644037379,
     "Routes": [
       {
-        "ARSCodes": "00678",
+        "ARSCodes": "00078",
         "NextSignal": "*"
       }
     ],
@@ -1104,7 +1105,7 @@
     "x": 4268.53644037379,
     "Routes": [
       {
-        "ARSCodes": "04678",
+        "ARSCodes": "00678",
         "NextSignal": "*",
         "Lights": "4-42-42-42-1-1-3"
       }
@@ -1375,7 +1376,7 @@
     "x": 2155.7303942245585,
     "Routes": [
       {
-        "ARSCodes": "000468",
+        "ARSCodes": "0004678",
         "NextSignal": "*"
       }
     ],
@@ -1495,7 +1496,7 @@
       {
         "ARSCodes": "04678",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-3"
+        "Lights": "4-42-42-42-1-13-13-3"
       }
     ],
     "Name": "628",
@@ -1607,7 +1608,7 @@
     "Routes": [
       {
         "RouteName": "OL2-2",
-        "Rezab1": "5-1",
+        "PogashenieLights": "5-1",
         "Switches": "OL2+",
         "ARSCodes": "20446778",
         "NextSignal": "*",
@@ -1759,7 +1760,7 @@
     "x": 605.8070814144899,
     "Routes": [
       {
-        "ARSCodes": "00678",
+        "ARSCodes": "004678",
         "NextSignal": "*"
       }
     ],
@@ -1897,7 +1898,7 @@
     "x": 1718.3070814144899,
     "Routes": [
       {
-        "ARSCodes": "0044778",
+        "ARSCodes": "0046778",
         "NextSignal": "*",
         "Lights": "4-42-42-42-42-42-42-1-1-1-3"
       }
@@ -2074,7 +2075,7 @@
     "x": 7318.815011780565,
     "Routes": [
       {
-        "ARSCodes": "204478",
+        "ARSCodes": "204678",
         "NextSignal": "*",
         "Lights": "4-42-42-42-1-13-3"
       }
@@ -2128,7 +2129,7 @@
     "NonAutoStop": true
   },
   "144a": {
-    "x": 7944.272593032324,
+    "x": 7969.272593032324,
     "Routes": [
       {
         "ARSCodes": "08",
@@ -2181,7 +2182,7 @@
     "x": 9544.089917498957,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "0008",
         "NextSignal": "*"
       }
     ],
@@ -2194,7 +2195,7 @@
     "x": 9694.089917498957,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "008",
         "NextSignal": "*"
       }
     ],
@@ -2249,7 +2250,7 @@
     "x": 11106.515057253084,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "008",
         "NextSignal": "*"
       }
     ],
@@ -2304,7 +2305,7 @@
     "x": 12181.515057253084,
     "Routes": [
       {
-        "ARSCodes": "06668",
+        "ARSCodes": "00068",
         "NextSignal": "*"
       }
     ],
@@ -2317,7 +2318,7 @@
     "x": 12456.515057253084,
     "Routes": [
       {
-        "ARSCodes": "0008",
+        "ARSCodes": "000068",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1"
       }
@@ -2337,7 +2338,7 @@
     "x": 12693.954117438634,
     "Routes": [
       {
-        "ARSCodes": "04446",
+        "ARSCodes": "00446",
         "NextSignal": "*",
         "Lights": "3-31-31-31-2"
       }
@@ -2358,7 +2359,7 @@
     "x": 13043.954117438634,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "008",
         "NextSignal": "*"
       }
     ],
@@ -2392,7 +2393,7 @@
     "x": 13681.454117438634,
     "Routes": [
       {
-        "ARSCodes": "0447",
+        "ARSCodes": "04478",
         "NextSignal": "*",
         "Lights": "3-31-31-1-12-2"
       }
@@ -2414,7 +2415,7 @@
     "x": 13818.954117438634,
     "Routes": [
       {
-        "ARSCodes": "20467",
+        "ARSCodes": "204678",
         "NextSignal": "*",
         "Lights": "4-42-42-1-13-13-3"
       }
@@ -2457,7 +2458,7 @@
     "x": 14456.91525002892,
     "Routes": [
       {
-        "ARSCodes": "004678",
+        "ARSCodes": "0078",
         "NextSignal": "*",
         "Lights": "4-42-42-42-1-13-3"
       }
@@ -2502,7 +2503,7 @@
     "x": 14531.91525002892,
     "Routes": [
       {
-        "ARSCodes": "04678",
+        "ARSCodes": "0478",
         "NextSignal": "*"
       }
     ],
@@ -2515,9 +2516,9 @@
     "x": 15044.41525002892,
     "Routes": [
       {
-        "ARSCodes": "004678",
+        "ARSCodes": "0068",
         "NextSignal": "*",
-        "Lights": "3-31-31-1-1-12-12-12-2"
+        "Lights": "3-31-31-1-12-12-12-2"
       }
     ],
     "Name": "96M",
@@ -2530,19 +2531,6 @@
     "DoubleL": false,
     "NonAutoStop": false,
     "Pole": 3
-  },
-  "1094a": {
-    "x": 15706.91525002892,
-    "Routes": [
-      {
-        "ARSCodes": "004678",
-        "NextSignal": "*"
-      }
-    ],
-    "Name": "TC1094",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0
   },
   "94a": {
     "x": 15919.41525002892,
@@ -2561,7 +2549,7 @@
     "x": 15994.41525002892,
     "Routes": [
       {
-        "ARSCodes": "004446678",
+        "ARSCodes": "000446678",
         "NextSignal": "*",
         "Lights": "3-31-31-31-1-12-12-2"
       }
@@ -2579,10 +2567,10 @@
     "Led": true
   },
   "92a": {
-    "x": 16181.91525002892,
+    "x": 16169.41525002892,
     "Routes": [
       {
-        "ARSCodes": "000444678",
+        "ARSCodes": "000446678",
         "NextSignal": "*",
         "Lights": "3-31-31-31-1-12-12-2"
       }
@@ -2603,7 +2591,7 @@
     "x": 16682.061572234343,
     "Routes": [
       {
-        "ARSCodes": "08",
+        "ARSCodes": "008",
         "NextSignal": "*"
       }
     ],
@@ -2631,7 +2619,7 @@
     "IsAutostop": true
   },
   "92a_autostop": {
-    "x": 16168.91525002892,
+    "x": 16164.41525002892,
     "Name": "A88",
     "SignalName": "88",
     "IsAutostop": true
@@ -2701,7 +2689,7 @@
     "x": 17694.561572234343,
     "Routes": [
       {
-        "ARSCodes": "20068",
+        "ARSCodes": "200668",
         "NextSignal": "*",
         "Lights": "3-3-3-1-12-2"
       }

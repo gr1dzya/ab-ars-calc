@@ -1,0 +1,106 @@
+{
+  "66": {
+    "x": 17,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "0004"
+      }
+    ],
+    "Name": "FNFIX13",
+    "ARSOnly": true,
+    "DTM": true,
+    "Left": true,
+    "LensesStr": "",
+    "RouteNumber": "3",
+    "SignalType": 0
+  },
+  "67": {
+    "x": 17,
+    "Routes": [
+      {
+        "NextSignal": "FNFIX4",
+        "Switches": "FN3-",
+        "ARSCodes": "004"
+      },
+      {
+        "NextSignal": "FNFIX1",
+        "Switches": "FN3+",
+        "ARSCodes": "0004"
+      }
+    ],
+    "Name": "FNFIX31",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "FrontArsName": "5",
+    "LetterB": "653",
+    "Back": true,
+    "SignalType": 0
+  },
+  "68": {
+    "x": 39,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "004"
+      }
+    ],
+    "Name": "FNFIX3",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "DTM": true,
+    "Left": true,
+    "SignalType": 0
+  },
+  "69a": {
+    "x": 131,
+    "Routes": [
+      {
+        "ARSCodes": "1"
+      }
+    ],
+    "Name": "FNTC3A",
+    "ARSOnly": true,
+    "FrontArsName": "3A",
+    "LensesStr": "",
+    "SignalType": 8
+  },
+  "70": {
+    "x": 106,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "FNTC3",
+    "ARSOnly": true,
+    "FrontArsName": "3",
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "78": {
+    "x": 39,
+    "Name": "FN3", 
+    "LensesStr": "WRW-12", "FrontArsName": "3", "LetterB": "5",
+    "Pole": 1, "Back": true, "Krons": "LN",
+    "noPogashenie": 0, "SignalType": 6,
+    "Routes": [
+      {
+        "NextSignal": "", "Lights": "2", "ARSCodes": "2"
+      },
+      {
+				"RouteName": "FN3-2", "NextSignal": "*",
+        "Manual": true, "EnRou": true, "PRou": "2",
+        "Switches": "FN2-,FN3-",
+        "Lights": "2-2-2-2-2-2-2-1", "ARSCodes": "22222224"
+      },
+      {
+				"RouteName": "FN3-1", "NextSignal": "*",
+        "Manual": true, "EnRou": true, "PRou": "1",
+        "Switches": "FN1-,FN3+",
+        "Lights": "2", "ARSCodes": "2"
+      }
+    ]
+  }
+}

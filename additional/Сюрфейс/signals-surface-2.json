@@ -3,7 +3,7 @@
     "x": 6513.359,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00046",
         "NextSignal": "*"
       }
     ],
@@ -16,7 +16,7 @@
     "x": 6450.859,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00046",
         "NextSignal": "*"
       }
     ],
@@ -29,9 +29,9 @@
     "x": 6388.359,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200446",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-3-1-1-2"
+        "Lights": "3-3-3-3-1-1-1-1-2"
       }
     ],
     "Name": "KC77",
@@ -50,9 +50,9 @@
     "x": 6325.859,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200446",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-1-1-2"
+        "Lights": "3-3-3-3-1-2"
       }
     ],
     "Name": "KC79",
@@ -73,16 +73,16 @@
     "x": 6138.359,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "204467",
         "NextSignal": "*",
-        "Lights": "2-2-2-2-1-13-13-13-3"
+        "Lights": "2-2-2-2-1-13-13-3"
       }
     ],
     "Name": "KC83",
     "ARSOnly": false,
     "LensesStr": "YRG-I",
     "SignalType": 6,
-    "FrontArsName": "89A",
+    "FrontArsName": "87DA",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -94,19 +94,19 @@
     "Krons": "MN"
   },
   "89": {
-    "x": 5688.359,
+    "x": 5675.859,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00678",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-1-12-2"
+        "Lights": "3-3-3-3-3-1-12-2"
       }
     ],
     "Name": "87",
     "ARSOnly": false,
     "LensesStr": "YGR",
     "SignalType": 6,
-    "FrontArsName": "91A",
+    "FrontArsName": "89DA",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -116,25 +116,33 @@
     "Led": true
   },
   "91": {
-    "x": 4900.859,
+    "x": 4925.859,
     "Routes": [
       {
-        "ARSCodes": "1",
-        "NextSignal": "*"
+        "ARSCodes": "0446",
+        "NextSignal": "*",
+        "Lights": "3-3-3-3-1-12-2"
       }
     ],
-    "Name": "TC93",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0
+    "Name": "1089",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 8,
+    "FrontArsName": "93",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 3,
+    "Street": true
   },
   "93": {
     "x": 4825.859,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*",
-        "Lights": "4-4-4-2-2-3"
+        "Lights": "4-4-4-2-2-23-3"
       }
     ],
     "Name": "91M",
@@ -153,7 +161,7 @@
     "x": 4763.7377,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*"
       }
     ],
@@ -166,7 +174,7 @@
     "x": 4701.2377,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00046",
         "NextSignal": "*"
       }
     ],
@@ -180,7 +188,7 @@
     "Routes": [
       {
         "Switches": "M2-",
-        "ARSCodes": "1",
+        "ARSCodes": "00046",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-1-2"
       }
@@ -203,7 +211,7 @@
     "x": 4576.2377,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-2"
       }
@@ -225,7 +233,7 @@
     "x": 4263.7377,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046778",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -234,7 +242,7 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 6,
-    "FrontArsName": "105A",
+    "FrontArsName": "103DA",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -242,23 +250,30 @@
     "Led": true
   },
   "105": {
-    "x": 3601.2376999999997,
+    "x": 3526.2376999999997,
     "Routes": [
       {
-        "ARSCodes": "1",
-        "NextSignal": "*"
+        "ARSCodes": "046",
+        "NextSignal": "*",
+        "Lights": "2-2-2-1-13-13-3"
       }
     ],
-    "Name": "TC107A",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0
+    "Name": "1103",
+    "ARSOnly": false,
+    "LensesStr": "YRG",
+    "SignalType": 8,
+    "FrontArsName": "107A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-7 0 -15]"
   },
   "107": {
     "x": 3276.2376999999997,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*"
       }
     ],
@@ -272,9 +287,9 @@
     "Routes": [
       {
         "Switches": "M2-,M4-",
-        "ARSCodes": "1",
+        "ARSCodes": "0006",
         "NextSignal": "*",
-        "Lights": "4-4-4-2-2-3"
+        "Lights": "4-4-4-2-3"
       },
       {
         "NextSignal": "MFIX1",
@@ -298,10 +313,10 @@
     "NonAutoStop": false
   },
   "111": {
-    "x": 3126.301,
+    "x": 3113.801,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00446",
         "NextSignal": "*"
       }
     ],
@@ -315,7 +330,7 @@
     "x": 3063.801,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*"
       }
     ],
@@ -328,7 +343,7 @@
     "x": 3001.301,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-1-2"
       }
@@ -345,10 +360,10 @@
     "Pole": 3
   },
   "117": {
-    "x": 2938.801,
+    "x": 2926.301,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-2"
       }
@@ -367,7 +382,7 @@
     "x": 2738.801,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -387,7 +402,7 @@
     "x": 2388.801,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "004",
         "NextSignal": "*"
       }
     ],
@@ -403,7 +418,7 @@
       {
         "RouteName": "A1-1",
         "Switches": "KB1+,KB3+",
-        "ARSCodes": "1",
+        "ARSCodes": "2004",
         "NextSignal": "*",
         "Lights": "3-3-3-3-42"
       },
@@ -412,7 +427,8 @@
         "Switches": "KB1+,KB3-",
         "EnRou": true,
         "PRou": "3",
-        "ARSCodes": "1",
+        "ARSCodes": "2",
+        "RezabARS": "1",
         "Lights": "3"
       },
       {
@@ -420,7 +436,8 @@
         "NextSignal": "*",
         "Manual": true,
         "Switches": "KB1+,KB3-",
-        "ARSCodes": "1",
+        "ARSCodes": "2224",
+        "RezabARS": "1",
         "Lights": "3-3-3-1"
       },
       {
@@ -428,7 +445,9 @@
         "Manual": true,
         "NextSignal": "MFIX2",
         "Switches": "KB1+,KB3-",
-        "Lights": "3"
+        "ARSCodes": "24",
+        "Lights": "3",
+        "RezabARS": "1"
       }
     ],
     "Name": "A121",
@@ -447,7 +466,7 @@
     "x": 2236.2996000000003,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0004446",
         "NextSignal": "*"
       }
     ],
@@ -461,7 +480,7 @@
     "x": 2173.7996000000003,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*"
       }
     ],
@@ -474,7 +493,7 @@
     "x": 2111.2996000000003,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0000446",
         "NextSignal": "*"
       }
     ],
@@ -487,9 +506,9 @@
     "x": 2048.7996000000003,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "20000446",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-3-1-1-1-2"
+        "Lights": "3-3-3-3-3-3-1-1-2"
       }
     ],
     "Name": "A123",
@@ -506,7 +525,7 @@
     "x": 1548.7996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "046",
         "NextSignal": "*"
       }
     ],
@@ -519,9 +538,9 @@
     "x": 1473.7996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "006",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-3-3-1-2"
+        "Lights": "3-3-3-3-3-3-1-12-2"
       }
     ],
     "Name": "133",
@@ -538,7 +557,7 @@
     "x": 1416.4411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0006",
         "NextSignal": "*"
       }
     ],
@@ -551,7 +570,7 @@
     "x": 1353.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00046",
         "NextSignal": "*"
       }
     ],
@@ -564,7 +583,7 @@
     "x": 1278.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-1-1-1-1-2"
       }
@@ -583,7 +602,7 @@
     "x": 1228.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "3-3-3-3-1-2"
       }
@@ -592,7 +611,7 @@
     "ARSOnly": false,
     "LensesStr": "YGR",
     "SignalType": 0,
-    "FrontArsName": "145V",
+    "FrontArsName": "143DB",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -602,7 +621,7 @@
     "x": 653.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "046",
         "NextSignal": "*"
       }
     ],
@@ -615,9 +634,9 @@
     "x": 578.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-3-1-2"
+        "Lights": "3-3-3-1-1-1-12-2"
       }
     ],
     "Name": "145",
@@ -633,30 +652,77 @@
     "OnPoleZ": 25
   },
   "1811": {
-    "x": 6583.473800000001,
+    "x": 6563.473800000001,
     "Routes": [
       {
-        "Switches": "KU3+",
-        "ARSCodes": "1",
-        "NextSignal": "*"
+        "Switches": "KU3+,KU1+,KU2+,KU5+",
+        "RouteName": "KC1-1",
+        "ARSCodes": "2046",
+        "NextSignal": "*",
+        "Lights": "4-4-4-4-4-3-3-35-5"
       },
       {
-        "Switches": "KU3-",
-        "NextSignal": "KUFIX4"
+        "Switches": "KU3-,KU1+,KU2-,KU5+",
+        "RouteName": "KC1-2",
+        "NextSignal": "KUFIX4",
+        "Manual": true,
+        "EnRou": true,
+        "PRou": "1",
+        "Lights": "4-4-4-2",
+        "ARSCodes": "2224",
+        "RezabARS": "1"
+      },
+      {
+        "Switches": "KU3+,KU1+,KU2+,KU5+",
+        "RouteName": "KC1-G",
+        "NextSignal": "*",
+        "Manual": true,
+        "EnRou": true,
+        "PRou": "G",
+        "Lights": "4-4-4-4-4-2",
+        "ARSCodes": "222224",
+        "RezabARS": "1"
+      },
+      {
+        "Switches": "KU3+,KU1+,KU2+,KU5+",
+        "RouteName": "KC1P",
+        "NextSignal": "MFIX2",
+        "Manual": true,
+        "Lights": "4",
+        "ARSCodes": "24",
+        "RezabARS": "1"
       }
     ],
-    "Name": "TCKUFIX4",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0,
-    "DTM": true
+    "Name": "KC181",
+    "ARSOnly": false,
+    "LensesStr": "BWYR-GWM",
+    "SignalType": 8,
+    "FrontArsName": "79",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 3,
+    "Street": true,
+    "ColorLens": true
   },
   "1813": {
     "x": 6638.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*"
+      },
+      {
+        "Switches": "KU1-",
+        "ARSCodes": "4",
+        "RezabARS": "1",
+        "NextSignal": "*"
+      },
+      {
+        "Switches": "KU3-",
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "TC1811",
@@ -668,30 +734,28 @@
     "x": 6738.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*"
       }
     ],
     "Name": "TC1813",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1817": {
     "x": 6850.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*",
-        "Lights": "2-2-2-2-2-1-13-13-13-3"
+        "Lights": "2-2-2-2-1-13-13-13-3"
       }
     ],
     "Name": "183",
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1815",
     "Left": false,
     "Double": false,
@@ -700,39 +764,24 @@
     "Pole": 3,
     "Street": true
   },
-  "1819": {
-    "x": 6975.973800000001,
+  "1863": {
+    "x": 7000.9238000000005,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
         "NextSignal": "*"
       }
     ],
     "Name": "TC1817",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
-  },
-  "1821": {
-    "x": 7100.973800000001,
-    "Routes": [
-      {
-        "ARSCodes": "1",
-        "NextSignal": "*"
-      }
-    ],
-    "Name": "TC1819",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1865": {
-    "x": 7225.973800000001,
+    "x": 7138.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00446",
         "NextSignal": "*",
         "Lights": "2-2-2-1-1-1-13-13-3"
       }
@@ -741,20 +790,19 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 8,
-    "TwoToSix": true,
-    "FrontArsName": "1821",
+    "FrontArsName": "1863",
     "Left": false,
     "Double": false,
     "DoubleL": false,
-    "NonAutoStop": true,
+    "NonAutoStop": false,
     "Pole": 3,
     "Street": true
   },
   "1867": {
-    "x": 7300.973800000001,
+    "x": 7275.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "2044446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-2-1-13-13-13-3"
       }
@@ -763,7 +811,6 @@
     "ARSOnly": false,
     "LensesStr": "YRGW",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1865",
     "Left": false,
     "Double": false,
@@ -773,10 +820,10 @@
     "Street": true
   },
   "1869": {
-    "x": 7425.973800000001,
+    "x": 7400.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200046",
         "NextSignal": "*",
         "Lights": "2-2-2-2-2-1-13-13-3"
       }
@@ -785,7 +832,6 @@
     "ARSOnly": false,
     "LensesStr": "YRGW",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1867",
     "Left": false,
     "Double": false,
@@ -795,10 +841,10 @@
     "Street": true
   },
   "1871": {
-    "x": 7525.973800000001,
+    "x": 7475.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-2-1-13-3"
       }
@@ -807,7 +853,6 @@
     "ARSOnly": false,
     "LensesStr": "YRGW",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1869",
     "Left": false,
     "Double": false,
@@ -817,10 +862,10 @@
     "Street": true
   },
   "1873": {
-    "x": 7575.973800000001,
+    "x": 7550.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "2004446",
         "NextSignal": "*",
         "Lights": "4-4-4-4-4-2-3"
       }
@@ -829,7 +874,6 @@
     "ARSOnly": false,
     "LensesStr": "BYGRW",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1871",
     "Left": false,
     "Double": false,
@@ -840,10 +884,10 @@
     "ColorLens": true
   },
   "1875": {
-    "x": 7625.973800000001,
+    "x": 7613.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "2004446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-2-13"
       }
@@ -852,7 +896,6 @@
     "ARSOnly": false,
     "LensesStr": "YRGW",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1873",
     "Left": false,
     "Double": false,
@@ -862,41 +905,39 @@
     "Street": true
   },
   "1877": {
-    "x": 7675.973800000001,
+    "x": 7663.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0004446",
         "NextSignal": "*"
       }
     ],
     "Name": "TC1875",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1879": {
-    "x": 7725.973800000001,
+    "x": 7713.473800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0000446",
         "NextSignal": "*"
       }
     ],
     "Name": "TC1877",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1911": {
-    "x": 7788.473800000001,
+    "x": 7775.973800000001,
     "Routes": [
       {
         "Switches": "AK1+",
         "RouteName": "AK1P",
-        "Lights": "5",
-        "ARSCodes": "1",
+        "Lights": "5-53",
+        "ARSCodes": "20004",
         "NextSignal": "*"
       },
       {
@@ -906,7 +947,9 @@
         "Manual": true,
         "EnRou": true,
         "PRou": "1",
-        "Lights": "5-5-5-5-5-2"
+        "Lights": "5-5-5-5-5-2",
+        "ARSCodes": "222224",
+        "RezabARS": "1"
       },
       {
         "Switches": "AK1-,AK3+,AK5+",
@@ -915,7 +958,9 @@
         "EnRou": true,
         "PRou": "3",
         "RouteName": "AK1-3",
-        "Lights": "5-5-5-5-2"
+        "Lights": "5-5-5-5-2",
+        "ARSCodes": "22224",
+        "RezabARS": "1"
       },
       {
         "Switches": "AK1-,AK3-,AK6-",
@@ -924,14 +969,15 @@
         "EnRou": true,
         "PRou": "4",
         "RouteName": "AK1-4",
-        "Lights": "5-5-5-5-2"
+        "Lights": "5-5-5-5-2",
+        "ARSCodes": "22224",
+        "RezabARS": "1"
       }
     ],
     "Name": "AK191",
     "ARSOnly": false,
-    "LensesStr": "BWXX-RWM",
+    "LensesStr": "BWYX-RWM",
     "SignalType": 8,
-    "TwoToSix": true,
     "FrontArsName": "1879",
     "Left": false,
     "Double": false,
@@ -945,15 +991,19 @@
     "x": 7825.973800000001,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "00004",
         "NextSignal": "*"
+      },
+      {
+        "ARSCodes": "4",
+        "RezabARS": "1",
+        "Switches": "AK1-"
       }
     ],
     "Name": "TC1911",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1915": {
     "x": 7850.973800000001,
@@ -966,8 +1016,7 @@
     "Name": "TC1913",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "1917": {
     "x": 7900.973800000001,
@@ -980,11 +1029,10 @@
     "Name": "TC1915",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
-  "1919": {
-    "x": 7925.973800000001,
+  "1921": {
+    "x": 7950.973800000001,
     "Routes": [
       {
         "ARSCodes": "1",
@@ -994,14 +1042,34 @@
     "Name": "TC1917",
     "ARSOnly": true,
     "LensesStr": "",
-    "SignalType": 0,
-    "TwoToSix": true
+    "SignalType": 0
   },
   "145a": {
+    "x": 828.9411,
+    "Routes": [
+      {
+        "ARSCodes": "0446",
+        "NextSignal": "*",
+        "Lights": "2-2-2-2-1-13-3"
+      }
+    ],
+    "Name": "1043",
+    "ARSOnly": false,
+    "LensesStr": "YRG",
+    "SignalType": 8,
+    "FrontArsName": "145",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 3,
+    "Street": true
+  },
+  "143d": {
     "x": 1041.4411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1010,17 +1078,17 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 0,
-    "FrontArsName": "145",
+    "FrontArsName": "145A",
     "Left": false,
     "Double": false,
     "DoubleL": false,
     "NonAutoStop": false
   },
-  "145b": {
+  "143da": {
     "x": 1103.9411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1029,17 +1097,17 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 0,
-    "FrontArsName": "145A",
+    "FrontArsName": "143D",
     "Left": false,
     "Double": false,
     "DoubleL": false,
     "NonAutoStop": true
   },
-  "145v": {
+  "143db": {
     "x": 1166.4411,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1048,7 +1116,7 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 0,
-    "FrontArsName": "145B",
+    "FrontArsName": "143DA",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -1058,7 +1126,7 @@
     "x": 1811.2996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0004446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-2-1-13-13-3"
       }
@@ -1077,9 +1145,9 @@
     "x": 1873.7996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200046",
         "NextSignal": "*",
-        "Lights": "2-2-2-2-2-1-13-13-3"
+        "Lights": "2-2-2-2-2-1-13-13-13-3"
       }
     ],
     "Name": "A129",
@@ -1096,9 +1164,9 @@
     "x": 1936.2996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200446",
         "NextSignal": "*",
-        "Lights": "2-2-2-2-2-1-13-3"
+        "Lights": "2-2-2-2-2-1-13-13-3"
       }
     ],
     "Name": "A127",
@@ -1115,9 +1183,9 @@
     "x": 1998.7996,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200044446",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-3-1-2"
+        "Lights": "3-3-3-3-3-1-1-2"
       }
     ],
     "Name": "A125",
@@ -1130,7 +1198,7 @@
     "DoubleL": false,
     "NonAutoStop": false
   },
-  "145b_autostop": {
+  "143da_autostop": {
     "x": 1090.9411,
     "Name": "A141",
     "SignalName": "141",
@@ -1141,12 +1209,14 @@
     "Routes": [
       {
         "Switches": "KB3+",
-        "ARSCodes": "1",
+        "ARSCodes": "0004",
         "NextSignal": "*"
       },
       {
         "Switches": "KB3-",
-        "NextSignal": "AFIX4"
+        "NextSignal": "AFIX4",
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "TC123",
@@ -1158,9 +1228,9 @@
     "x": 2476.301,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "04",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-1-2"
+        "Lights": "3-3-3-3-1-12-2"
       }
     ],
     "Name": "119",
@@ -1216,7 +1286,7 @@
     "x": 2801.301,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1235,7 +1305,7 @@
     "x": 2863.801,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1255,9 +1325,9 @@
     "x": 3326.2376999999997,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "046",
         "NextSignal": "*",
-        "Lights": "3-3-3-1-1-1-2"
+        "Lights": "3-3-1-1-12-2"
       }
     ],
     "Name": "105",
@@ -1275,18 +1345,18 @@
     "OW": "[-6 0 20]"
   },
   "117_autostop": {
-    "x": 2929.801,
+    "x": 2916.301,
     "Name": "A111",
     "SignalName": "111",
     "IsAutostop": true
   },
-  "105a": {
+  "103d": {
     "x": 3813.7376999999997,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0478",
         "NextSignal": "*",
-        "Lights": "3-3-3-3-1-12-2"
+        "Lights": "3-3-3-1-1-12-2"
       }
     ],
     "Name": "103",
@@ -1301,12 +1371,31 @@
     "Led": true,
     "OW": "[-6 0 20]"
   },
+  "103da": {
+    "x": 4038.7376999999997,
+    "Routes": [
+      {
+        "ARSCodes": "0468",
+        "NextSignal": "*",
+        "Lights": "2-2-2-2-1-13-3"
+      }
+    ],
+    "Name": "1101",
+    "ARSOnly": false,
+    "LensesStr": "YRG",
+    "SignalType": 8,
+    "FrontArsName": "103D",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false
+  },
   "103a": {
     "x": 4388.7377,
     "Routes": [
       {
         "Switches": "M2-",
-        "ARSCodes": "1",
+        "ARSCodes": "004467",
         "NextSignal": "*",
         "Lights": "3-3-3-3-2-24-24-4"
       },
@@ -1333,7 +1422,7 @@
     "x": 4513.7377,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "000446",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1352,19 +1441,38 @@
     "Led": true
   },
   "91a": {
-    "x": 5238.359,
+    "x": 5075.859,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "0046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC91",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "103_autostop": {
+    "x": 4245.7377,
+    "Name": "A101",
+    "SignalName": "101",
+    "IsAutostop": true
+  },
+  "89d": {
+    "x": 5225.859,
+    "Routes": [
+      {
+        "ARSCodes": "0478",
         "NextSignal": "*",
-        "Lights": "4-4-4-2-2-3"
+        "Lights": "4-4-4-2-23-23-23-3"
       }
     ],
     "Name": "89M",
     "ARSOnly": false,
     "LensesStr": "RY-GR",
     "SignalType": 6,
-    "FrontArsName": "91",
+    "FrontArsName": "91A",
     "Left": true,
     "Double": false,
     "DoubleL": false,
@@ -1374,17 +1482,44 @@
     "Led": true,
     "ColorLens": true
   },
-  "103_autostop": {
-    "x": 4245.7377,
-    "Name": "A101",
-    "SignalName": "101",
-    "IsAutostop": true
+  "89da": {
+    "x": 5463.359,
+    "Routes": [
+      {
+        "ARSCodes": "0468",
+        "NextSignal": "*",
+        "Lights": "2-2-2-1-1-1-13-3"
+      }
+    ],
+    "Name": "1087",
+    "ARSOnly": false,
+    "LensesStr": "YRG",
+    "SignalType": 8,
+    "FrontArsName": "89D",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-7 0 -15]"
   },
-  "89a": {
+  "87d": {
+    "x": 5813.359,
+    "Routes": [
+      {
+        "ARSCodes": "04678",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC89",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "87da": {
     "x": 6013.359,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "004678",
         "NextSignal": "*",
         "Lights": "2-2-2-2-1-13-3"
       }
@@ -1393,7 +1528,7 @@
     "ARSOnly": false,
     "LensesStr": "YRG",
     "SignalType": 6,
-    "FrontArsName": "89",
+    "FrontArsName": "87D",
     "Left": false,
     "Double": false,
     "DoubleL": false,
@@ -1405,9 +1540,9 @@
     "x": 6263.359,
     "Routes": [
       {
-        "ARSCodes": "1",
+        "ARSCodes": "200446",
         "NextSignal": "*",
-        "Lights": "2-2-2-2-1-13-13-3"
+        "Lights": "2-2-2-2-1-13-3"
       }
     ],
     "Name": "KC81",
@@ -1424,56 +1559,7 @@
     "Led": true,
     "Krons": "MN"
   },
-  "KUFIX4": {
-    "x": 6563.473800000001,
-    "Routes": [
-      {
-        "Switches": "KU3+,KU1+,KU2+,KU5+",
-        "RouteName": "KC1-1",
-        "ARSCodes": "1",
-        "NextSignal": "*",
-        "Lights": "4-4-4-4-4-4-3-3-3-35-5"
-      },
-      {
-        "Switches": "KU3-,KU1+,KU2-,KU5+",
-        "RouteName": "KC1-2",
-        "NextSignal": "*",
-        "Manual": true,
-        "EnRou": true,
-        "PRou": "1",
-        "Lights": "4-4-4-4-2"
-      },
-      {
-        "Switches": "KU3+,KU1+,KU2+,KU5+",
-        "RouteName": "KC1-G",
-        "NextSignal": "*",
-        "Manual": true,
-        "EnRou": true,
-        "PRou": "G",
-        "Lights": "4-4-4-4-2"
-      },
-      {
-        "Switches": "KU3+,KU1+,KU2+,KU5+",
-        "RouteName": "KC1P",
-        "NextSignal": "MFIX2",
-        "Manual": true,
-        "Lights": "4"
-      }
-    ],
-    "Name": "KC181",
-    "ARSOnly": false,
-    "LensesStr": "BWYR-GWM",
-    "SignalType": 8,
-    "FrontArsName": "79",
-    "Left": false,
-    "Double": false,
-    "DoubleL": false,
-    "NonAutoStop": false,
-    "Pole": 3,
-    "Street": true,
-    "ColorLens": true
-  },
-  "89a_autostop": {
+  "87da_autostop": {
     "x": 5995.359,
     "Name": "A85",
     "SignalName": "85",
@@ -1485,8 +1571,8 @@
     "SignalName": "KC77",
     "IsAutostop": true
   },
-  "83_back": {
-    "x": 6388.359,
+  "81_back": {
+    "x": 6450.859,
     "Name": "KUOP",
     "ARSOnly": false,
     "LensesStr": "XR",
@@ -1499,34 +1585,21 @@
         "NextSignal": "*"
       }
     ],
-    "NonAutoStop": true,
+    "NonAutoStop": false,
     "name": "KUOP",
     "Letter": "OP1",
     "DTM": true,
     "Pole": 1,
     "SignalName": "OP"
   },
-  "83_back_autostop": {
-    "x": 6400.859,
-    "Name": "AKUOP",
-    "SignalName": "KUOP",
-    "IsAutostop": true,
-    "Back": true
-  },
-  "1865_autostop": {
-    "x": 7205.973800000001,
-    "Name": "A185",
-    "SignalName": "185",
-    "IsAutostop": true
-  },
   "1867_autostop": {
-    "x": 7280.973800000001,
+    "x": 7255.973800000001,
     "Name": "AAK187",
     "SignalName": "AK187",
     "IsAutostop": true
   },
   "1873_back": {
-    "x": 7575.973800000001,
+    "x": 7550.973800000001,
     "Name": "AKOP",
     "ARSOnly": false,
     "LensesStr": "R",
@@ -1539,19 +1612,12 @@
         "NextSignal": "*"
       }
     ],
-    "NonAutoStop": true,
+    "NonAutoStop": false,
     "name": "AKOP",
     "Letter": "OP",
     "DTM": true,
     "Pole": 3,
     "Street": true,
     "SignalName": "OP"
-  },
-  "1873_back_autostop": {
-    "x": 7600.973800000001,
-    "Name": "AAKOP",
-    "SignalName": "AKOP",
-    "IsAutostop": true,
-    "Back": true
   }
 }

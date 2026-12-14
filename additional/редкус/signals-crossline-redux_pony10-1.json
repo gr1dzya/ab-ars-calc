@@ -313,6 +313,7 @@
     "x": 3721.255484110447,
     "Routes": [
       {
+        "PogashenieLights": "3-2",
         "ARSCodes": "200444467",
         "NextSignal": "*",
         "Lights": "3-31-31-31-31-1-2"
@@ -332,7 +333,6 @@
     "x": 3783.755484110447,
     "Routes": [
       {
-        "Rezab1": "4-3",
         "ARSCodes": "20004446",
         "NextSignal": "*",
         "Lights": "4-42-42-42-42-13"
@@ -379,7 +379,7 @@
     "x": 3958.338599678736,
     "Routes": [
       {
-        "ARSCodes": "0000046",
+        "ARSCodes": "0000006",
         "NextSignal": "*"
       },
       {
@@ -397,7 +397,7 @@
     "x": 3985.538599678736,
     "Routes": [
       {
-        "ARSCodes": "000046",
+        "ARSCodes": "000006",
         "NextSignal": "*"
       },
       {
@@ -422,7 +422,7 @@
       {
         "ARSCodes": "0046",
         "NextSignal": "*",
-        "Lights": "4-42-42-1-1-13"
+        "Lights": "4-42-42-1-1-13-13-3"
       }
     ],
     "Name": "81",
@@ -443,7 +443,7 @@
       {
         "ARSCodes": "00446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-1-13"
+        "Lights": "4-42-42-42-1-1-13-3"
       }
     ],
     "Name": "83",
@@ -464,7 +464,7 @@
       {
         "ARSCodes": "004446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-42-1-13"
+        "Lights": "4-42-42-42-42-1-13-3"
       }
     ],
     "Name": "85",
@@ -485,7 +485,7 @@
       {
         "ARSCodes": "000046",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-42-1-13"
+        "Lights": "4-42-42-42-42-1-13-3"
       }
     ],
     "Name": "87",
@@ -504,7 +504,7 @@
     "x": 5058.3385996787365,
     "Routes": [
       {
-        "ARSCodes": "0004446",
+        "ARSCodes": "000446",
         "NextSignal": "*"
       }
     ],
@@ -519,7 +519,7 @@
       {
         "ARSCodes": "0004446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-13"
+        "Lights": "4-42-42-42-1-13-3"
       }
     ],
     "Name": "93",
@@ -540,7 +540,7 @@
       {
         "ARSCodes": "0004446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-13"
+        "Lights": "4-42-42-42-1-13-3"
       }
     ],
     "Name": "95",
@@ -561,7 +561,7 @@
       {
         "ARSCodes": "0004446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-13"
+        "Lights": "4-42-42-42-1-3"
       }
     ],
     "Name": "97",
@@ -925,6 +925,7 @@
     "x": 8796.191017951258,
     "Routes": [
       {
+        "PogashenieLights": "3-2",
         "ARSCodes": "204478",
         "NextSignal": "*",
         "Lights": "3-31-31-1-2"
@@ -946,7 +947,6 @@
     "x": 8871.191017951258,
     "Routes": [
       {
-        "Rezab1": "4-3",
         "ARSCodes": "20447",
         "NextSignal": "*",
         "Lights": "4-42-42-13"
@@ -1073,7 +1073,7 @@
       {
         "ARSCodes": "068",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-3"
+        "Lights": "4-42-42-42-1-13-3"
       }
     ],
     "Name": "143",
@@ -1144,7 +1144,7 @@
     "x": 10521.116738005134,
     "Routes": [
       {
-        "Rezab1": "5-1",
+        "PogashenieLights": "5-1",
         "ARSCodes": "20467",
         "NextSignal": "*",
         "Lights": "5-53-53-24"
@@ -1179,7 +1179,7 @@
     "x": 10668.93338574731,
     "Routes": [
       {
-        "Rezab1": "6-46-46-46-1",
+        "PogashenieLights": "6-46-46-46-1",
         "RouteName": "RE1-1",
         "Switches": "RE3+",
         "ARSCodes": "20446",
@@ -1188,7 +1188,7 @@
       },
       {
         "Lights": "6-6-6-6-2",
-        "Rezab1": "6-6-6-6-1",
+        "PogashenieLights": "6-6-6-6-1",
         "RouteName": "RE1-V",
         "Switches": "RE3+",
         "EnRou": true,
@@ -1560,7 +1560,7 @@
     "Pole": 1
   },
   "6167": {
-    "x": 14171.042009529043,
+    "x": 14146.042009529043,
     "Routes": [
       {
         "ARSCodes": "2046678",
@@ -1623,7 +1623,7 @@
     "x": 14433.542009529043,
     "Routes": [
       {
-        "Rezab1": "5-5-1",
+        "PogashenieLights": "5-5-1",
         "ARSCodes": "200467",
         "NextSignal": "*",
         "Lights": "5-53-53-53-2-4"
@@ -1699,7 +1699,7 @@
       {
         "RouteName": "OL1-1",
         "Switches": "OL1+",
-        "Rezab1": "5-53-53-53-53-1",
+        "PogashenieLights": "5-53-53-53-53-1",
         "ARSCodes": "204446",
         "NextSignal": "*",
         "Lights": "5-53-53-53-53-4"
@@ -1719,7 +1719,7 @@
         "Switches": "OL1-,OL3-",
         "Lights": "5-5-5-2",
         "ARSCodes": "2224",
-        "Rezab1": "5-5-5-1"
+        "PogashenieLights": "5-5-5-1"
       },
       {
         "RouteName": "OL1P",
@@ -2221,7 +2221,7 @@
     "x": 17983.825429664485,
     "Routes": [
       {
-        "Rezab1": "5-1",
+        "PogashenieLights": "5-1",
         "ARSCodes": "200446778",
         "NextSignal": "*",
         "Lights": "5-53-53-53-53-2-24-4"
@@ -2342,7 +2342,7 @@
         "EnRou": true,
         "PRou": "1",
         "Lights": "6-6-6-6-2",
-        "Rezab1": "6-6-6-6-1",
+        "PogashenieLights": "6-6-6-6-1",
         "ARSCodes": "22224",
         "RezabCommand": "suka"
       },
@@ -2368,7 +2368,7 @@
         "PRou": "3",
         "Switches": "MO1-,MO3+,MO5+,MO6+",
         "Lights": "6-6-6-6-2",
-        "Rezab1": "6-6-6-6-1",
+        "PogashenieLights": "6-6-6-6-1",
         "ARSCodes": "22224",
         "RezabCommand": "suka"
       },
@@ -2380,7 +2380,7 @@
         "PRou": "4",
         "Switches": "MO1-,MO3-,MO5+,MO6-",
         "Lights": "6-6-6-6-6-2",
-        "Rezab1": "6-6-6-6-6-1",
+        "PogashenieLights": "6-6-6-6-6-1",
         "ARSCodes": "222224",
         "RezabCommand": "suka"
       }
@@ -2662,12 +2662,12 @@
     "x": 3920.838599678736,
     "Routes": [
       {
-        "Rezab1": "6-64-64-64-64-64-64-5",
+        "PogashenieLights": "6-64-64-64-64-64-64-5",
         "RouteName": "PH1-1",
         "Switches": "PH1+,PH3+",
         "ARSCodes": "20004446",
         "NextSignal": "*",
-        "Lights": "6-64-64-64-64-64-64-3-35"
+        "Lights": "6-64-64-64-64-64-64-3-35-5"
       },
       {
         "Lights": "6-6-6-6-6-6-6-2",
@@ -2712,7 +2712,7 @@
     "x": 4020.838599678736,
     "Routes": [
       {
-        "ARSCodes": "00046",
+        "ARSCodes": "00006",
         "NextSignal": "*"
       },
       {
@@ -2736,9 +2736,9 @@
     "x": 4083.338599678736,
     "Routes": [
       {
-        "ARSCodes": "00046",
+        "ARSCodes": "0006",
         "NextSignal": "*",
-        "Lights": "5-53-53-53-2-24"
+        "Lights": "5-53-53-53-2-24-4"
       }
     ],
     "Name": "77",
@@ -2757,7 +2757,7 @@
     "x": 4133.3385996787365,
     "Routes": [
       {
-        "ARSCodes": "0046",
+        "ARSCodes": "006",
         "NextSignal": "*"
       }
     ],
@@ -2772,7 +2772,7 @@
       {
         "ARSCodes": "046",
         "NextSignal": "*",
-        "Lights": "4-42-42-1-13"
+        "Lights": "4-42-42-1-13-13-3"
       }
     ],
     "Name": "79",
@@ -2833,7 +2833,7 @@
       {
         "ARSCodes": "0004446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-42-1-13"
+        "Lights": "4-42-42-42-42-1-13-3"
       }
     ],
     "Name": "89",
@@ -2854,7 +2854,7 @@
       {
         "ARSCodes": "000446",
         "NextSignal": "*",
-        "Lights": "4-42-42-42-1-13"
+        "Lights": "4-42-42-42-1-13-3"
       }
     ],
     "Name": "91",

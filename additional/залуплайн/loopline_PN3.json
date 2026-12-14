@@ -113,6 +113,14 @@
         "ARSCodes": "2"
       },
       {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "1", "Switches": "PN1-,PN3+,PN5+", "EnRou": true
+      },
+      {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "2", "Switches": "PN2-,PN4-,PN5-", "EnRou": true
+      },
+      {
 				"RouteName": "PN3-1", "NextSignal": "*",
         "Manual": true, "EnRou": true, "PRou": "1",
         "Switches": "PN1-,PN3+,PN5+,PN6+",

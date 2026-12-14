@@ -70,7 +70,8 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "1"
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "AKFIX6",
@@ -84,7 +85,8 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "1"
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "AFIX2",
@@ -93,12 +95,29 @@
     "LensesStr": "",
     "SignalType": 8
   },
+  "71a": {
+    "x": 5435,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4",
+        "RezabARS": "1"
+      }
+    ],
+    "Name": "AFIX2back",
+    "DTM": true,
+    "ARSOnly": true,
+    "Back": true,
+    "LensesStr": "",
+    "SignalType": 8
+  },
   "72": {
     "x": 7641.5,
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "1"
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "SOFIX2",
@@ -125,13 +144,17 @@
       {
         "NextSignal": "",
         "Lights": "2",
+        "ARSCodes": "2",
+        "RezabARS": "1",
         "Switches": "SV4-,SV1-,SV2+"
       },
       {
         "NextSignal": "SOFIX7",
-        "Lights": "2-2-2-1",
+        "Lights": "2-2-2-2-1",
 				"RouteName": "SO4-1",
         "Manual": true,
+        "ARSCodes": "22224",
+        "RezabARS": "1",
         "Switches": "SV4-,SV1-,SV2+"
       }
     ]
@@ -148,16 +171,16 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "Lights": ""
+        "Lights": "",
+		    "Repeater": true
       }
     ]
   },
   "75": {
-    "x": 878.29,
+    "x": 953,
     "Routes": [
       {
-        "NextSignal": "*",
-        "ARSCodes": "1"
+        "NextSignal": "*"
       }
     ],
     "Name": "KUFIX2",
@@ -202,7 +225,8 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "1"
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "AKFIX8",
@@ -224,6 +248,8 @@
     "Routes": [
       {
         "NextSignal": "",
+        "ARSCodes": "2",
+        "RezabARS": "1",
         "Lights": "3"
       },
       {
@@ -231,6 +257,8 @@
 				"RouteName": "AKG-2",
         "Manual": true,
         "Switches": "AK2+",
+        "ARSCodes": "2222224",
+        "RezabARS": "1",
         "Lights": "3-3-3-3-3-3-2"
       }
     ]
@@ -249,6 +277,8 @@
     "Routes": [
       {
         "NextSignal": "",
+        "ARSCodes": "2",
+        "RezabARS": "1",
         "Lights": "3"
       },
       {
@@ -257,6 +287,8 @@
         "Manual": true,
         "EnRou": true,
         "PRou": "2",
+        "ARSCodes": "224",
+        "RezabARS": "1",
         "Switches": "AK2+",
         "Lights": "3-3-2"
       },
@@ -266,6 +298,8 @@
         "Manual": true,
         "EnRou": true,
         "PRou": "3",
+        "ARSCodes": "22224",
+        "RezabARS": "1",
         "Switches": "AK2-,AK4-,AK5-",
         "Lights": "3-3-3-3-2"
       },
@@ -274,6 +308,8 @@
 				"RouteName": "AKD-4",
         "Manual": true,
         "EnRou": true,
+        "ARSCodes": "22224",
+        "RezabARS": "1",
         "PRou": "4",
         "Switches": "AK2-,AK4+,AK6+",
         "Lights": "3-3-3-3-2"
@@ -285,7 +321,8 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "1"
+        "ARSCodes": "4",
+        "RezabARS": "1"
       }
     ],
     "Name": "SOFIX70",
@@ -304,7 +341,8 @@
         "EnRou": true,
         "PRou": "2",
         "Switches": "SV2+,SV3+,SV4+",
-        "ARSCodes": "1"
+        "ARSCodes": "2",
+        "RezabARS": "1"
       },
       {
         "NextSignal": "",
@@ -312,7 +350,8 @@
         "Switches": "SV2-,SV3-",
         "EnRou": true,
         "PRou": "1",
-        "ARSCodes": "1"
+        "ARSCodes": "2",
+        "RezabARS": "1"
       },
       {
         "NextSignal": "*",
@@ -320,7 +359,9 @@
         "Lights": "3-3-3-3-1",
         "Switches": "SV2-,SV3-",
         "EnRou": true,
-        "Manual": true
+        "Manual": true,
+        "ARSCodes": "22224",
+        "RezabARS": "1"
       },
       {
         "NextSignal": "*",
@@ -328,7 +369,9 @@
         "Lights": "3-3-3-3-1",
         "Switches": "SV2+,SV3+,SV4+",
         "EnRou": true,
-        "Manual": true
+        "Manual": true,
+        "ARSCodes": "22224",
+        "RezabARS": "1"
       }
     ],
     "Name": "SO144",

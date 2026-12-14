@@ -46,7 +46,7 @@
       },
       {
 				"RouteName": "MOG-2", "NextSignal": "*", "Manual": true,
-        "Switches": "MO2+", "Lights": "3-3-3-3-2", "Rezab1": "3-3-1", "RezabCommand": "suka", "ARSCodes": "224"
+        "Switches": "MO2+", "Lights": "3-3-3-3-2", "PogashenieLights": "3-3-1", "RezabCommand": "suka", "ARSCodes": "224"
       }
     ],
     "SignalType": 8
@@ -74,7 +74,7 @@
 				"RouteName": "MOD-2", "NextSignal": "*",
         "Manual": true, "EnRou": true, "PRou": "2",
         "Switches": "MO2+",
-        "Lights": "3-3-3-2", "Rezab1": "3-3-3-3-1", "RezabCommand": "suka",
+        "Lights": "3-3-3-2", "PogashenieLights": "3-3-3-3-1", "RezabCommand": "suka",
         "ARSCodes": "2224"
       },
       {
@@ -91,14 +91,14 @@
 				"RouteName": "MOD-3", "NextSignal": "MOFIX4",
         "Manual": true, "EnRou": true, "PRou": "3",
         "Switches": "MO2-,MO4-,MO5-,MO6+",
-        "Lights": "3-3-3-3-3-2", "Rezab1": "3-3-3-3-3-1", "RezabCommand": "suka",
+        "Lights": "3-3-3-3-3-2", "PogashenieLights": "3-3-3-3-3-1", "RezabCommand": "suka",
         "ARSCodes": "222224"
       },
       {
 				"RouteName": "MOD-4", "NextSignal": "MOFIX4",
         "Manual": true, "EnRou": true, "PRou": "4",
         "Switches": "MO2-,MO4+,MO5+,MO6+",
-        "Lights": "3-3-3-3-2", "Rezab1": "3-3-3-3-1", "RezabCommand": "suka",
+        "Lights": "3-3-3-3-2", "PogashenieLights": "3-3-3-3-1", "RezabCommand": "suka",
         "ARSCodes": "22224"
       }
     ],
@@ -188,7 +188,6 @@
     "Back": true,
     "LetterK": true,
     "Pole": 1,
-		"NonAutoStop": true,
 		"DTM": true,
 		"Left": true,
     "Routes": [
@@ -300,7 +299,7 @@
 				"RouteName": "OLD-3", "NextSignal": "OLFIX3",
         "Manual": true, "EnRou": true,
         "Switches": "OL2-,OL3+", "ARSCodes": "22224",
-        "Lights": "3-3-3-3-2", "Rezab1": "3-3-3-3-1", "RezabCommand": "suka"
+        "Lights": "3-3-3-3-2", "PogashenieLights": "3-3-3-3-1", "RezabCommand": "suka"
       }
     ]
   },
@@ -456,7 +455,7 @@
 				"RouteName": "RED-1", "NextSignal": "REFIX1",
         "Manual": true,
         "Switches": "RE2-,RE3-", "ARSCodes": "222224",
-        "Lights": "3-3-3-3-3-24-2b4", "Rezab1": "3-3-3-3-3-1", "RezabCommand": "suka"
+        "Lights": "3-3-3-3-3-24-2b4", "PogashenieLights": "3-3-3-3-3-1", "RezabCommand": "suka"
       }
     ]
   },
@@ -523,9 +522,8 @@
         "Switches": "PH2-,PH1-"
       }
     ],
-    "Name": "PHFIX2",
+    "Name": "PHFIX2_back",
     "ARSOnly": true,
-    "PassOcc": true,
     "LensesStr": "",
     "Back": true,
     "DTM": true,
@@ -1001,20 +999,6 @@
         "Lights": "1"
       }
     ]
-  },
-  "103": {
-    "x": 18018,
-    "Routes": [
-      {
-        "NextSignal": "*", "ARSCodes": "00004"
-      }
-    ],
-    "Name": "MJAOFIX",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "PassOcc": true,
-    "DTM": true,
-    "SignalType": 0
   },
   "1": {
     "x": 7581.4,

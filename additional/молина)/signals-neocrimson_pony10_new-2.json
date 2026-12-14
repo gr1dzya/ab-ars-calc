@@ -1,0 +1,1203 @@
+{
+  "14": {
+    "x": 5025.0012,
+    "Routes": [
+      {
+        "ARSCodes": "006",
+        "NextSignal": "*",
+        "Lights": "2-20-1"
+      }
+    ],
+    "Name": "16",
+    "ARSOnly": false,
+    "LensesStr": "GR",
+    "SignalType": 0,
+    "FrontArsName": "672",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-5 0 -15]",
+    "ColorLens": true
+  },
+  "16": {
+    "x": 5137.5012,
+    "Routes": [
+      {
+        "ARSCodes": "0046",
+        "NextSignal": "*",
+        "Lights": "2-20-1"
+      }
+    ],
+    "Name": "18",
+    "ARSOnly": false,
+    "LensesStr": "GR",
+    "SignalType": 0,
+    "FrontArsName": "14",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-7 0 -10]",
+    "ColorLens": true
+  },
+  "18": {
+    "x": 5275,
+    "Routes": [
+      {
+        "ARSCodes": "00446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-2"
+      }
+    ],
+    "Name": "20M",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "16",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1,
+    "Led": true
+  },
+  "20": {
+    "x": 5337.5,
+    "Routes": [
+      {
+        "ARSCodes": "0006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC18",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "22": {
+    "x": 6025,
+    "Routes": [
+      {
+        "ARSCodes": "04678",
+        "NextSignal": "*",
+        "Lights": "4-42-42-1-13-3"
+      }
+    ],
+    "Name": "1024",
+    "ARSOnly": false,
+    "LensesStr": "YYGR",
+    "SignalType": 8,
+    "FrontArsName": "20B",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1,
+    "Krons": "L"
+  },
+  "24": {
+    "x": 6350,
+    "Routes": [
+      {
+        "ARSCodes": "00467",
+        "NextSignal": "*",
+        "Lights": "4-42-42-1-3"
+      }
+    ],
+    "Name": "1028",
+    "ARSOnly": false,
+    "LensesStr": "YYGR",
+    "SignalType": 8,
+    "FrontArsName": "24D",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "Pole": 1
+  },
+  "26": {
+    "x": 6450,
+    "Routes": [
+      {
+        "ARSCodes": "00467",
+        "NextSignal": "*",
+        "Lights": "3-31-31-2"
+      }
+    ],
+    "Name": "28",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "24",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Krons": "M",
+    "LetterK": true,
+    "Pole": 1
+  },
+  "28": {
+    "x": 6575,
+    "Routes": [
+      {
+        "ARSCodes": "0044446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-31-2"
+      }
+    ],
+    "Name": "30M",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "28D",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1,
+    "Led": true
+  },
+  "30": {
+    "x": 6662.5,
+    "Routes": [
+      {
+        "ARSCodes": "000006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC28",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "32": {
+    "x": 7025,
+    "Routes": [
+      {
+        "ARSCodes": "2004446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-1-12-2"
+      }
+    ],
+    "Name": "PN36",
+    "ARSOnly": false,
+    "LensesStr": "YGR-W",
+    "SignalType": 7,
+    "FrontArsName": "30G",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "LetterK": true,
+    "Pole": 1
+  },
+  "34": {
+    "x": 7087.5,
+    "Routes": [
+      {
+        "ARSCodes": "20004446",
+        "NextSignal": "*",
+        "Lights": "4-42-42-42-42-1-3"
+      }
+    ],
+    "Name": "PN38D",
+    "ARSOnly": false,
+    "LensesStr": "YYGRW",
+    "SignalType": 8,
+    "FrontArsName": "32",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "Street": true,
+    "Pole": 3
+  },
+  "36": {
+    "x": 7212.5,
+    "Routes": [
+      {
+        "ARSCodes": "0004446",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC36D",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "38": {
+    "x": 7289.695000000001,
+    "Routes": [
+      {
+        "ARSCodes": "00004446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-31-31-2"
+      }
+    ],
+    "Name": "36M",
+    "ARSOnly": false,
+    "LensesStr": "YG-RX-X",
+    "SignalType": 7,
+    "FrontArsName": "36",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 3
+  },
+  "642": {
+    "x": 200.00150000000002,
+    "Routes": [
+      {
+        "ARSCodes": "0004",
+        "NextSignal": "*",
+        "Lights": "5-53-53-1"
+      }
+    ],
+    "Name": "646",
+    "ARSOnly": false,
+    "LensesStr": "YXY-XR",
+    "SignalType": 0,
+    "FrontArsName": "640",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 1
+  },
+  "644": {
+    "x": 250.00150000000002,
+    "Routes": [
+      {
+        "ARSCodes": "0004",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC642",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0,
+    "Kanava": true
+  },
+  "646": {
+    "x": 300.0015,
+    "Routes": [
+      {
+        "ARSCodes": "204446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-31-2"
+      }
+    ],
+    "Name": "ST648",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "644",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Krons": "MM",
+    "LetterK": true
+  },
+  "648": {
+    "x": 350.0015,
+    "Routes": [
+      {
+        "ARSCodes": "00008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC646",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "650": {
+    "x": 1137.5015,
+    "Routes": [
+      {
+        "ARSCodes": "078",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC650D",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "652": {
+    "x": 1775.0015,
+    "Routes": [
+      {
+        "ARSCodes": "200446",
+        "NextSignal": "*",
+        "Lights": "4-42-42-42-1-13"
+      }
+    ],
+    "Name": "FN654",
+    "ARSOnly": false,
+    "LensesStr": "YYG-RW",
+    "SignalType": 0,
+    "FrontArsName": "650V",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Krons": "MM"
+  },
+  "654": {
+    "x": 1925,
+    "Routes": [
+      {
+        "ARSCodes": "000446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-2"
+      }
+    ],
+    "Name": "656",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "654D",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Krons": "M"
+  },
+  "656": {
+    "x": 1975,
+    "Routes": [
+      {
+        "ARSCodes": "00008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC654",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "658": {
+    "x": 2800,
+    "Routes": [
+      {
+        "ARSCodes": "0008",
+        "NextSignal": "*",
+        "Lights": "2-20-20-1"
+      }
+    ],
+    "Name": "660",
+    "ARSOnly": false,
+    "LensesStr": "GR",
+    "SignalType": 0,
+    "FrontArsName": "656V",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false
+  },
+  "660": {
+    "x": 3100,
+    "Routes": [
+      {
+        "ARSCodes": "00008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC658",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "662": {
+    "x": 3425,
+    "Routes": [
+      {
+        "ARSCodes": "0046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC660A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "664": {
+    "x": 3675,
+    "Routes": [
+      {
+        "ARSCodes": "0046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC662B",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0,
+    "Left": true
+  },
+  "666": {
+    "x": 3825.0011999999997,
+    "Routes": [
+      {
+        "ARSCodes": "00008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC664A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "668": {
+    "x": 4475.0012,
+    "Routes": [
+      {
+        "PogashenieLights": "5-4",
+        "ARSCodes": "2478",
+        "NextSignal": "*",
+        "Lights": "5-52-52-1-4"
+      }
+    ],
+    "Name": "MT670",
+    "ARSOnly": false,
+    "LensesStr": "YYY-GR-YW",
+    "SignalType": 0,
+    "FrontArsName": "666B",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-6.5 0 15]",
+    "Pole": 3,
+    "ColorLens": true,
+    "Krons": "SLM"
+  },
+  "670": {
+    "x": 4825.0012,
+    "Routes": [
+      {
+        "ARSCodes": "0047",
+        "NextSignal": "*",
+        "Lights": "3-31-31-1-2"
+      }
+    ],
+    "Name": "14",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "668A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-6.5 0 -10]",
+    "ColorLens": true
+  },
+  "672": {
+    "x": 4937.5012,
+    "Routes": [
+      {
+        "ARSCodes": "006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC670",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2916": {
+    "x": 7364.695000000001,
+    "Routes": [
+      {
+        "ARSCodes": "000006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC38D",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2918": {
+    "x": 7402.195000000001,
+    "Routes": [
+      {
+        "ARSCodes": "00006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2916",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2920": {
+    "x": 7477.195000000001,
+    "Routes": [
+      {
+        "ARSCodes": "0006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2918",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2922": {
+    "x": 7527.195000000001,
+    "Routes": [
+      {
+        "ARSCodes": "00478",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2920",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2924": {
+    "x": 7664.695000000001,
+    "Routes": [
+      {
+        "ARSCodes": "00478",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2922",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2926": {
+    "x": 7802.195000000001,
+    "Routes": [
+      {
+        "ARSCodes": "0048",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2924",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2928": {
+    "x": 7939.695000000001,
+    "Routes": [
+      {
+        "ARSCodes": "008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2926",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "2930": {
+    "x": 8077.195000000001,
+    "Routes": [
+      {
+        "ARSCodes": "08",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC2928",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "648a": {
+    "x": 425.0015,
+    "Routes": [
+      {
+        "ARSCodes": "0008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC648",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "648b": {
+    "x": 487.5015,
+    "Routes": [
+      {
+        "ARSCodes": "008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC648A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "648v": {
+    "x": 650.0015000000001,
+    "Routes": [
+      {
+        "ARSCodes": "268",
+        "NextSignal": "*",
+        "Lights": "4-42-1-1-1-1-3"
+      }
+    ],
+    "Name": "ST650D",
+    "ARSOnly": false,
+    "LensesStr": "YYGRW",
+    "SignalType": 8,
+    "FrontArsName": "648B",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 1
+  },
+  "650d": {
+    "x": 912.5015000000001,
+    "Routes": [
+      {
+        "ARSCodes": "268",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-2"
+      }
+    ],
+    "Name": "ST650",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "648V",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false
+  },
+  "650a": {
+    "x": 1450.0015,
+    "Routes": [
+      {
+        "ARSCodes": "00678",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC650",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "650b": {
+    "x": 1550.0015,
+    "Routes": [
+      {
+        "ARSCodes": "2467",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-1-12-2"
+      }
+    ],
+    "Name": "FN652",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "650A",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false
+  },
+  "650v": {
+    "x": 1675.0015,
+    "Routes": [
+      {
+        "ARSCodes": "20446",
+        "NextSignal": "*",
+        "Lights": "4-42-42-42-1-3"
+      }
+    ],
+    "Name": "FN654D",
+    "ARSOnly": false,
+    "LensesStr": "YYGRW",
+    "SignalType": 8,
+    "FrontArsName": "650B",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1
+  },
+  "652a": {
+    "x": 1825.0015,
+    "Routes": [
+      {
+        "ARSCodes": "00046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC652",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "654d": {
+    "x": 1862.5015,
+    "Routes": [
+      {
+        "ARSCodes": "00046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC652A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0,
+    "Kanava": true
+  },
+  "656a": {
+    "x": 2037.5,
+    "Routes": [
+      {
+        "ARSCodes": "0008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC656",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "656b": {
+    "x": 2087.5,
+    "Routes": [
+      {
+        "ARSCodes": "008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC656A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "656v": {
+    "x": 2425,
+    "Routes": [
+      {
+        "ARSCodes": "08",
+        "NextSignal": "*",
+        "Lights": "3-31-1-1-2"
+      }
+    ],
+    "Name": "658",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "656B",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false
+  },
+  "660a": {
+    "x": 3200,
+    "Routes": [
+      {
+        "ARSCodes": "0007",
+        "NextSignal": "*",
+        "Lights": "2-20-20-20-1"
+      }
+    ],
+    "Name": "662",
+    "ARSOnly": false,
+    "LensesStr": "GR",
+    "SignalType": 0,
+    "FrontArsName": "660",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-6.5 0 -15]",
+    "ColorLens": true
+  },
+  "662a": {
+    "x": 3512.5,
+    "Routes": [
+      {
+        "ARSCodes": "0046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC662",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "662b": {
+    "x": 3587.5,
+    "Routes": [
+      {
+        "ARSCodes": "0006",
+        "NextSignal": "*",
+        "Lights": "2-20-20-1"
+      }
+    ],
+    "Name": "664",
+    "ARSOnly": false,
+    "LensesStr": "GR",
+    "SignalType": 0,
+    "FrontArsName": "662A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "OW": "[-6.5 0 -10]",
+    "ColorLens": true
+  },
+  "664a": {
+    "x": 3775.0011999999997,
+    "Routes": [
+      {
+        "ARSCodes": "204446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-2"
+      }
+    ],
+    "Name": "MT666",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "664",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-6 0 -10]",
+    "Krons": "LL"
+  },
+  "666a": {
+    "x": 3900.0011999999997,
+    "Routes": [
+      {
+        "ARSCodes": "0008",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC666",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "662b_autostop": {
+    "x": 3567.5,
+    "Name": "A664",
+    "SignalName": "664",
+    "IsAutostop": true
+  },
+  "666b": {
+    "x": 4225.0012,
+    "Routes": [
+      {
+        "ARSCodes": "208",
+        "NextSignal": "*",
+        "Lights": "4-42-42-1-13-3"
+      }
+    ],
+    "Name": "MT668",
+    "ARSOnly": false,
+    "LensesStr": "YYG-RW",
+    "SignalType": 0,
+    "FrontArsName": "666A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[-6.5 0 -10]"
+  },
+  "668a": {
+    "x": 4675.0012,
+    "Routes": [
+      {
+        "PogashenieLights": "3-2",
+        "ARSCodes": "24678",
+        "NextSignal": "*",
+        "Lights": "3-31-31-2"
+      }
+    ],
+    "Name": "MT672",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "668",
+    "Left": true,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "OW": "[7.5 0 -8]",
+    "ColorLens": true
+  },
+  "20a": {
+    "x": 5462.5,
+    "Routes": [
+      {
+        "ARSCodes": "006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC20",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "20b": {
+    "x": 5675,
+    "Routes": [
+      {
+        "ARSCodes": "08",
+        "NextSignal": "*",
+        "Lights": "3-31-31-1-12-2"
+      }
+    ],
+    "Name": "22",
+    "ARSOnly": false,
+    "LensesStr": "YGR",
+    "SignalType": 0,
+    "FrontArsName": "20A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1,
+    "Led": true
+  },
+  "22a": {
+    "x": 6150,
+    "Routes": [
+      {
+        "ARSCodes": "00478",
+        "NextSignal": "*",
+        "Lights": "4-42-42-1-13-3"
+      }
+    ],
+    "Name": "24M",
+    "ARSOnly": false,
+    "LensesStr": "YY-GR",
+    "SignalType": 0,
+    "FrontArsName": "22",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "Led": true
+  },
+  "24d": {
+    "x": 6250,
+    "Routes": [
+      {
+        "ARSCodes": "004678",
+        "NextSignal": "*",
+        "Lights": "4-42-42-1-13-3"
+      }
+    ],
+    "Name": "26",
+    "ARSOnly": false,
+    "LensesStr": "YY-GR",
+    "SignalType": 0,
+    "FrontArsName": "22A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "Led": true
+  },
+  "28d": {
+    "x": 6512.5,
+    "Routes": [
+      {
+        "ARSCodes": "0046",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC26",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0,
+    "Kanava": true
+  },
+  "30a": {
+    "x": 6725,
+    "Routes": [
+      {
+        "ARSCodes": "000067",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC30",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "22a_autostop": {
+    "x": 6130,
+    "Name": "A24M",
+    "SignalName": "24M",
+    "IsAutostop": true
+  },
+  "24d_autostop": {
+    "x": 6230,
+    "Name": "A26",
+    "SignalName": "26",
+    "IsAutostop": true
+  },
+  "24_autostop": {
+    "x": 6345,
+    "Name": "A1028",
+    "SignalName": "1028",
+    "IsAutostop": true
+  },
+  "30b": {
+    "x": 6812.5,
+    "Routes": [
+      {
+        "ARSCodes": "000467",
+        "NextSignal": "*",
+        "Lights": "4-42-42-42-1-1-13-3"
+      }
+    ],
+    "Name": "32",
+    "ARSOnly": false,
+    "LensesStr": "YYGR",
+    "SignalType": 8,
+    "FrontArsName": "30A",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "LetterK": true,
+    "Pole": 1
+  },
+  "30v": {
+    "x": 6875,
+    "Routes": [
+      {
+        "ARSCodes": "20444667",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-1-12-2"
+      }
+    ],
+    "Name": "PN34",
+    "ARSOnly": false,
+    "LensesStr": "YG-RW",
+    "SignalType": 0,
+    "FrontArsName": "30B",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true,
+    "LetterK": true,
+    "Led": true
+  },
+  "30g": {
+    "x": 6937.5,
+    "Routes": [
+      {
+        "ARSCodes": "2044467",
+        "NextSignal": "*",
+        "Lights": "4-42-42-42-42-1-13-13-3"
+      }
+    ],
+    "Name": "PN36D",
+    "ARSOnly": false,
+    "LensesStr": "YYGRW",
+    "SignalType": 8,
+    "FrontArsName": "30V",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": false,
+    "Pole": 1,
+    "LetterK": true,
+    "Krons": "L",
+    "OW": "[-7 0 -5]"
+  },
+  "34a": {
+    "x": 7137.5,
+    "Routes": [
+      {
+        "PogashenieLights": "3-2",
+        "ARSCodes": "20044446",
+        "NextSignal": "*",
+        "Lights": "3-31-31-31-31-2"
+      }
+    ],
+    "Name": "PN38",
+    "ARSOnly": false,
+    "LensesStr": "YGR-W",
+    "SignalType": 7,
+    "FrontArsName": "34",
+    "Left": false,
+    "Double": false,
+    "DoubleL": false,
+    "NonAutoStop": true
+  },
+  "36d": {
+    "x": 7187.5,
+    "Routes": [
+      {
+        "ARSCodes": "0000446",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC34A",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "38d": {
+    "x": 7314.695000000001,
+    "Routes": [
+      {
+        "ARSCodes": "0000006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC38",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "30v_autostop": {
+    "x": 6860,
+    "Name": "APN34",
+    "SignalName": "PN34",
+    "IsAutostop": true
+  },
+  "32_autostop": {
+    "x": 7017,
+    "Name": "APN36",
+    "SignalName": "PN36",
+    "IsAutostop": true
+  },
+  "34_autostop": {
+    "x": 7067.5,
+    "Name": "APN38D",
+    "SignalName": "PN38D",
+    "IsAutostop": true
+  },
+  "34a_autostop": {
+    "x": 7117.5,
+    "Name": "APN38",
+    "SignalName": "PN38",
+    "IsAutostop": true
+  }
+}

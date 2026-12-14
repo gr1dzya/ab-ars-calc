@@ -91,7 +91,7 @@
       {
         "RouteName": "V1M-A3", "NextSignal": "*",
         "Manual": true,
-        "Lights": "4-24-24-3","ARSCodes": "246", "Rezab1": "4-1", "RezabCommand": "suka"
+        "Lights": "4-24-24-3","ARSCodes": "246", "PogashenieLights": "4-1", "RezabCommand": "suka"
       }
     ]
   },
@@ -223,7 +223,7 @@
       },
       {
         "RouteName": "E1-OK3", "NextSignal": "*",
-        "Manual": true, "Switches": "20-,10-,8+,6+,4+",
+        "Manual": true, 
         "Lights": "2-2-1","ARSCodes": "114"
       }
     ]
@@ -265,7 +265,7 @@
       {
         "RouteName": "E1-OK3", "NextSignal": "*",
         "Manual": true, "Switches": "OK3+,OK4-",
-        "Lights": "5-53-35-2-4","ARSCodes": "2446", "Rezab1": "5-1", "RezabCommand": "suka"
+        "Lights": "5-53-35-2-4","ARSCodes": "2446", "PogashenieLights": "5-1", "RezabCommand": "suka"
       }
     ]
   },
@@ -288,7 +288,7 @@
         "RouteName": "V1M-A3", "NextSignal": "", "Lights": "4","ARSCodes": "0"
       },
       {
-        "RouteName": "E1-OK3", "NextSignal": "*", "Lights": "4-24-42-1-3","ARSCodes": "046", "Manual": true, "Rezab1": "0", "RezabCommand": "suka"
+        "RouteName": "E1-OK3", "NextSignal": "*", "Lights": "4-24-42-1-3","ARSCodes": "046", "Manual": true, "PogashenieLights": "0", "RezabCommand": "suka"
       }
     ]
   },
@@ -301,7 +301,7 @@
         "RouteName": "V1M-A3", "NextSignal": "*", "Lights": "4-42-1-3","ARSCodes": "0"
       },
       {
-        "RouteName": "E1-OK3", "NextSignal": "TCFIX0", "Lights": "4", "Manual": true, "ARSCodes": "0", "Rezab1": "0", "RezabCommand": "suka"
+        "RouteName": "E1-OK3", "NextSignal": "TCFIX0", "Lights": "4", "Manual": true, "ARSCodes": "0", "PogashenieLights": "0", "RezabCommand": "suka"
       }
     ]
   },

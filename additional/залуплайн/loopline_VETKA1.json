@@ -180,5 +180,18 @@
         "ARSCodes": "04", "Switches": "PN7-"
       }
     ]
+  },
+  "1": {
+    "x": 6,
+    "Name": "TC0Back",
+    "ARSOnly": true,
+    "Back": true,
+    "LensesStr": "",
+		"DTM": true,
+    "Routes": [
+      {
+        "ARSCodes": "1"
+      }
+    ]
   }
 }

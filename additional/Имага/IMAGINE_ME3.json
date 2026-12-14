@@ -1,0 +1,136 @@
+{
+  "66": {
+    "x": 30,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "Switches": "",
+        "ARSCodes": "1"
+      },
+      {
+        "NextSignal": "*",
+        "Switches": "ME1-,ME3+,ME5+",
+        "ARSCodes": "4"
+      },
+      {
+        "NextSignal": "MEFIX4",
+        "Switches": "ME1-,ME3-,ME6-",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "MEFIX3",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "FrontArsName": "219",
+    "LetterB": "5A",
+    "SignalType": 0
+  },
+  "67": {
+    "x": 73,
+    "Routes": [
+      {
+        "NextSignal": "MEFIX1",
+        "Switches": "ME5+",
+        "ARSCodes": "00004"
+      },
+      {
+        "NextSignal": "MEFIX42",
+        "Switches": "ME5-",
+        "Repeater": true,
+        "ARSCodes": "000004"
+      }
+    ],
+    "Name": "MEFIX31",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "FrontArsName": "5",
+    "LetterB": "5A",
+    "PassOcc": true,
+    "Back": true,
+    "SignalType": 0
+  },
+  "68": {
+    "x": 97,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "ME3Back",
+    "ARSOnly": true,
+    "FrontArsName": "5",
+    "RouteNumber": "3",
+    "LensesStr": "",
+    "DTM": true,
+    "SignalType": 0
+  },
+  "69": {
+    "x": 225,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "1"
+      }
+    ],
+    "Name": "METC3A",
+    "ARSOnly": true,
+    "FrontArsName": "3A",
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "70": {
+    "x": 155.5,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "4"
+      }
+    ],
+    "Name": "METC3",
+    "ARSOnly": true,
+    "Left": true,
+    "FrontArsName": "3",
+    "LensesStr": "",
+    "SignalType": 0
+  },
+  "78": {
+    "x": 97,
+    "Name": "ME1", 
+    "LensesStr": "BW-M-RW", 
+    "ARSOnly": false, 
+		"Krons": "LNL", 
+    "Pole": 1,
+    "FrontArsName": "3",
+    "LetterB": "5",
+    "Back": true,
+    "Routes": [
+      {
+        "NextSignal": "",
+        "Lights": "3",
+        "ARSCodes": "2", "noPogashenie": 0
+      },
+      {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "1", "Switches": "ME1-,ME3+,ME5+", "EnRou": true
+      },
+      {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "2", "Switches": "ME2-,ME4-,ME5-", "EnRou": true
+      },
+      {
+				"RouteName": "ME3-1", "NextSignal": "*",
+        "Manual": true, "EnRou": true, "PRou": "1",
+        "Switches": "ME1-,ME3+,ME5+,ME6+",
+        "Lights": "3-3-3-3-3-3-2", "PogashenieLights": "3-3-3-3-3-3-1", 
+        "ARSCodes": "2222224"
+      },
+      {
+				"RouteName": "ME3-2", "NextSignal": "*",
+        "Manual": true, "EnRou": true, "PRou": "2",
+        "Switches": "ME2-,ME4-,ME5-",
+        "Lights": "3-3-3-3-3-2", "ARSCodes": "222224", "PogashenieLights": "3-3-3-3-3-1"
+      }
+    ]
+  }
+}

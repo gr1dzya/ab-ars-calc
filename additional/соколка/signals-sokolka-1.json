@@ -5,7 +5,7 @@
       {
         "Lights": "5",
         "NextSignal": " ",
-        "ARSCodes": "2004"
+        "ARSCodes": "220467"
       },
       {
         "Lights": "5-5-5-1",
@@ -376,22 +376,6 @@
     "x": 1931.86,
     "Routes": [
       {
-        "ARSCodes": "0004",
-        "NextSignal": "*"
-      }
-    ],
-    "Name": "TC1679",
-    "ARSOnly": true,
-    "LensesStr": "",
-    "SignalType": 0,
-    "Approve0": true,
-    "Kanava": true,
-    "Later325": 7
-  },
-  "1713": {
-    "x": 1981.86,
-    "Routes": [
-      {
         "Lights": " ",
         "ARSCodes": "0004",
         "NextSignal": "*"
@@ -402,12 +386,27 @@
     "LensesStr": "YGR",
     "SignalType": 0,
     "Approve0": true,
-    "FrontArsName": "1711",
+    "Kanava": true,
+    "Later325": 7,
+    "FrontArsName": "1679",
     "Left": false,
     "Double": false,
     "DoubleL": false,
-    "NonAutoStop": true,
-    "Later325": 6
+    "NonAutoStop": true
+  },
+  "1713": {
+    "x": 1981.86,
+    "Routes": [
+      {
+        "ARSCodes": "0000006",
+        "NextSignal": "*"
+      }
+    ],
+    "Name": "TC1711",
+    "ARSOnly": true,
+    "LensesStr": "",
+    "SignalType": 0,
+    "Approve0": true
   },
   "1715": {
     "x": 2031.86,
@@ -1037,7 +1036,7 @@
     "x": 6923.86,
     "Routes": [
       {
-        "ARSCodes": "0466678",
+        "ARSCodes": "00004678",
         "NextSignal": "*"
       }
     ],
@@ -1050,7 +1049,7 @@
     "x": 7061.36,
     "Routes": [
       {
-        "ARSCodes": "00446778",
+        "ARSCodes": "00046678",
         "NextSignal": "*"
       }
     ],
@@ -1294,10 +1293,10 @@
     "SignalType": 0
   },
   "1963": {
-    "x": 8417.36,
+    "x": 8429.86,
     "Routes": [
       {
-        "ARSCodes": "004667",
+        "ARSCodes": "004467",
         "NextSignal": "*"
       }
     ],
@@ -1389,7 +1388,7 @@
     "x": 8892.36,
     "Routes": [
       {
-        "ARSCodes": "000446",
+        "ARSCodes": "000444446",
         "NextSignal": "*"
       }
     ],
@@ -1786,7 +1785,12 @@
         "EnRou": true,
         "Switches": "TP1+",
         "NextSignal": "FIX",
-        "ARSCodes": "2004"
+        "ARSCodes": "2204"
+      },
+      {
+        "Lights": "5",
+        "ARSCodes": "2",
+        "Switches": "TP1-"
       },
       {
         "RouteName": "TP1-1",

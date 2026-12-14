@@ -112,6 +112,14 @@
         "ARSCodes": "2"
       },
       {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "1", "Switches": "KR1-,KR3-,KR6-", "EnRou": true
+      },
+      {
+        "NextSignal": "", "Lights": "3", "ARSCodes": "2", 
+        "PRou": "2", "Switches": "KR2-,KR4+,KR5+", "EnRou": true
+      },
+      {
 				"RouteName": "KR4-1", "Manual": true,
         "NextSignal": "*", "EnRou": true, "PRou": "1",
         "Switches": "KR1-,KR3-,KR6-",

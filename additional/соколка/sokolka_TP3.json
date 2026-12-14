@@ -81,7 +81,7 @@
     "SignalType": 8
   },
   "70": {
-    "x": 202,
+    "x": 201.5,
     "Routes": [
       {
         "NextSignal": "*",
@@ -114,7 +114,7 @@
 				"RouteName": "TP3-2", "NextSignal": "*",
         "Manual": true, "EnRou": true, "PRou": "2",
         "Switches": "TP2-,TP3-",
-        "Lights": "3-3-3-3-3-1", "ARSCodes": "222224"
+        "Lights": "3-3-3-3-3-3-3-1", "ARSCodes": "22222224"
       }
     ]
   }

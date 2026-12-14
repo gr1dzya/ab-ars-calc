@@ -61,7 +61,7 @@
     "Routes": [
       {
         "NextSignal": "*",
-        "ARSCodes": "04"
+        "ARSCodes": "4"
       }
     ],
     "Name": "TCSPPREOP",
@@ -108,7 +108,7 @@
     ],
     "Name": "pohui",
     "ARSOnly": true,
-    "FrontArsName": "1577",
+    "FrontArsName": "1575",
     "LensesStr": "",
     "Kanava": true,
     "SignalType": 6
@@ -465,5 +465,20 @@
     "DTM": true,
     "PassOcc": true,
     "Left": true
+  },
+  "28": {
+    "x": 222,
+    "Routes": [
+      {
+        "NextSignal": "*",
+        "ARSCodes": "2224"
+      }
+    ],
+    "Name": "GRIMAX_GAY",
+    "ARSOnly": true,
+    "Approve0": true,
+    "LensesStr": "",
+    "FrontArsName": "1577",
+    "SignalType": 6
   }
 }

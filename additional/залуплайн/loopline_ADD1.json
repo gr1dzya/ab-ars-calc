@@ -561,10 +561,10 @@
   "32": {
     "x": 6738.6,
     "Name": "KRA",
-    "LensesStr": "BYW-43-YRW-M",
+    "LensesStr": "BYW-M-YRW",
 		"Letter": "A",
     "noPogashenie": 0,
-		"Krons": "LNLN",
+		"Krons": "LNL",
     "Back": true,
     "LetterK": true,
     "Approve0": true,

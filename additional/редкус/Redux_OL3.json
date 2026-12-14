@@ -95,13 +95,13 @@
 				"RouteName": "OL3-1", "NextSignal": "*",
         "Manual": true, "EnRou": true, "PRou": "1",
         "Switches": "OL1-,OL3-", "RezabCommand": "suka",
-        "Lights": "3-3-3-3-2", "Rezab1": "3-3-3-3-1", "ARSCodes": "22224"
+        "Lights": "3-3-3-3-2", "PogashenieLights": "3-3-3-3-1", "ARSCodes": "22224"
       },
       {
 				"RouteName": "OL3-2", "NextSignal": "*",
         "Manual": true, "EnRou": true, "PRou": "2",
         "Switches": "OL2-,OL3+", "RezabCommand": "suka",
-        "Lights": "3-3-3-2", "Rezab1": "3-3-3-1", "ARSCodes": "2224"
+        "Lights": "3-3-3-2", "PogashenieLights": "3-3-3-1", "ARSCodes": "2224"
       }
     ]
   }
