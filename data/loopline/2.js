@@ -366,7 +366,7 @@ lines['loopline']['2'] = [
             { joint: '204',  name: '200', lenses: 'YY-GR', autostop: 1, guard: 60, service: 35,             y: '200', yg: 'NEXT_y', g: 'NEXT_g' },
             { joint: '202',  name: '198', lenses: 'YY-GR', autostop: 1, guard: 60,              left: true, y: '198', g: 'NEXT_yg' },
             { joint: '200',  name: '196', lenses: 'YY-GR', autostop: 1, guard: 60,              left: true, yg: '196' },
-            { joint: '220б', name: 'ПС-10', lenses: 'X', gmod: { LensesStr: "I", Krons: "L", OW: "[-7 0 -15]", FLeft: true } },
+            { joint: '220б', name: 'ПС-10', lenses: 'X', gmod: { LensesStr: "I", Krons: "L", OW: "[-7 0 -15]", FLeft: true, Routes: [{ Switches: "PN10+,PN8+" }] } },
             { joint: '196',  name: '194', lenses: 'X', autostop: 3 },
         ],
         switches: [

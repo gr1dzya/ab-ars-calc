@@ -116,7 +116,7 @@ lines['loopline']['1'] = [
     },
     {
         name: 'Пионерская',
-        arsDrawBreakpoint: 4,
+        arsDrawBreakpoint: 12,
         arsAllSteps: false,
         tStay: 25,
         K: 1,
@@ -279,7 +279,8 @@ lines['loopline']['1'] = [
             { x: -7.5 + 12.5 + 62.5 + 100 + 37.5, name: '123б', limit: 70, later: { 40: 1, 60: 1 }, gmod: { Routes: [{ RouteName: "PR1-1" }, { Switches: "PR3-", ARSCodes: "0004", NextSignal: "*" }, { Switches: "PR1-", ARSCodes: "004", NextSignal: "*" }, { RouteName: "PR1-V", ARSCodes: "004", NextSignal: "*", Manual: true }] } },
             { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125, name: '125', limit: 70 },
             { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225, name: '127', limit: 80, gmod: { RouteNumber: "1" } },
-            { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5, name: '127а', limit: 80 },
+            { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5 - 125, name: '127а', limit: 80 },
+            { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5, name: '127б', limit: 80 },
             { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5 + 225, name: '131', limit: 70 },
             { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5 + 225 + 112.5, name: '131а', limit: 70 },
             { x: -7.5 + 12.5 + 62.5 + 100 + 50 + 125 + 125 + 225 + 462.5 + 225 + 112.5 + 225, name: '133', limit: 70 },
@@ -316,7 +317,7 @@ lines['loopline']['1'] = [
                     ] 
                 } 
             },       
-            { joint: '125', name: 'ПР-127',lenses:'YWY-YGR-BW',guard: 80, service: 80, autostop: 1, y: '127а', g: 'NEXT_y', 
+            { joint: '125', name: 'ПР-127',lenses:'YWY-YGR-BW',guard: 80, service: 80, autostop: 1, y: '127б', g: 'NEXT_y', 
                 gmod: { 
                     LensesStr: "YWY-M-XGR-BW", Krons: "LNLD", ColorLens: true, 
                     Routes: [
@@ -327,7 +328,7 @@ lines['loopline']['1'] = [
                     ] 
                 } 
             },     
-            { joint: '127а', name: '131',  lenses:  'YY-GR',   guard: 80, service: 80, autostop: 3, y: '131а', g: 'NEXT_y' },       
+            { joint: '127б', name: '131',  lenses:  'YY-GR',   guard: 80, service: 80, autostop: 3, y: '131а', g: 'NEXT_y' },       
             { joint: '131а', name: '133',  lenses:  'YY-GR',   guard: 80, service: 80, autostop: 3, y: '133в',yg: 'NEXT_y', g: 'NEXT_yg' },          
             { joint: '133б', name: '135',  lenses:  'YY-GR',   guard: 80, service: 35, autostop: 3, left: true, shift: 10,y: '135', yg: 'NEXT_y', g: 'NEXT_yg' },          
             { joint: '133в', name: '137',  lenses:  'YY-GR',   guard: 70, service: 35, autostop: 1, left: true, shift: 18,y: '137', yg: 'NEXT_y', g: 'NEXT_yg' },          
