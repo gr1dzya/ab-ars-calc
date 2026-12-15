@@ -3,7 +3,7 @@ lines['crossline-redux_pony10'] = lines['crossline-redux_pony10'] || {};
 lines['crossline-redux_pony10']['2'] = [
     {
         name: 'Молодёжная',
-        arsDrawBreakpoint: 9,
+        arsDrawBreakpoint: 13,
         arsAllSteps: false,
         tStay: 0,
         K: 1,
@@ -17,10 +17,10 @@ lines['crossline-redux_pony10']['2'] = [
         },
         joints: [
             { x: 8.5, name: '6480', limit: 0, point: true },
-            { x: 8.5 + 75, name: '6312', limit: 60 },
-            { x: 8.5 + 75 + 50, name: '6314', limit: 70, point: true },
-            { x: 8.5 + 75 + 50 + 62.5, name: '6316', limit: 80, point: true, later: { 80: 1 } },
-            { x: 8.5 + 75 + 50 + 62.5 + 37.5, name: '6318', limit: 80, later: { 60: 1, 70: 1, 80: 2 } },
+            { x: 8.5 + 75, name: '6312', limit: 60, later: { 60: 2 } },
+            { x: 8.5 + 75 + 50, name: '6314', limit: 70, point: true, later: { 40: 2, 60: 1, 70: 1 } },
+            { x: 8.5 + 75 + 50 + 62.5, name: '6316', limit: 80, point: true, later: { 40: 2, 60: 1, 70: 1, 80: 1 } },
+            { x: 8.5 + 75 + 50 + 62.5 + 37.5, name: '6318', limit: 80, later: { 40: 1, 60: 1, 70: 1, 80: 2 } },
             { x: 8.5 + 75 + 50 + 62.5 + 37.5 + 125, name: '6320', limit: 80, point: true, later: { 60: 1, 70: 1, 80: 1 } },
             { x: 8.5 + 75 + 50 + 62.5 + 37.5 + 125 + 137.5, name: '6322', limit: 80, point: true, later: { 70: 1, 80: 1 } },
             { x: 8.5 + 75 + 50 + 62.5 + 37.5 + 125 + 137.5 + 137.5, name: '6324', limit: 80, later: { 70: 1, 80: 1 } },
@@ -91,9 +91,9 @@ lines['crossline-redux_pony10']['2'] = [
             { x: 1917 + 1.5 + 12.5 + 12.5 - 62.5 - 50 - 75 - 50 - 75, name: '6270', limit: 80 },
             { x: 1917 + 1.5 + 12.5 + 12.5 - 62.5 - 50 - 75 - 50, name: '6272', limit: 80 },
             { x: 1917 + 1.5 + 12.5 + 12.5 - 62.5 - 50 - 50, name: '6274', limit: 80, later: { 40: -1 } },
-            { x: 1917 + 1.5 + 12.5 + 12.5 - 62.5 - 50 + 12.5, name: '6276', limit: 70, later: { 40: -1 } },
-            { x: 1917 + 1.5 + 25 + 12.5 - 62.5, name: '6278', limit: 60, point: true, gmod: { Kanava: true, Routes: [{},{Switches: "OL2-",ARSCodes: "004", NextSignal: "*"}] } },
-            { x: 1917 + 1.5 + 25 + 12.5, name: '6280', limit: 60, point: true, gmod: { Kanava: true, Routes: [{},{Switches: "OL2-",ARSCodes: "0004", NextSignal: "*"}] } },
+            { x: 1917 + 1.5 + 12.5 + 12.5 - 62.5 - 50 + 12.5, name: '6276', limit: 70, later: { 40: -1 }, gmod: { Reducere: "OL2-" } },
+            { x: 1917 + 1.5 + 25 + 12.5 - 62.5, name: '6278', limit: 60, point: true, gmod: { Kanava: true, Reducere: "OL2-" } },
+            { x: 1917 + 1.5 + 25 + 12.5, name: '6280', limit: 60, point: true, gmod: { Kanava: true, Reducere: "OL2-" } },
             { x: 1917 + 1.5 + 25 + 25 + 50, name: '6112', limit: 40 },
             { x: 1917 + 1.5 + 25 + 25 + 50 + 50, name: '6114', limit: 0, point: true },
             { x: 1917 + 1.5 + 25 + 25 + 50 + 50 + 37.5, name: '6116', limit: 0, point: true },
@@ -126,7 +126,7 @@ lines['crossline-redux_pony10']['2'] = [
     },
     {
         name: 'Олимпийская',
-        arsDrawBreakpoint: 8,
+        arsDrawBreakpoint: 10,
         arsAllSteps: false,
         tStay: 25,
         K: 1,
@@ -206,9 +206,9 @@ lines['crossline-redux_pony10']['2'] = [
             { x: 1913 + 63 - 75 - 62.5 - 87.5 - 112.5 - 50, name: '156в', limit: 80, later: { 40: 1 } },
             { x: 1913 + 63 - 75 - 62.5 - 87.5 - 112.5 + 75 - 25, name: '156г', limit: 80 },
             { x: 1913 + 63 - 75 - 62.5 - 87.5 + 12.5, name: '154', limit: 70 },
-            { x: 1913.5 - 62.5, name: '152', limit: 70 },
-            { x: 1913.5 - 12.5 - 12.5, name: '150', limit: 60, gmod:{ Kanava: true, Routes:[{},{Switches: "RE2-", ARSCodes: "0004", NextSignal: "*"}]} },
-            { x: 1913.5 + 37.5, name: '148', limit: 60, gmod:{ Kanava: true, Routes:[{},{Switches: "RE2-", ARSCodes: "0004", NextSignal: "*"}]} },
+            { x: 1913.5 - 62.5, name: '152', limit: 70, gmod: { Reducere: "RE2-" } },
+            { x: 1913.5 - 12.5 - 12.5, name: '150', limit: 60, gmod: { Kanava: true, Reducere: "RE2-" } },// Routes:[{},{Switches: "RE2-", ARSCodes: "0004", NextSignal: "*"}]
+            { x: 1913.5 + 37.5, name: '148', limit: 60, gmod: { Kanava: true, Reducere: "RE2-" } },
             { x: 1913.5 + 75 + 25 - 12.5, name: '146', limit: 40 },
             { x: 1913.5 + 75 + 62.5 + 12.5, name: '144', limit: 0 },
             { x: 1913.5 + 75 + 62.5 + 100 + 12.5 - 12.5, name: '144а', limit: 0 },
@@ -221,7 +221,7 @@ lines['crossline-redux_pony10']['2'] = [
             { joint: '156в', name: 'РЕ-152', lenses: 'YYG-Rw', guard: 80, autostop: 1, left: true, y: '152', yg: 'NEXT_y', g: 'NEXT_yg' },
             { joint: '156г', name: 'РЕ-150', lenses: 'YYG-Rw', guard: 70, autostop: 1, shift: 5, left: true, y: '150', yg: 'NEXT_y', g: 'NEXT_g', },
             { joint: '154', name: 'РЕ-148', lenses: 'BYY-GRw', guard: 70, autostop: 1, left: true, y: '148', g: 'NEXT_yg', 
-                gmod: {Routes:[
+                gmod: {Routes: [
                     { PogashenieLights: "5-1", RouteName: "RE2-2", Switches: "RE2+" },
                     { Lights: "5", ARSCodes: "2", Switches: "RE2-" }
                 ]} 
@@ -256,8 +256,8 @@ lines['crossline-redux_pony10']['2'] = [
             { x: 1588 - 75 - 87.5 - 87.5 - 100, name: '140а', limit: 80 },
             { x: 1588 - 75 - 87.5 - 87.5, name: '138', limit: 80 },
             { x: 1588 - 75 - 87.5, name: '136', limit: 80 },
-            { x: 1588 - 58, name: '134', limit: 70 },
-            { x: 1588, name: '132', limit: 60, gmod: { Kanava: true, Routes: [{},{Switches: "OK2-",ARSCodes: "004", NextSignal: "*"}] } },
+            { x: 1588 - 58, name: '134', limit: 70, gmod: { Reducere: "OK2-" } },
+            { x: 1588, name: '132', limit: 60, gmod: { Kanava: true, Reducere: "OK2-" } },
             { x: 1588 + 75, name: '130', limit: 40 },
             { x: 1588 + 75 + 50, name: '128', limit: 0 },
             { x: 1588 + 75 + 50 + 100, name: '128а', limit: 0 },
@@ -388,13 +388,13 @@ lines['crossline-redux_pony10']['2'] = [
             { x: -6 + 75 + 50, name: '110', limit: 80, later: { 40: 2, 60: 2, 70: 1, 80: 1 } },
             { x: -6 + 75 + 50 + 300, name: '110а', limit: 80, later: { 40: 1, 60: 1 } },
             { x: -6 + 75 + 50 + 300 + 250, name: '110б', limit: 80, later: { 40: 3, 60: 3, 70: 3, 80: 3 } }, // 108
-            { x: -6 + 75 + 50 + 300 + 250 + 262.5, name: '108', limit: 80, later: { 60: 1  } },
-            { x: -6 + 75 + 50 + 300 + 250 + 262.5 + 125, name: '108а', limit: 80 },
+            { x: -6 + 75 + 50 + 300 + 250 + 262.5, name: '108', limit: 80, later: { 40: 1, 60: 1 } },
+            { x: -6 + 75 + 50 + 300 + 250 + 262.5 + 125, name: '108а', limit: 80, later: { 40: 1 } },
             { x: 1602 -8 - 62.5 - 125 - 112.5 - 100, name: '108б', limit: 80 },
             { x: 1602 -8 - 62.5 - 125 - 112.5, name: '106', limit: 80 },
             { x: 1602 -8 - 62.5 - 112.5, name: '1104', limit: 80 },
             { x: 1602 -8 - 62.5, name: '104', limit: 70, later: { 40: 2 } },
-            { x: 1602 -8, name: '102', limit: 60, gmod:{Routes:[{},{Switches: "PH2-", ARSCodes: "0004", NextSignal: "*"}]} },
+            { x: 1602 -8, name: '102', limit: 60, gmod: { Reducere: "PH2-" } },
             { x: 1602 -8 + 87.5, name: '102а', limit: 40 },
             { x: 1602 -8 + 87.5 + 25, name: '1102', limit: 0 },
             { x: 1602 -8 + 87.5 + 25 + 50, name: '100', limit: 0 },
@@ -415,7 +415,7 @@ lines['crossline-redux_pony10']['2'] = [
                     ] 
                 } 
             },
-            { joint: '104', name: '1102', lenses: 'GR', guard: 60, noRY: true, autostop: 1, shift: 13, g: '1102', gmod: { SignalType: 8, Krons: "L", LetterK: true } }, //, Double: true, DoubleL: true
+            { joint: '104', name: '1102', lenses: 'GR', guard: 60, noRY: true, autostop: 1, shift: 13, g: '1102', gmod: { SignalType: 8, Krons: "L", LetterK: true, Routes: [{},{ Lights: "2-2-2-2-1", NextSignal: "*", ARSCodes: "00004", Switches: "PH2-" }] } }, //, Double: true, DoubleL: true
             { joint: '102а', name: '100м', lenses: 'x', guard: 35, autostop: 1 },
         ],
         mks: [
@@ -514,7 +514,7 @@ lines['crossline-redux_pony10']['2'] = [
             { x: 1567 - 62.5 - 100, name: '78', limit: 80, later: { 40: 1 } },
             { x: 1567 - 62.5, name: '76', limit: 60 },
             { x: 1567, name: '74д', limit: 60, gmod: { Kanava: true, Routes: [{},{Switches: "MJ2-", ARSCodes: "0", NextSignal: "TCFIX0"}] } }, // 2я часть приема
-            { x: 1567 + 62.5, name: '74', limit: 40, gmod:{Routes:[{ARSCodes:"2"}]} }, //md72
+            { x: 1567 + 62.5, name: '74', limit: 40 }, //md72
             { x: 1567 + 62.5 + 50, name: '72', limit: 0, gmod:{ Routes:[{ARSCodes:"4"}], RouteNumber: "2" } },
         ],
         signals: [
@@ -529,9 +529,9 @@ lines['crossline-redux_pony10']['2'] = [
                 gmod: { 
                     Krons: "LNLNLN", LensesStr: "WY-34-GR-I-K-2", Led: true, noPogashenie: 0,
                     Routes: [
-                        {   Lights: "4", Switches: "MJ2-,MJ4-,MJ5-", EnRou: true, PRou: "3" },
+                        {   RouteName: "MJ2P", Lights: "4-42", Switches: "MJ2+", NextSignal: "*"},
+                        {   Lights: "4", Switches: "MJ2-,MJ4-,MJ5-", EnRou: true, PRou: "3", ARSCodes: "2"},
                         {   Lights: "4", Switches: "MJ2-,MJ4+,MJ6+", EnRou: true, PRou: "4", ARSCodes: "2" },
-                        {   RouteName: "MJ2P", Lights: "4-42", Switches: "MJ2+", ARSCodes: "24", NextSignal: "*"},
                         {
                             RouteName: "MJ2-2", NextSignal: "*", Manual: true,
                             EnRou: true, PRou: "2", Switches: "MJ2+", 

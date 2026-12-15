@@ -3,7 +3,7 @@ lines['crossline-redux_pony10'] = lines['crossline-redux_pony10'] || {};
 lines['crossline-redux_pony10']['1'] = [
     {
         name: 'Международная',
-        arsDrawBreakpoint: 1,
+        arsDrawBreakpoint: 7,
         arsAllSteps: false,
         tStay: 25,
         K: 1,
@@ -18,9 +18,9 @@ lines['crossline-redux_pony10']['1'] = [
             //{ x: 0 - 50 - 50, name: '27', limit: 40 },
             { x: 0 - 50, name: '29', limit: 40 },
             { x: 0 + 12.5, name: '31', limit: 40, gmod: {Kanava: true} },
-            { x: 0 + 75, name: '33', limit: 60 },
-            { x: 0 + 75 + 50, name: '35', limit: 70 },
-            { x: 0 + 75 + 50 + 75, name: '35а', limit: 80 },
+            { x: 0 + 75, name: '33', limit: 60, later: { 60: 1 } },
+            { x: 0 + 75 + 50 + 12.5, name: '35', limit: 70, later: { 40: 1, 60: 1, 70: 1 } },
+            { x: 0 + 75 + 50 + 75, name: '35а', limit: 80, later: { 40: 1, 60: 1, 70: 1 } },
             { x: 0 + 75 + 50 + 75 + 275, name: '35б', limit: 80 },
             { x: 1450 - 62.5 - 62.5 - 75 - 87.5 - 100 - 125 - 212.5, name: '37', limit: 80 },
             { x: 1450 - 62.5 - 62.5 - 75 - 87.5 - 100 - 125, name: '37а', limit: 80 },
@@ -52,7 +52,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Парк Культуры',
-        arsDrawBreakpoint: 1,
+        arsDrawBreakpoint: 8,
         arsAllSteps: false,
         tStay: 25,
         interval: 44,
@@ -65,11 +65,11 @@ lines['crossline-redux_pony10']['1'] = [
             1974: 'T',
         },
         joints: [
-            { x: 3, name: '45', limit: 60 },
-            { x: 3 + 75, name: '47', limit: 60 },
-            { x: 3 + 75 + 50, name: '49', limit: 70 },
-            { x: 3 + 75 + 50 + 25, name: '51', limit: 80 },
-            { x: 3 + 75 + 50 + 25 + 50, name: '51а', limit: 80 },
+            { x: 3, name: '45', limit: 0 },
+            { x: 3 + 75, name: '47', limit: 60, later: { 60: 1 } },
+            { x: 3 + 75 + 50, name: '49', limit: 70, later: { 40: 1 } },
+            { x: 3 + 75 + 50 + 25, name: '51', limit: 80, later: { 40: 1 } },
+            { x: 3 + 75 + 50 + 25 + 50, name: '51а', limit: 80, later: { 40: 1 } },
             { x: 3 + 75 + 50 + 25 + 50 + 37.5, name: '51б', limit: 80 },
             { x: 3 + 75 + 50 + 25 + 50 + 37.5 + 125, name: '51в', limit: 80 },
             { x: 3 + 75 + 50 + 25 + 50 + 37.5 + 125 + 312.5, name: '53', limit: 80 },
@@ -104,7 +104,7 @@ lines['crossline-redux_pony10']['1'] = [
             { joint: '61',  name: 'ПХ-65', lenses: 'YY-GR-w', guard: 70, service: 25, autostop: 3, left: true, y: '65', yg: 'NEXT_y', g: 'SECOND_yg', gmod: { SignalType: 7, Pole: 3, OnPoleZ: 25 } },
             { joint: '61а', name: 'ПХ-67', lenses: 'YY-GR-w', guard: 60, service: 25, autostop: 1, left: true, y: '67', yg: 'NEXT_y', g: 'NEXT_g', gmod: { SignalType: 7, Pole: 3 } },
             { joint: '63',  name: 'ПХ-69', lenses: 'YY-GR-w', guard: 60, service: 25, autostop: 1, left: true, y: '69', yg: 'NEXT_y', g: 'NEXT_g', gmod: { SignalType: 7, Pole: 3 } },
-            { joint: '65',  name: 'ПХ-71', lenses:  'YGR-w',  guard: 60, service: 25, autostop: 1, shift: 25, y: '71а', g: 'NEXT_yg', gmod: { SignalType: 7, Routes:[{PogashenieLights: "3-2"}] } },
+            { joint: '65',  name: 'ПХ-71', lenses:  'YGR-w',  guard: 60, service: 25, autostop: 1, shift: 25, y: '71а', g: 'NEXT_yg', gmod: { SignalType: 7, PogashenieLights: ['2'] } },//, Routes:[{PogashenieLights: "3-2"}]
             { joint: '67',  name: 'ПХ-73', lenses: 'YY-GR-w', guard: 60, autostop: 1, shift: 13, yg: '73', gmod: { SignalType: 7, Pole: 3 } },
             { joint: '71а', name: 'ПХ-75МГ', lenses: 'x', guard: 35, autostop: 1 },
             { joint: '67',  name: 'ОП', lenses: 'ZR', autostop: 3, shift: -17, left: true, back: true, gmod: { name: 'PTOP', SignalType: 7, Letter: "OP", DTM: true, noPogashenie: 0 } },
@@ -115,7 +115,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Политехническая',
-        arsDrawBreakpoint: 6,
+        arsDrawBreakpoint: 10,
         arsAllSteps: false,
         tStay: 25,
         K: 1.5,
@@ -157,9 +157,10 @@ lines['crossline-redux_pony10']['1'] = [
         signals: [
             { joint: '71а', name: 'ПХ-75МГ', lenses: 'ZWY-YGR-ZW', guard: 35, autostop: 3, left: true, y: '75г', yg: 'NEXT_y', g: 'NEXT_yg', 
                 gmod: {
-                    LensesStr: "XWY-13-YGR-XW", Krons: "LNLD", Street: true, Led: true, 
+                    LensesStr: "XWY-13-YGR-XW", Krons: "LNLD", Street: true, Led: true, PogashenieLights: ['5', [1], true],
                     Routes:[
                         { PogashenieLights: "6-64-64-64-64-64-64-5", RouteName: "PH1-1", Switches: "PH1+,PH3+" },
+                        { Lights: "6-64", RouteName: "PH1P", Switches: "PH1+,PH3+", Manual: true, NextSignal: "*", ARSCodes: "20004" },
                         { Lights: "6-6-6-6-6-6-6-2", RouteName: "PH1-V", Switches: "PH1+,PH3+", Manual: true, NextSignal: "*", ARSCodes: "22222226", EnRou: true, PRou: "1" },
                         { Lights: "6-6-6-6-6-2", RouteName: "PH1-3", Switches: "PH1+,PH3-", Manual: true, NextSignal: "*", ARSCodes: "222224", EnRou: true, PRou: "3" },
                         { Lights: "6", ARSCodes: "2", Switches: "PH1-" }
@@ -168,9 +169,9 @@ lines['crossline-redux_pony10']['1'] = [
             },
             { joint: '75б', name: '77', lenses: 'ZYY-GR',guard: 80, autostop: 3, left: true, y: '77', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
             { joint: '75г', name: '79', lenses: 'YY-GR', guard: 80, autostop: 3, left: true, y: '79', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
-            { joint: '77',  name: '81', lenses: 'YY-GR', guard: 60, autostop: 3, y: '81', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
+            { joint: '77',  name: '81', lenses: 'YY-GR', guard: 60, autostop: 3, left: true, y: '81', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
             { joint: '79',  name: '83', lenses: 'YY-GR', guard: 60, autostop: 3, left: true, y: '83а', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
-            { joint: '81',  name: '85', lenses: 'YY-GR', guard: 60, autostop: 3, shift: 12, y: '85а', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
+            { joint: '81',  name: '85', lenses: 'YY-GR', guard: 60, autostop: 3, left: true, shift: 12, y: '85а', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
             { joint: '83',  name: '87', lenses: 'YY-GR', guard: 60, autostop: 3, left: true, shift: 13, y: '87', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Double: true, Pole: 1, Led: true } },
             { joint: '83а', name: '89', lenses: 'YY-GR', guard: 60, autostop: 3, left: true, y: '89', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Double: true, Pole: 1, Led: true } },
             { joint: '85а', name: '91', lenses: 'YY-GR', guard: 60, autostop: 1, shift: 13, left: true, Double: true, y: '91', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Double: true, Pole: 1, Led: true } },
@@ -186,7 +187,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Проспект Суворова',
-        arsDrawBreakpoint: 1,
+        arsDrawBreakpoint: 8,
         arsAllSteps: false,
         tStay: 25,
         K: 1,
@@ -199,9 +200,9 @@ lines['crossline-redux_pony10']['1'] = [
         joints: [
             { x: 18 - 62.5, name: '93', limit: 0, gmod: {Kanava: true} },
             { x: 18, name: '95', limit: 60, gmod: {Kanava: true} },
-            { x: 18 + 50, name: '97', limit: 60 },
-            { x: 18 + 50 + 50, name: '99', limit: 70 },
-            { x: 18 + 50 + 50 + 25, name: '101', limit: 70 },
+            { x: 18 + 50, name: '97', limit: 60, later: { 60: 1 } },
+            { x: 18 + 50 + 50, name: '99', limit: 70, later: { 40: 2, 60: 1 } },
+            { x: 18 + 50 + 50 + 25, name: '101', limit: 70, later: { 40: 1 } },
             { x: 18 + 50 + 50 + 25 + 100, name: '101а', limit: 80 },
             { x: 18 + 50 + 50 + 25 + 100 + 100, name: '101б', limit: 80 },
             { x: 18 + 50 + 50 + 25 + 100 + 100 + 250, name: '103', limit: 80 },
@@ -223,7 +224,7 @@ lines['crossline-redux_pony10']['1'] = [
             { joint: '97',  name: '101М', lenses: 'ZY-GR',  guard: 35, autostop: 3, y: '101б', g: 'NEXT_y', gmod: { Pole: 1, Led: true } },
             { joint: '101б', name: '103', lenses:  'YGR',   guard: 80, autostop: 3, y: '103', g: 'NEXT_y', gmod: { Pole: 1, Led: true } },
             { joint: '103',  name: '105', lenses:  'YGR',   guard: 80, autostop: 3, y: '105', g: 'NEXT_y', gmod: { Pole: 1, Led: true } },
-            { joint: '105',  name: '107М', lenses: 'ZY-GR', guard: 80, autostop: 3, y: '107', g: 'NEXT_y', gmod: { Pole: 1, Led: true } },
+            { joint: '105',  name: '107М',lenses: 'ZY-GR',  guard: 80, autostop: 3, y: '107', g: 'NEXT_y', gmod: { Pole: 1, Led: true } },
             { joint: '107',  name: '109', lenses: 'YYG-RZ', guard: 80, autostop: 3, y: '109а', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Led: true } },
             { joint: '109',  name: '111', lenses: 'YYG-RZ', guard: 80, autostop: 3, shift: 20, y: '111', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Led: true } },
             { joint: '109а', name: '113', lenses: 'YYG-RZ', guard: 80, autostop: 3, shift: 20, y: '113', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Led: true } },
@@ -269,17 +270,17 @@ lines['crossline-redux_pony10']['1'] = [
             { x: 1552 -3 + 75 + 62.5 + 75, name: '139а', limit: 0 },
         ],
         signals: [
-            { joint: '119а', name: '121М', lenses: 'ZY-GR', guard: 35, autostop: 3, y: '121б', g: 'NEXT_y', gmod: { LetterK: true, Led: true } },
-            { joint: '121б', name: '123', lenses: 'YGR', guard: 80, autostop: 3, y: '123а', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
-            { joint: '123', name: '125', lenses: 'YGR', guard: 80, autostop: 3, y: '125', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
-            { joint: '123а', name: '127', lenses: 'YGR', guard: 80, autostop: 3, y: '127а', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
-            { joint: '127', name: '129', lenses: 'YY-GR', guard: 80, autostop: 3, shift: 11, y: '129', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
+            { joint: '119а', name: '121М',lenses: 'ZY-GR', guard: 35, autostop: 3, y: '121б', g: 'NEXT_y', gmod: { LetterK: true, Led: true } },
+            { joint: '121б', name: '123', lenses:  'YGR',  guard: 80, autostop: 3, y: '123а', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
+            { joint: '123',  name: '125', lenses:  'YGR',  guard: 80, autostop: 3, y: '125', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
+            { joint: '123а', name: '127', lenses:  'YGR',  guard: 80, autostop: 3, y: '127а', g: 'NEXT_y', gmod:{Pole:1, Led: true} },
+            { joint: '127',  name: '129', lenses: 'YY-GR', guard: 80, autostop: 3, shift: 11, y: '129', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
             { joint: '127а', name: 'ОК-131', lenses: 'YYG-Rw', guard: 70, autostop: 3, shift: 5, y: '131', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, Led: true } },
-            { joint: '129', name: 'ОК-133', lenses: 'YYG-Rw', guard: 70, autostop: 1, shift: 19, y: '133', yg: 'NEXT_y', g: 'NEXT_g', gmod:{ Pole: 1, Led: true } },
-            { joint: '131', name: 'ОК-135', lenses: 'YG-Rw', guard: 60, autostop: 1, y: '135', g: 'NEXT_yg', gmod:{ Pole: 1, Led: true, Routes:[{PogashenieLights: "3-2"}] } },
-            { joint: '133', name: 'ОК-137', lenses: 'YYG-Rw', guard: 60, autostop: 1, yg: '137', gmod: { Pole: 1, Led: true } },
-            { joint: '137', name: 'OK-139М', lenses: 'x', guard: 35, autostop: 3 },
-            { joint: '133', name: 'ОП', lenses: 'ZR', autostop: 3, back: true, row: 3.7, gmod: { name: 'OKOP', Letter: "OP", DTM: true, noPogashenie: 0 } },
+            { joint: '129',  name: 'ОК-133', lenses: 'YYG-Rw', guard: 70, autostop: 1, shift: 19, y: '133', yg: 'NEXT_y', g: 'NEXT_g', gmod:{ Pole: 1, Led: true } },
+            { joint: '131',  name: 'ОК-135', lenses: 'YG-Rw',  guard: 60, autostop: 1, y: '135', g: 'NEXT_yg', gmod:{ Pole: 1, Led: true, PogashenieLights: ['2'] } }, //, Routes:[{PogashenieLights: "3-2"}]
+            { joint: '133',  name: 'ОК-137', lenses: 'YYG-Rw', guard: 60, autostop: 1, yg: '137', gmod: { Pole: 1, Led: true } },
+            { joint: '137',  name: 'OK-139М',lenses: 'x', guard: 35, autostop: 3 },
+            { joint: '133',  name: 'ОП', lenses: 'ZR', autostop: 3, back: true, row: 3.7, gmod: { name: 'OKOP', Letter: "OP", DTM: true, noPogashenie: 0 } },
         ],
         mks: [
             { x: 72.5 + 87.5 + 11, name: '3МК' },
@@ -287,7 +288,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Октябрьская',
-        arsDrawBreakpoint: 5,
+        arsDrawBreakpoint: 6,
         tStay: 25,
         K: 1,
         interval: 44,
@@ -359,7 +360,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Речная',
-        arsDrawBreakpoint: 1,
+        arsDrawBreakpoint: 6,
         tStay: 25,
         K: 1,
         interval: 44,
@@ -377,8 +378,8 @@ lines['crossline-redux_pony10']['1'] = [
         joints: [
             { x: 6.5, name: '151', limit: 0 },
             { x: 6.5 + 75 -2.5, name: '153', limit: 60, later: { 60: 1 } },
-            { x: 6.5 + 75 + 62.5, name: '155', limit: 70, later: { 40: 1, 60: 1, 70: 1 }, gmod: { RouteNumber: "1", Routes: [{},{Switches: "RE3-", ARSCodes: "0004", NextSignal: "*"}] } },
-            { x: 6.5 + 75 + 62.5 + 75, name: '155а', limit: 80, later: { 40: 1, 60: 1 }, gmod: { Routes: [{},{Switches: "RE3-", ARSCodes: "004", NextSignal: "*"}] } },
+            { x: 6.5 + 75 + 62.5, name: '155', limit: 70, later: { 40: 1, 60: 1 }, gmod: { RouteNumber: "1", Routes: [{},{Switches: "RE3-", ARSCodes: "0004", NextSignal: "*"}] } },
+            { x: 6.5 + 75 + 62.5 + 75, name: '155а', limit: 80, later: { 40: 1 }, gmod: { Routes: [{},{Switches: "RE3-", ARSCodes: "004", NextSignal: "*"}] } },
             { x: 6.5 + 75 + 62.5 + 75 + 175, name: '155б', limit: 80 },
             { x: 6.5 + 75 + 62.5 + 75 + 175 + 250, name: '157', limit: 80 },
             { x: 6.5 + 75 + 62.5 + 75 + 175 + 250 + 375, name: '159', limit: 80 },
@@ -396,23 +397,23 @@ lines['crossline-redux_pony10']['1'] = [
         signals: [
             { joint: '153', name: 'РЕ-155м', lenses: 'BWY-YGR-Zw', guard: 35, autostop: 3, left: true, y: '155б', g: 'NEXT_g', 
                 gmod: { 
-                    LensesStr: "BWY-M-YGR-XW", OW: "[25 0 -5]", Kanava: true, Krons: "LNLN",
-                    Routes:[
-                        { PogashenieLights: "6-46-46-46-1", RouteName: "RE1-1", Switches: "RE3+" },
-                        { Lights: "6-6-6-6-2", PogashenieLights: "6-6-6-6-1", RouteName: "RE1-V", Switches: "RE3+", EnRou: true, PRou: "V", NextSignal: "*", Manual: true },
+                    LensesStr: "BWY-M-YGR-XW", OW: "[25 0 -5]", Kanava: true, Krons: "LNLN", PogashenieLights: ['1', [1, 2], true],
+                    Routes: [
+                        { RouteName: "RE1-1", Switches: "RE3+" }, //PogashenieLights: "6-46-46-46-1", 
+                        { Lights: "6-6-6-6-2", RouteName: "RE1-V", Switches: "RE3+", EnRou: true, PRou: "V", NextSignal: "*", Manual: true }, //PogashenieLights: "6-6-6-6-1", 
                         { Lights: "6", ARSCodes: "2", Switches: "RE3-" } 
                     ] 
                 }
             },
-            { joint: '155б', name: '157', lenses: 'YGR', guard: 80, autostop: 3, g: '157' },
-            { joint: '157', name: '159м', lenses: 'YY-GR', guard: 80, autostop: 3, y: '159', g: 'NEXT_y' },
-            { joint: '159', name: '161', lenses: 'YY-GR', guard: 80, autostop: 1, y: '161б', yg: 'NEXT_y', g: 'NEXT_yg' },
-            { joint: '161а', name: '163', lenses: 'YY-GR', guard: 70, autostop: 3, shift: 20, y: '163', yg: 'NEXT_y', g: 'NEXT_yg' },
+            { joint: '155б', name: '157', lenses:  'YGR',   guard: 80, autostop: 3, g: '157' },
+            { joint: '157', name: '159м', lenses: 'YY-GR',  guard: 80, autostop: 3, y: '159', g: 'NEXT_y' },
+            { joint: '159',  name: '161', lenses: 'YY-GR',  guard: 80, autostop: 1, y: '161б', yg: 'NEXT_y', g: 'NEXT_yg' },
+            { joint: '161а', name: '163', lenses: 'YY-GR',  guard: 70, autostop: 3, shift: 20, y: '163', yg: 'NEXT_y', g: 'NEXT_yg' },
             { joint: '161б', name: '165', lenses: 'YYG-RZ', guard: 60, autostop: 3, y: '165', yg: 'NEXT_y', g: 'NEXT_yg' },
-            { joint: '163', name: '167', lenses: 'YYG-RZ', guard: 60, autostop: 1, y: '167', yg: 'NEXT_y', g: 'NEXT_g' },
-            { joint: '165', name: '169', lenses: 'YYG-RZ', guard: 60, autostop: 1, y: '169', g: 'NEXT_yg' },
-            { joint: '167', name: '171', lenses: 'ZYY-GRZ', guard: 60, autostop: 1, yg: '171' },
-            { joint: '171', name: '137м', lenses: 'x', guard: 35, autostop: 1 },
+            { joint: '163',  name: '167', lenses: 'YYG-RZ', guard: 60, autostop: 1, y: '167', yg: 'NEXT_y', g: 'NEXT_g' },
+            { joint: '165',  name: '169', lenses: 'YYG-RZ', guard: 60, autostop: 1, y: '169', g: 'NEXT_yg' },
+            { joint: '167',  name: '171', lenses: 'ZYY-GRZ',guard: 60, autostop: 1, yg: '171' },
+            { joint: '171',  name: '137м', lenses: 'x', guard: 35, autostop: 1 },
         ],
         mks: [
             { x: 447.5 - 47, name: '15МК' },
@@ -436,11 +437,11 @@ lines['crossline-redux_pony10']['1'] = [
         },
         joints: [
             { x: -2 - 25, name: '169', limit: 0, gmod: {Kanava: true} },
-            { x: -2 + 75, name: '171', limit: 60 },
-            { x: -2 + 75 + 75, name: '173', limit: 70, point: true, later: { 70: 1 } },
-            { x: -2 + 75 + 75 + 50, name: '6115', limit: 80, point: true, later: { 70: 1, 80: 1 } },
-            { x: -2 + 75 + 75 + 50 + 100, name: '6117', limit: 80, later: { 70: 1, 80: 1 } },
-            { x: -2 + 75 + 75 + 50 + 100 + 50, name: '6119', limit: 80, point: true, later: { 70: 1, 80: 1 } },
+            { x: -2 + 75, name: '171', limit: 60, later: { 60: 3 } },
+            { x: -2 + 75 + 75, name: '173', limit: 70, point: true, later: { 40: 3, 60: 1, 70: 1 } },
+            { x: -2 + 75 + 75 + 50, name: '6115', limit: 80, point: true, later: { 40: 2, 60: 1, 70: 1, 80: 1 } },
+            { x: -2 + 75 + 75 + 50 + 100, name: '6117', limit: 80, later: { 40: 1, 70: 1, 80: 1 } },
+            { x: -2 + 75 + 75 + 50 + 100 + 50, name: '6119', limit: 80, point: true, later: { 40: 1, 70: 1, 80: 1 } },
             { x: -2 + 75 + 75 + 50 + 100 + 50 + 137.5, name: '6121', limit: 80, point: true, later: { 70: 1, 80: 1 } },
             { x: -2 + 75 + 75 + 50 + 100 + 50 + 137.5 + 137.5, name: '6153', limit: 80, later: { 70: 1, 80: 1 } },
             { x: 1988 +22.5 - 62.5 - 37.5 - 62.5 - 100 - 87.5 - 75 - 137.5 - 137.5 - 137.5 - 137.5 - 137.5 - 137.5, name: '6155', limit: 80, point: true, later: { 70: 1, 80: 1 } },
@@ -461,16 +462,16 @@ lines['crossline-redux_pony10']['1'] = [
             { x: 1988 +22.5 + 62.5 + 75 + 100, name: '6215', limit: 0, point: true },
         ],
         signals: [
-            { joint: '171', name: '137м', lenses: 'YY-GRZ', guard: 35, autostop: 3, y: '6121', g: 'NEXT_g', gmod: { Types: "86", Krons: "SL" } },
-            { joint: '6117', name: '613м', lenses: 'YGR', guard: 80, autostop: 3, g: '6155', gmod: { SignalType: 8 } },
+            { joint: '171', name: '137м', lenses:'YY-GRZ',guard: 35, autostop: 3, y: '6121', g: 'NEXT_g', gmod: { Types: "86", Krons: "SL" } },
+            { joint: '6117', name: '613м',lenses: 'YGR',  guard: 80, autostop: 3, g: '6155', gmod: { SignalType: 8 } },
             { joint: '6153', name: '615', lenses: 'YYGR', guard: 80, autostop: 3, y: '6161', g: 'NEXT_g', gmod: { Pole: 1, SignalType: 8 } },
-            { joint: '6159', name: '617', lenses: 'YGR', guard: 80, autostop: 1, g: '6167', gmod: { SignalType: 8 } },
+            { joint: '6159', name: '617', lenses: 'YGR',  guard: 80, autostop: 1, g: '6167', gmod: { SignalType: 8 } },
             { joint: '6165', name: '619', lenses: 'YYGR', guard: 80, service: 35, autostop: 3, shift: 15, y: '6171', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, SignalType: 8 } },
-            { joint: '6167', name: 'ОЛ-6111', lenses: 'YYGRw', guard: 80, service: 35, autostop: 3, y: '6173', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1 } },
-            { joint: '6169', name: 'ОЛ-6113', lenses: 'YYGRw', guard: 80, service: 35, autostop: 1, shift: 14, y: '6175', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1 } },
-            { joint: '6171', name: 'ОЛ-6115', lenses: 'YYGRw', guard: 70, service: 35, autostop: 1, shift: 13, y: '6177', yg: 'NEXT_y', g: 'NEXT_g', gmod: { SignalType: 8, Pole: 1 } },
-            { joint: '6173', name: 'ОЛ-6117', lenses: 'BYY-GRw', guard: 60, service: 35, autostop: 1, y: '6179', g: 'NEXT_yg', gmod: { SignalType: 8, Routes:[{PogashenieLights: "5-5-1"}]} },
-            { joint: '6177', name: 'ОЛ-6119', lenses: 'YYGRw', guard: 60, autostop: 1, shift: 20, yg: '6211', gmod: { SignalType: 8, Pole: 1, OW: '[-21 0 -10]' } },
+            { joint: '6167', name: 'ОЛ-6111', lenses:  'YYGRw',  guard: 80, service: 35, autostop: 3, y: '6173', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1 } },
+            { joint: '6169', name: 'ОЛ-6113', lenses:  'YYGRw',  guard: 80, service: 35, autostop: 1, shift: 14, y: '6175', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1 } },
+            { joint: '6171', name: 'ОЛ-6115', lenses:  'YYGRw',  guard: 70, service: 35, autostop: 1, shift: 13, y: '6177', yg: 'NEXT_y', g: 'NEXT_g', gmod: { SignalType: 8, Pole: 1 } },
+            { joint: '6173', name: 'ОЛ-6117', lenses: 'BYY-GRw', guard: 60, service: 35, autostop: 1, y: '6179', g: 'NEXT_yg', gmod: { SignalType: 8, PogashenieLights: ['1', [1], false, 1] } }, //Routes:[{PogashenieLights: "5-5-1"}]
+            { joint: '6177', name: 'ОЛ-6119', lenses:  'YYGRw',  guard: 60, autostop: 1, shift: 20, yg: '6211', gmod: { SignalType: 8, Pole: 1, OW: '[-21 0 -10]' } },
             { joint: '6211', name: 'ОЛ-621М', lenses: 'X', guard: 35, autostop: 3 },
             { joint: '6175', name: 'ОП', lenses: 'R', autostop: 3, back: true, row: 3.7, gmod: { SignalType: 8, name: 'OLOP', Letter: "OP", DTM: true, LetterK: true, noPogashenie: 0 } },
         ],
@@ -480,7 +481,7 @@ lines['crossline-redux_pony10']['1'] = [
     },
     {
         name: 'Олимпийская',
-        arsDrawBreakpoint: 1,
+        arsDrawBreakpoint: 9,
         arsAllSteps: false,
         tStay: 0,
         K: 1,
@@ -521,15 +522,15 @@ lines['crossline-redux_pony10']['1'] = [
         signals: [
             { joint: '6211', name: 'ОЛ-621М', lenses: 'BWYGRWM', guard: 35, autostop: 3, g: '6219', 
                 gmod: { 
-                    SignalType: 8, Pole: 1, OnPoleZ: 10, 
+                    SignalType: 8, Pole: 1, OnPoleZ: 10, PogashenieLights: ['1', [1, 3], true],
                     Routes: [
-                        {   RouteName: "OL1-1", Switches: "OL1+", PogashenieLights: "5-53-53-53-53-1" },
+                        {   RouteName: "OL1-1", Switches: "OL1+" }, //, PogashenieLights: "5-53-53-53-53-1"
                         {
                             Switches: "OL1-,OL3-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "3"
                         },
                         {
                             RouteName: "OL1-3", NextSignal: "OLFIX3", Manual: true, RezabCommand: "suka",
-                            Switches: "OL1-,OL3-", Lights: "5-5-5-2", ARSCodes: "2224", PogashenieLights: "5-5-5-1"
+                            Switches: "OL1-,OL3-", Lights: "5-5-5-2", ARSCodes: "2224" //, PogashenieLights: "5-5-5-1"
                         },
                         {   RouteName: "OL1P", Lights: "5-53", Switches: "OK1+", ARSCodes: "24", NextSignal: "TCFIX1", Manual: true }
                     ]
@@ -604,17 +605,17 @@ lines['crossline-redux_pony10']['1'] = [
             { joint: '6363', name: '639', lenses: 'YYGR', guard: 80, autostop: 3, left: true, y: '6369', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, SignalType: 8 } },
             { joint: '6365', name: 'МО-6311', lenses: 'YYGRw', guard: 80, autostop: 3, left: true, y: '6373', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, SignalType: 8 } },
             { joint: '6367', name: 'МО-6313', lenses: 'YYGRw', guard: 80, autostop: 1, left: true, y: '6375', yg: 'NEXT_y', g: 'NEXT_yg', gmod: { Pole: 1, SignalType: 8 } },
-            { joint: '6369', name: 'МО-6315', lenses: 'BYYGRw',guard: 70, autostop: 1, left: true, y: '6377', yg: 'NEXT_y', g: 'NEXT_g', gmod: { Pole: 1, SignalType: 8, Routes:[{PogashenieLights: "5-1"}] } },
+            { joint: '6369', name: 'МО-6315', lenses: 'BYYGRw',guard: 70, autostop: 1, left: true, y: '6377', yg: 'NEXT_y', g: 'NEXT_g', gmod: { Pole: 1, SignalType: 8, PogashenieLights: ['1'] } },//, Routes:[{PogashenieLights: "5-1"}]
             { joint: '6371', name: 'МО-6317', lenses: 'YYGRw', guard: 70, autostop: 1, left: true, y: '6379', g: 'NEXT_yg', gmod: { Pole: 1, SignalType: 8 } },
             { joint: '6375', name: 'МО-6319', lenses: 'YYGRw', guard: 70, autostop: 1, left: true, shift: 16, yg: '6411', gmod: { Pole: 1, SignalType: 8 } },
-            { joint: '6411', name: 'МО-641', lenses: 'BWZY-ZRWM', guard: 35, autostop: 3, 
+            { joint: '6411', name: 'МО-641',  lenses: 'BWZY-ZRWM', guard: 35, autostop: 3, 
                 gmod: { 
-                    noPogashenie: 0, SignalType: 8,
+                    SignalType: 8, PogashenieLights: ['1', [2, 5, 6], true],
                     Routes: [
-                        {   RouteName: "MO1P", Lights: "6-64", Switches: "MO1+" },
+                        {   RouteName: "MO1P", Lights: "6-64", noPogashenie: true, Switches: "MO1+" },
                         {   
                             RouteName: "MO1-1", Switches: "MO1+", NextSignal: "*", Manual: true, EnRou: true, PRou: "1", 
-                            Lights: "6-6-6-6-2", PogashenieLights: "6-6-6-6-1", ARSCodes: "22224", RezabCommand: "suka" 
+                            Lights: "6-6-6-6-2", ARSCodes: "22224" //, PogashenieLights: "6-6-6-6-1"
                         },
                         {
                             EnRou: true, PRou: "3", Switches: "MO1-,MO3+,MO5+", 
@@ -627,12 +628,12 @@ lines['crossline-redux_pony10']['1'] = [
                         {
                             RouteName: "MO1-3", NextSignal: "MOFIX3", Manual: true,
                             EnRou: true, PRou: "3", Switches: "MO1-,MO3+,MO5+,MO6+", 
-                            Lights: "6-6-6-6-2", PogashenieLights: "6-6-6-6-1", ARSCodes: "22224", RezabCommand: "suka"
+                            Lights: "6-6-6-6-2", ARSCodes: "22224" //, PogashenieLights: "6-6-6-6-1"
                         },
                         {
                             RouteName: "MO1-4", NextSignal: "MOFIX3", Manual: true,
                             EnRou: true, PRou: "4", Switches: "MO1-,MO3-,MO5+,MO6-", 
-                            Lights: "6-6-6-6-6-2", PogashenieLights: "6-6-6-6-6-1", ARSCodes: "222224", RezabCommand: "suka"
+                            Lights: "6-6-6-6-6-2", ARSCodes: "222224" //, PogashenieLights: "6-6-6-6-6-1"
                         }
                     ]
                 } 
