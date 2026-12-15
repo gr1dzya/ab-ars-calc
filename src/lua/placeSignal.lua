@@ -121,6 +121,44 @@ end
     return position, angles
 end]]
 
+local function setPogashenieLights(Lights, blueLight, keepRY, laterBlue)       
+    local parts = string.Explode("-", Lights) 
+    local first = parts[1]
+    local second = keepRY and parts[2] or first
+    local out = { first }
+    
+    if first and second then
+        for i = 2, #parts do
+            if parts[i] == second then
+                out[#out + 1] = second
+            else
+                break
+            end
+        end
+        out[#out + 1] = blueLight
+    end
+
+    if laterBlue then
+        for k = 1, laterBlue do
+            table.insert(out, k, first)
+        end
+    end
+    
+    return table.concat(out, "-")
+end
+
+local function reducere(ARSCodes)
+    local parts = string.Explode("", ARSCodes)
+    local out = {}
+
+    for i = 1, #parts do
+        if tonumber(parts[i]) > 4 then break end
+        out[i] = parts[i]
+    end
+    
+    return table.concat(out, "")
+end
+
 local function editParams(options)
 	local Params = {}
 	Params.SpawnRC = true
@@ -188,6 +226,13 @@ local function placeSignal(position, angles, options)
     --        Lights = options.Lights,
     --    },
     --})
+    if options.PogashenieLights then -- замена линз при погашении
+        local Routes = istable(options.PogashenieLights[2]) and options.PogashenieLights[2] or {1}
+
+        for _, v in ipairs(Routes) do
+            ent.Routes[v].PogashenieLights = setPogashenieLights(ent.Routes[v].Lights, options.PogashenieLights[1], options.PogashenieLights[3], options.PogashenieLights[4])
+        end
+    end      
 
     if NEW_ERA then 
         ent.Params = editParams(options)
@@ -209,6 +254,16 @@ local function placeSignal(position, angles, options)
         end
         if DneprPogash then ent.Params.PogashenieDnepr = true end
     end
+
+    if options.Reducere then
+        local i = 2
+        ent.Routes[i] = ent.Routes[i] or {}
+        ent.Routes[i].NextSignal = ent.Routes[1].NextSignal
+        ent.Routes[i].Lights = ent.Routes[1].Lights
+        ent.Routes[i].PogashenieLights = ent.Routes[1].PogashenieLights
+        ent.Routes[i].ARSCodes = reducere(ent.Routes[1].ARSCodes)
+        ent.Routes[i].Switches = options.Reducere
+    end  
 
     --[[if R50_MODE then
         ent.IsolateSwitches = ent.IsolateSwitches or {}
