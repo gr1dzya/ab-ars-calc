@@ -1249,7 +1249,7 @@
 			"TrackPath": 2,
 			"PAStationHasSwtiches": true,
 			"PADeadlockEnd": 0,
-			"TrackX": 7271.015,
+			"TrackX": 7268.815,
 			"PAStationRightDoors": true,
 			"PALastStation": true,
 			"PAStationID": 552,

@@ -3,7 +3,7 @@
 local NEW_ERA = true
 local pogashenie = true
 local TwoToSix = false
-local DneprPogash = fatruelse
+local DneprPogash = false
 local sigType = 6
 local PogashenieCommand = 'suka'
 
@@ -152,14 +152,17 @@ local function reducere(ARSCodes)
     local out = {}
 
     for i = 1, #parts do
-        if tonumber(parts[i]) > 4 then break end
+        if tonumber(parts[i]) >= 4 then
+            out[i] = '4'
+            break 
+        end
         out[i] = parts[i]
     end
     
     return table.concat(out, "")
 end
 
-local function editParams(options)
+local function editParams(options, arsBackName)
 	local Params = {}
 	Params.SpawnRC = true
 	if options.Led then Params.Led = true end 
@@ -169,8 +172,8 @@ local function editParams(options)
 	if options.LetterK then Params.LetterK = true end 
 	if options.ColorLens then Params.ColorLens = true end 
 	if options.FrontArsName then Params.LetterL = options.FrontArsName else Params.LetterL = string.sub(options.Name, 3) end 
+	if options.LetterB then Params.LetterB = options.LetterB else Params.LetterB = tostring(arsBackName):upper() end 
 	if options.OnPoleZ then Params.OnPoleZ = options.OnPoleZ end 
-	if options.LetterB then Params.LetterB = options.LetterB end 
 	if options.Letter then Params.Letter = options.Letter end 
 	if options.Types then Params.Types = options.Types end 
 	if options.Krons then Params.Krons = options.Krons end 
@@ -195,7 +198,7 @@ local function editParams(options)
 	return Params
 end
 
-local function placeSignal(position, angles, options)
+local function placeSignal(position, angles, options, arsFrontName)
     local ent = ents.Create("gmod_track_signal")
     ent:SetPos(position)
     ent:SetAngles(angles)
@@ -228,14 +231,16 @@ local function placeSignal(position, angles, options)
     --})
     if options.PogashenieLights then -- замена линз при погашении
         local Routes = istable(options.PogashenieLights[2]) and options.PogashenieLights[2] or {1}
+        local cleanStr = ent.LensesStr:gsub("[^BWRYGX]", "")
+        local pos = cleanStr:find(options.PogashenieLights[1], 1, true)
 
         for _, v in ipairs(Routes) do
-            ent.Routes[v].PogashenieLights = setPogashenieLights(ent.Routes[v].Lights, options.PogashenieLights[1], options.PogashenieLights[3], options.PogashenieLights[4])
+            ent.Routes[v].PogashenieLights = setPogashenieLights(ent.Routes[v].Lights, pos, options.PogashenieLights[3], options.PogashenieLights[4])
         end
     end      
 
     if NEW_ERA then 
-        ent.Params = editParams(options)
+        ent.Params = editParams(options, arsFrontName)
         ent.SignalType = options.SignalType ~= 0 and options.SignalType or sigType 
         if SOKOLKA and (ent.Name == '162M' or ent.Name == '171M') then ent.Params.Street = true end
     else 
@@ -362,7 +367,7 @@ local function importSignalData(fileName, trackID, deleteAutostop)
     Metrostroi.PostSignalInitialize()
     local json = file.Read("metrostroi_data/calc/" .. fileName, "DATA")
     local signals = util.JSONToTable(json)
-    for _, signal in pairs(signals) do
+    for k, signal in pairs(signals) do
         local rerailTrace = getSignalTrackRerailTrace(trackID, signal.x, signal.Back or false)
         if not rerailTrace then
             print("Failed to get rerail trace for signal: ", signal.Name)
@@ -388,7 +393,7 @@ local function importSignalData(fileName, trackID, deleteAutostop)
         --    end
 
             local position, angles = getSignalTrackPositionAngles(rerailTrace)
-            placeSignal(position, angles, signal)
+            placeSignal(position, angles, signal, k)
         end
     end
 
@@ -434,6 +439,7 @@ importSignalData("signals-loopline-2.json", 2, true)
 importSignalData("loopline_ADD2.json", 2, false)
 importSignalData("signals-loopline-3.json", 8, false)]]
 
+--[[
 importSignalData("signals-crossline-redux_pony10-1.json", 6, true)
 importSignalData("signals-crossline-redux_pony10-2.json", 7, true)
 importSignalData("REDUX1_ADD.json", 6, false)
@@ -446,7 +452,7 @@ importSignalData("Redux_OL3.json", 8, false)
 importSignalData("Redux_PH3.json", 3, false)
 importSignalData("Redux_ML3.json", 9, false)
 importSignalData("Redux_ML4.json", 10, false)
-
+]]
 --[[
 importSignalData("signals-surface-1.json", 1, true)
 importSignalData("signals-surface-2.json", 2, true)
@@ -461,6 +467,12 @@ importSignalData("signals-surface-2_additional.json", 2, false)]]
 
 -- importSignalData("signals-kalina-1.json", 1, true)
 
---[[importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
+importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
 importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
-importSignalData("malina_FN3.json", 7, true)]]
+importSignalData("malina_ADD1.json", 1, false)
+importSignalData("malina_ADD2.json", 2, false)
+importSignalData("malina_FN3.json", 7, true)
+importSignalData("malina_ST3.json", 11, true)
+importSignalData("malina_ST4.json", 12, true)
+importSignalData("malina_BR13.json", 13, true)
+importSignalData("malina_BR14.json", 14, true)
