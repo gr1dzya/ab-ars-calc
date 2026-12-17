@@ -102,7 +102,7 @@ lines['neocrimson_pony10_new']['1'] = [
           Routes: [
             { RouteName: "PN1-1", Switches: "PN3+" },
             { RouteName: "PN1P", Switches: "PN3+", Lights: "6-64", ARSCodes: "200004", NextSignal: "*", Manual: true },
-            { RouteName: "PN1-V", Switches: "PN3+", Lights: "6-64-64-64-64-64-64-64-2", ARSCodes: "200004446", NextSignal: "*", Manual: true },
+            { RouteName: "PN1-V", Switches: "PN3+", Lights: "6-64-64-64-64-64-64-64-2", ARSCodes: "200004446", NextSignal: "*", Manual: true, PRou: "V" },
             { Switches: "PN3-", Lights: "6", ARSCodes: "2" },
           ]
         } 
@@ -274,6 +274,7 @@ lines['neocrimson_pony10_new']['1'] = [
       { joint: '659а', name: 'ФН-653Д',lenses: 'YYGRw', autostop: 1, guard: 80, service: 35, y: '653д', g: 'NEXT_y', gmod: { SignalType: 8, Pole: 1, ColorLens: true } },
       { joint: '657',  name: 'ФН-653', lenses: 'YG-Rw', autostop: 1, guard: 80, y: '653', g: '651', shift: 20, gmod: { Pole: 1, ColorLens: true, Routes: [{ PogashenieLights: "3-2" }] } },
       { joint: '653',  name: 'ФН-651М',lenses:   'x',   autostop: 3, guard: 35 },
+      { joint: '655', name: 'ОП', lenses: 'XR', autostop: 3, back: true, row: 3.7, gmod: { name: 'FNOP', Letter: "OP", DTM: true, noPogashenie: true } },
     ]
   },
   {
@@ -291,7 +292,7 @@ lines['neocrimson_pony10_new']['1'] = [
     joints: [
       { x: -2.75, name: '653д', limit: 0, gmod: { Kanava: true } },
       { x: -2.75 + 62.5, name: '653', limit: 60, later: { 60: 1 } },
-      { x: -2.75 + 62.5 + 75, name: '651', limit: 60, later: { 40: 1, 60: 1 } },
+      { x: -2.75 + 62.5 + 75, name: '651', limit: 60, later: { 40: 1, 60: 1 }, gmod: { RouteNumber: "1", Routes: [{  }, { Switches: "FN1-", ARSCodes: "4" }] } },
       { x: -2.75 + 62.5 + 75 + 75, name: '651а', limit: 60, later: { 40: 2, 60: 1 } },
       { x: -2.75 + 62.5 + 75 + 75 + 200, name: '649', limit: 60, later: { 40: 1 } },
       { x: -2.75 + 62.5 + 75 + 75 + 200 + 250 + 25, name: '649а', limit: 80 },
@@ -311,14 +312,15 @@ lines['neocrimson_pony10_new']['1'] = [
     signals: [
       { joint: '653',  name: 'ФН-651М',lenses:  'ZWY-GRw',   autostop: 3, guard: 35, service: 35, g: '651а', 
         gmod: { 
+            PogashenieLights: ['G', [1], true], LensesStr: "XWY-13-GRW", Krons: "LN",
             Routes: [
                 {   RouteName: "FN1-1", Switches: "FN1+" }, 
                 {
-                    Switches: "FN1-,FN3-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "3"
+                    Switches: "FN1-,FN3+", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "3"
                 },
                 {
                     RouteName: "FN1-3", NextSignal: "FNFIX3", Manual: true, 
-                    Switches: "FN1-,FN3-", Lights: "5-5-5-2", ARSCodes: "2224" 
+                    Switches: "FN1-,FN3+", Lights: "5-5-5-5-2", ARSCodes: "22224" 
                 },
                 {   RouteName: "FN1P", Lights: "5-53", Switches: "FN1+", ARSCodes: "24", NextSignal: "*", Manual: true }
             ]
@@ -330,7 +332,7 @@ lines['neocrimson_pony10_new']['1'] = [
       { joint: '645',  name: 'СТ-641М',lenses:  'ZYY-GRw',   autostop: 1, guard: 80, service: 35, y: '641', yg: 'NEXT_y', g: 'NEXT_yg' },
       { joint: '643',  name: 'СТ-639', lenses:   'YG-Rw',    autostop: 1, guard: 80, service: 35, y: '639', yg: 'NEXT_y', g: 'NEXT_g' },
       { joint: '643а', name: 'СТ-637Д',lenses:   'YYGRw',    autostop: 1, guard: 70, service: 35, y: '637д', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1, ColorLens: true } },
-      { joint: '641',  name: 'СТ-637', lenses:   'YYG-Rw',   autostop: 1, guard: 70, yg: '637', shift: 15, gmod: { Pole: 1, ColorLens: true, Routes: [{ PogashenieLights: "3-2" }] } },
+      { joint: '641',  name: 'СТ-637', lenses:   'YYG-Rw',   autostop: 1, guard: 70, yg: '637', shift: 15, gmod: { Pole: 1, ColorLens: true, PogashenieLights: ['G'] } },
       { joint: '637',  name: 'СТ-635', lenses:  'WZY-ZRW',   guard: 35, autostop: 3, 
                 gmod: { 
                   LensesStr: "WXY-1-XRW-34", Krons: "MNMN", LetterK: true,

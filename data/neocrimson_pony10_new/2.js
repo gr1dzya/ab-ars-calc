@@ -4,7 +4,7 @@ lines['neocrimson_pony10_new']['2'] = [
     {
         name: 'Сталинская',
         interval: 44,
-        arsDrawBreakpoint: 10,
+        arsDrawBreakpoint: 11,
         arsAllSteps: false,
         tStay: 25,
         modes: {
@@ -16,12 +16,13 @@ lines['neocrimson_pony10_new']['2'] = [
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 - 50 - 50 - 62.5, name: '640', limit: 0 },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 - 50 - 50, name: '642', limit: 40 },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 - 50, name: '644', limit: 40, gmod: { Kanava: true } },
-            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225, name: '646', limit: 60, later: { 60: 1 } },
-            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50, name: '648', limit: 80, later: { 40: 2, 60: 1, 70: 1 } },
-            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50 + 75, name: '648а', limit: 80, later: { 40: 1, 60: 1 } },
-            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50 + 75 + 62.5, name: '648б', limit: 80, later: { 40: 1 } },
-            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 275, name: '648в', limit: 80 },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225, name: '646', limit: 60, later: { 60: 3 } },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50, name: '648', limit: 80, later: { 40: 4, 60: 3, 70: 3, 80: 2 } },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50 + 75, name: '648а', limit: 80, later: { 40: 3, 60: 3, 70: 2, 80: 2 } },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 400 - 225 + 50 + 75 + 62.5, name: '648б', limit: 80, later: { 40: 3, 60: 2, 70: 2, 80: 2 } },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 275, name: '648в', limit: 80, later: { 40: 2, 60: 2, 70: 1 } },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 12.5, name: '650д', limit: 80 },
+            { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 200 - 325 - 12.5 + 50, name: '650да', limit: 80, gmod: { Reducere: "ST8-", RouteNumber: "2" } },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100 - 225 - 50 + 12.5 - 50, name: '650', limit: 80, gmod: { Reducere: "ST8-" } },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100 - 100, name: '650а', limit: 80 },
             { x: 1631 + 1903.5 - 100 - 75 - 75 - 75 - 250 - 350 - 425 - 500 - 50 - 50 - 75 - 100 - 100, name: '650б', limit: 70 },
@@ -36,12 +37,38 @@ lines['neocrimson_pony10_new']['2'] = [
         ],
         signals: [
             { joint: '642',  name:  '646',   lenses: 'YZY-GR', autostop: 3, guard: 60, y: '646', gmod: { LensesStr: "YXY-XR", Pole: 1 } },
-            { joint: '646',  name: 'СТ-648', lenses: 'WYG-Rw', autostop: 3, guard: 35, service: 80, g: '650д', gmod: { Krons: "MM", LetterK: true } },
-            { joint: '648в', name: 'СТ-650Д', lenses: 'WYYGRw', autostop: 3, guard: 80, service: 80, y: '650д', g: "NEXT_g", left: true, gmod: { SignalType: 8, Pole: 1 } },
-            { joint: '650д', name: 'СТ-650', lenses: 'WYG-Rw', autostop: 1, guard: 80, service: 80, g: '650в', left: true, gmod: { PogashenieLights: ["G"] } },
+            { joint: '646',  name: 'СТ-648', lenses: 'WYG-Rw', autostop: 3, guard: 35, service: 80, g: '650да', 
+                gmod: { 
+                    Krons: "MM", LetterK: true, LensesStr: 'WYG-M-RW', Krons: "LNS",
+                    Routes: [
+                      { RouteName: "ST2-2" },
+                      { RouteName: "ST2-V", Manual: true, NextSignal: "*", ARSCodes: "204446", Lights: "4-42-42-42-42-42-1" },
+                    ]
+                } 
+            },
+            { joint: '648в', name: 'СТ-650Д', lenses: 'WYYGRw', autostop: 3, guard: 80, service: 80, y: '650да', g: "NEXT_g", left: true, 
+                gmod: { 
+                    SignalType: 8, Pole: 1,
+                    Routes: [
+                      { RouteName: "ST2-2", Switches: "ST8+" },
+                      { Switches: "ST8-", ARSCodes: "2", Lights: "5" },
+                      { RouteName: "ST2-V", Manual: true, NextSignal: "*", Switches: "ST8+", ARSCodes: "2222228", Lights: "5-5-5-5-5-5-1" },
+                    ]
+                } 
+            },
+            { joint: '650д', name: 'СТ-650', lenses: 'WYG-Rw', autostop: 1, guard: 80, service: 80, g: '650в', left: true, 
+                gmod: { 
+                    PogashenieLights: ["G", [1], false, 1], LensesStr: 'WYG-M-RW', Krons: "LNS",
+                    Routes: [
+                      { RouteName: "ST2-2", Switches: "ST8+", PRou: "2" },
+                      { Switches: "ST8-", ARSCodes: "2", Lights: "4" },
+                      { RouteName: "ST2-V", Manual: true, NextSignal: "*", Switches: "ST8+", PRou: "V", ARSCodes: "222228", Lights: "4-4-4-4-4-1" },
+                    ]
+                } 
+            },
             { joint: '650б', name: 'ФН-652',  lenses: 'YG-Rw',  autostop: 1, guard: 80, service: 35, y: '652а', yg: "NEXT_y", g: "NEXT_g", left: true },
             { joint: '650в', name: 'ФН-654д', lenses: 'YYGRw',  autostop: 1, guard: 70, service: 35, y: '654д', g: "NEXT_y", left: true, gmod: { SignalType: 8, LetterK: true, Pole: 1 } },
-            { joint: '652',  name: 'ФН-654',  lenses: 'YYG-Rw', autostop: 3, guard: 60, y: '654', yg: '656', left: true, gmod: { Krons: "MM", PogashenieLights: ['G'] } },
+            { joint: '652',  name: 'ФН-654',  lenses: 'YYG-Rw', autostop: 3, guard: 60, y: '654', yg: '656', left: true, gmod: { Krons: "MM", PogashenieLights: ['G'], Routes: [{ RouteName: "FN2-2", Switches: "FN2+" }, { Switches: "FN2-", Lights: "4", ARSCodes: "2" }] } },
             { joint: '654',  name:   '656',   lenses:   'x',    autostop: 3, guard: 35 },
         ],
     },
@@ -86,7 +113,7 @@ lines['neocrimson_pony10_new']['2'] = [
     {
         name: 'Славутич',
         interval: 44,
-        arsDrawBreakpoint: 7,
+        arsDrawBreakpoint: 8,
         arsAllSteps: false,
         tStay: 25,
         modes: {
@@ -96,10 +123,11 @@ lines['neocrimson_pony10_new']['2'] = [
         },
         joints: [
             { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475 - 100, name: '664', limit: 0 },
-            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475, name: '664а', limit: 60, later: { 60: 2 } },
-            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475 + 50, name: '666', limit: 80, later: { 40: 2, 60: 2, 70: 2, 80: 2 } },
-            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475 + 50 + 75, name: '666а', limit: 80, later: { 40: 2, 60: 2, 70: 2, 80: 2 } },
-            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 25, name: '666б', limit: 80, later: { 40: 1, 60: 1 } },
+            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475, name: '664а', limit: 60, later: { 60: 3 } },
+            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475 + 50, name: '666', limit: 80, later: { 40: 3, 60: 3, 70: 3, 80: 2 } },
+            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 475 + 50 + 75, name: '666а', limit: 80, later: { 40: 3, 60: 2, 70: 2, 80: 2 } },
+            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 25 - 125, name: '666б', limit: 80, later: { 40: 2, 60: 1, 70: 1, 80: 1 } },
+            { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 25, name: '666в', limit: 80, later: { 40: 1, 60: 1 } },
             { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 62.5, name: '668', limit: 80 },
             { x: 1498 - 75 - 150 + 25 - 175 - 175 + 12.5, name: '668а', limit: 80 },
             { x: 1498 - 75 - 150 + 25 - 175 - 12.5, name: '670', limit: 70 },
@@ -111,10 +139,41 @@ lines['neocrimson_pony10_new']['2'] = [
             { x: 1498 + 50 + 75 + 125, name: '20а', limit: 0 },
         ],
         signals: [
-            { joint: '664а', name: 'МТ-666М',lenses: 'YG-RW', autostop: 1, guard: 35, service: 80, left: true, g: '668', gmod: { OW: "[-6 0 -10]", Krons: "LL" } },
-            { joint: '666б', name: 'МТ-668', lenses: 'YYG-RW', autostop: 3, guard: 80, service: 80, y: '668а', yg: 'NEXT_y', g: 'NEXT_g', gmod: { OW: "[-6.5 0 -10]" } },
-            { joint: '668',  name: 'МТ-670', lenses: 'YYY-GR-YW', autostop: 3, guard: 80, service: 35, y: '670', g: 'NEXT_g', gmod: { OW: "[-6.5 0 15]", Pole: 3, ColorLens: true, Krons: "SLM", PogashenieLights: ['G'] } },
-            { joint: '668а', name: 'МТ-672', lenses: 'YG-RW', autostop: 3, guard: 80, left: true, g: '672', gmod: { OW: "[7.5 0 -8]", ColorLens: true, PogashenieLights: ['G'] } },
+            { joint: '664а', name: 'МТ-666М',lenses: 'YG-RW', autostop: 1, guard: 35, service: 80, left: true, g: '668', 
+                gmod: { 
+                    OW: "[-6 0 -10]", Krons: "LNL", LensesStr: "YG-M-RW",
+                    Routes: [                            
+                        { EnRou: true, PRou: "2" },
+                        { NextSignal: "*", Switches: "MT4-,MT5+,MT7-", Lights: "3-31-31-31-31-31-31-31-2", ARSCodes: "2044446", EnRou: true, PRou: "1" },
+                        { NextSignal: "*", Switches: "MT4-,MT5-,MT7-", Lights: "3-31-31-31-31-31-31-2", ARSCodes: "2044446", EnRou: true, PRou: "D" },
+                    ]
+                } 
+            },
+            { joint: '666в', name: 'МТ-668', lenses: 'YYG-RW', autostop: 3, guard: 80, service: 80, y: '668а', yg: 'NEXT_y', g: 'NEXT_g', 
+                gmod: { 
+                    OW: "[-6.5 0 -10]",
+                    Routes: [                            
+                        { Switches: "MT4+" },
+                        { Switches: "MT4-", Lights: "4", ARSCodes: "2" },
+                        { NextSignal: "*", Switches: "MT4-,MT5+,MT7-", Lights: "4-4-4-4-1-1-13", ARSCodes: "206" },
+                        { NextSignal: "*", Switches: "MT4-,MT5-,MT7-", Lights: "4-4-4-1-13", ARSCodes: "206" },
+                    ]
+                } 
+            },
+            { joint: '668',  name: 'МТ-670', lenses: 'YYY-GR-YW', autostop: 3, guard: 80, service: 35, y: '670', g: 'NEXT_g', 
+                gmod: { 
+                    OW: "[-6.5 0 15]", Pole: 3, ColorLens: true, Krons: "SLNMN", PogashenieLights: ['G'], LensesStr: "YYY-GR-12-YW-D",
+                    Routes: [
+                        { RouteName: "MT2-2", Switches: "MT4+" },
+                        { Switches: "MT4-", Lights: "5", ARSCodes: "2" },
+                        { Switches: "MT4-,MT5+,MT7-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "1" },
+                        { Switches: "MT4-,MT5-,MT7-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "D" },
+                        { RouteName: "MT2-1-2", NextSignal: "MTFIX1", Switches: "MT4-,MT5+,MT7-", Lights: "5-5-5-5-5-36", ARSCodes: "2", Manual: true, EnRou: true, PRou: "1"  },
+                        { RouteName: "PTO-2", NextSignal: "MT7M", Switches: "MT4-,MT5-,MT7-", Lights: "5-5-5-36", ARSCodes: "2", Manual: true, EnRou: true, PRou: "D" },      
+                    ]
+                } 
+            },
+            { joint: '668а', name: 'МТ-672', lenses: 'YG-RW', autostop: 3, guard: 80, left: true, g: '672', gmod: { OW: "[7.5 0 -8]", ColorLens: true, PogashenieLights: ['G'], Routes: [{ RouteName: "MT2-2", Switches: "MT2+" }, { Switches: "MT2-", Lights: "3", ARSCodes: "2" }] } },
             { joint: '670',  name: '14',  lenses: 'YGR',  autostop: 3, guard: 70, y: '14', g: 'NEXT_g', gmod: { OW: "[-6.5 0 -10]" , ColorLens: true } },
             { joint:  '14',  name: '16',  lenses: 'GR',  autostop: 1, guard: 60, noYR: true, g: '16', gmod: { OW: "[-5 0 -15]", ColorLens: true } },
             { joint:  '16',  name: '18',  lenses: 'GR', autostop: 3, guard: 60, noYR: true, left: true, g: '18', gmod: { OW: "[-7 0 -10]", ColorLens: true } },
