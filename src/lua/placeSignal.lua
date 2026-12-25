@@ -1,10 +1,10 @@
  --local R50_MODE = false
 --local RAYS = false
 local NEW_ERA = true
-local pogashenie = true
-local TwoToSix = false
+local pogashenie = false
+local TwoToSix = true
 local DneprPogash = false
-local sigType = 6
+local sigType = 8
 local PogashenieCommand = 'suka'
 
 local angle_mirror = Angle(0, 180, 0)
@@ -221,7 +221,7 @@ local function placeSignal(position, angles, options, arsFrontName)
     if options.Double then ent.Double = options.Double end
     if options.Left then ent.Left = options.Left end
     if not NEW_ERA and options.Kanava then ent.Left = true end
-	if TwoToSix then ent.TwoToSix = true end
+	if options.TwoToSix ~= false and TwoToSix then ent.TwoToSix = true end
 	ent.Routes = options.Routes --({
     --    {
     --        NextSignal = "*",
@@ -401,6 +401,57 @@ local function importSignalData(fileName, trackID, deleteAutostop)
     Metrostroi.PostSignalInitialize()
 end
 
+
+--[[
+local element = '2'
+
+local data = {
+    "2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-1", 
+    '004467', '004467', '004467', '00447', '0046'
+}
+
+local _, count = string.gsub(data[1], element, "")
+local result = string.rep("0", count) .. "4"
+print(result)
+
+local function printTrackData(inputTable)
+    local patternStr = inputTable[1]
+    local delayCount = 0
+    for part in string.gmatch(patternStr, "[^%-]+") do
+        if part == element then
+            delayCount = delayCount + 1
+        end
+    end
+
+    local occupancy = 0
+    for i = #inputTable, 2, -1 do
+        local str = inputTable[i]
+
+        if i == 2 then
+            print(str)
+        else
+            local charPos = occupancy + 1 
+            
+            if charPos < #str then
+                local prefix = string.sub(str, 1, charPos - 1)
+                local targetChar = string.sub(str, charPos, charPos)
+                local maxChar = string.sub(str, -1) 
+
+                local delayedPart = string.rep(targetChar, delayCount + 1)
+                print(prefix .. delayedPart .. maxChar)
+            else
+                print(str)
+            end
+        end
+
+        occupancy = occupancy + 1
+    end
+end
+
+printTrackData(data)
+
+]]
+
 --[[concommand.Add( "metrostroi_signal_import", function(ply, args)
     if IsValid(ply) and not ply:IsAdmin() then return end
     importSignalData(args[1], tonumber(args[2]))
@@ -466,7 +517,11 @@ importSignalData("signals-surface-2_additional.json", 2, false)]]
 --importSignalData("SAMARA_2ADD.json", 2, false)
 
 -- importSignalData("signals-kalina-1.json", 1, true)
-
+ importSignalData("signals-crossline_pony10-1.json", 7, true)
+ importSignalData("signals-crossline_pony10-2.json", 8, true)
+ importSignalData("cros_PTOD.json", 9, true)
+ importSignalData("cros_PTOD2.json", 14, true)
+--[[
 importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
 importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
 importSignalData("malina_ADD1.json", 1, false)
@@ -475,4 +530,4 @@ importSignalData("malina_FN3.json", 7, true)
 importSignalData("malina_ST3.json", 11, true)
 importSignalData("malina_ST4.json", 12, true)
 importSignalData("malina_BR13.json", 13, true)
-importSignalData("malina_BR14.json", 14, true)
+importSignalData("malina_BR14.json", 14, true)]]
