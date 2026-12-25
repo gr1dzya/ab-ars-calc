@@ -39,7 +39,7 @@ lines['neocrimson_pony10_new']['2'] = [
             { joint: '642',  name:  '646',   lenses: 'YZY-GR', autostop: 3, guard: 60, y: '646', gmod: { LensesStr: "YXY-XR", Pole: 1 } },
             { joint: '646',  name: 'СТ-648', lenses: 'WYG-Rw', autostop: 3, guard: 35, service: 80, g: '650да', 
                 gmod: { 
-                    Krons: "MM", LetterK: true, LensesStr: 'WYG-M-RW', Krons: "LNS",
+                    Krons: "MM", LetterK: true,
                     Routes: [
                       { RouteName: "ST2-2" },
                       { RouteName: "ST2-V", Manual: true, NextSignal: "*", ARSCodes: "204446", Lights: "4-42-42-42-42-42-1" },
@@ -130,8 +130,8 @@ lines['neocrimson_pony10_new']['2'] = [
             { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 250 - 37.5 - 25, name: '666в', limit: 80, later: { 40: 1, 60: 1 } },
             { x: 1498 - 75 - 150 + 25 - 175 - 175 - 125 - 62.5, name: '668', limit: 80 },
             { x: 1498 - 75 - 150 + 25 - 175 - 175 + 12.5, name: '668а', limit: 80 },
-            { x: 1498 - 75 - 150 + 25 - 175 - 12.5, name: '670', limit: 70 },
-            { x: 1498 - 75 - 150 + 25 - 75, name: '672', limit: 60 },
+            { x: 1498 - 75 - 150 + 25 - 175 - 12.5, name: '670', limit: 70, gmod: { Reducere: "MT2-" } },
+            { x: 1498 - 75 - 150 + 25 - 75, name: '672', limit: 60, gmod: { Reducere: "MT2-" } },
             { x: 1498 - 75 - 112.5, name: '14', limit: 60, later: { 40: 1 } },
             { x: 1498 - 75, name: '16', limit: 60, later: { 40: 1 } },
             { x: 1498 + 50 + 12.5, name: '18', limit: 40 },
@@ -168,8 +168,8 @@ lines['neocrimson_pony10_new']['2'] = [
                         { Switches: "MT4-", Lights: "5", ARSCodes: "2" },
                         { Switches: "MT4-,MT5+,MT7-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "1" },
                         { Switches: "MT4-,MT5-,MT7-", Lights: "5", ARSCodes: "2", EnRou: true, PRou: "D" },
-                        { RouteName: "MT2-1-2", NextSignal: "MTFIX1", Switches: "MT4-,MT5+,MT7-", Lights: "5-5-5-5-5-36", ARSCodes: "2", Manual: true, EnRou: true, PRou: "1"  },
-                        { RouteName: "PTO-2", NextSignal: "MT7M", Switches: "MT4-,MT5-,MT7-", Lights: "5-5-5-36", ARSCodes: "2", Manual: true, EnRou: true, PRou: "D" },      
+                        { RouteName: "MT2-1-2", NextSignal: "MTFIX1", Switches: "MT4-,MT5+,MT7-", Lights: "5-5-5-5-5-36", ARSCodes: "222224", Manual: true, EnRou: true, PRou: "1"  },
+                        { RouteName: "PTO-2", NextSignal: "MT7M", Switches: "MT4-,MT5-,MT7-", Lights: "5-5-5-36", ARSCodes: "2224", Manual: true, EnRou: true, PRou: "D" },      
                     ]
                 } 
             },
@@ -245,7 +245,7 @@ lines['neocrimson_pony10_new']['2'] = [
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5, name: '34', limit: 60 },
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 - 37.5, name: '34а', limit: 60 },
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 12.5, name: '36д', limit: 60 },
-            { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 37.5, name: '36', limit: 60 },
+            { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 37.5, name: '36', limit: 60, gmod: { Left: true } },
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 37.5 + 50 + 25, name: '38', limit: 40 },
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 37.5 + 62.5 + 75 - 37.5, name: '38д', limit: 0 },
             { x: 51 + 75 + 175 + 62.5 + 62.5 + 87.5 + 62.5 + 87.5 + 37.5 + 62.5 + 75 + 12.5, name: '2916', limit: 0 },

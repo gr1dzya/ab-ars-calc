@@ -170,10 +170,10 @@ lines['neocrimson_pony10_new']['1'] = [
     joints: [
       { x: 0.25, name: '19д', limit: 0, gmod: { Kanava: true } },
       { x: 0.25 + 62.5, name: '19', limit: 60, later: { 60: 4 } },
-      { x: 0.25 + 62.5 + 75, name: '17', limit: 60, later: { 40: 3, 60: 3 } },
-      { x: 0.25 + 62.5 + 75 + 87.5, name: '17а', limit: 60, later: { 40: 3, 60: 3 } },
+      { x: 0.25 + 62.5 + 75, name: '17', limit: 60, later: { 40: 3, 60: 3 }, gmod: { Reducere: "MT3-" } },
+      { x: 0.25 + 62.5 + 75 + 87.5, name: '17а', limit: 60, later: { 40: 3, 60: 3 }, gmod: { Reducere: "MT3-" } },
       { x: 0.25 + 62.5 + 75 + 87.5 + 175, name: '17б', limit: 60, later: { 40: 2, 60: 1 } },
-      { x: 0.25 + 62.5 + 75 + 87.5 + 175 + 87.5, name: '17в', limit: 80, gmod: { RouteNumber: "F" } },
+      { x: 0.25 + 62.5 + 75 + 87.5 + 175 + 87.5, name: '17в', limit: 80, gmod: { RouteNumber: "F", Reducere: "MT3-" } },
       { x: 0.25 + 62.5 + 75 + 87.5 + 200 + 200 - 12.5 - 12.5 - 12.5, name: '15', limit: 80 },
       { x: 0.25 + 62.5 + 75 + 87.5 + 200 + 200 - 12.5 - 12.5 + 50, name: '15а', limit: 80 },
       { x: 0.25 + 62.5 + 75 + 87.5 + 200 + 150 + 350, name: '673', limit: 80 },
@@ -259,7 +259,7 @@ lines['neocrimson_pony10_new']['1'] = [
       { x: 1944 - 2.75 - 75 - 75 - 75, name: '659а', limit: 80 },
       { x: 1944 - 2.75 - 75 - 62.5, name: '657', limit: 80 },
       { x: 1944 - 2.75 - 62.5, name: '655', limit: 70 },
-      { x: 1944 - 2.75, name: '653д', limit: 60, gmod: { Kanava: true } },
+      { x: 1944 - 2.75, name: '653д', limit: 60, gmod: { Kanava: true, Routes: [{},{Switches: "FN1-", ARSCodes: "0", NextSignal: "RCST13FIX3"}] } },
       { x: 1944 - 2.75 + 62.5, name: '653', limit: 40 },
       { x: 1944 - 2.75 + 62.5 + 75, name: '651', limit: 0 },
       { x: 1944 - 2.75 + 62.5 + 75 + 75, name: '651а', limit: 0 },
@@ -303,7 +303,7 @@ lines['neocrimson_pony10_new']['1'] = [
       { x: 1784.75 - 25 - 62.5 - 75 - 100 - 12.5 + 87.5, name: '643а', limit: 80 },
       { x: 1784.75 - 25 - 62.5 - 75 + 50, name: '641', limit: 70 },
       { x: 1784.75 - 25 - 25, name: '639', limit: 60 },
-      { x: 1784.75 - 12.5, name: '637д', limit: 60, gmod: { Kanava: true } },
+      { x: 1784.75 - 12.5, name: '637д', limit: 60, gmod: { Kanava: true, Routes: [{},{Switches: "ST1-", ARSCodes: "0", NextSignal: "RCST13FIX3"}] } },
       { x: 1784.75 - 25 + 62.5, name: '637', limit: 40 },
       { x: 1784.75 - 25 + 62.5 + 75, name: '635', limit: 40, gmod: { Routes: [{}, {Switches:"ST1-", ARSCodes:"4"}] } },
       { x: 1784.75 - 25 + 62.5 + 75 + 87.5, name: '635а', limit: 40, later: { 40: -1 } },
@@ -352,13 +352,13 @@ lines['neocrimson_pony10_new']['1'] = [
                         },
                         {
                             RouteName: "ST1-3", NextSignal: "STFIX3", Manual: true,
-                            EnRou: true, PRou: "3", Switches: "ST1-,ST3+,ST5+,ST6+", 
-                            Lights: "5-5-5-5-1", ARSCodes: "22224"
+                            EnRou: true, PRou: "3", Switches: "ST1-,ST3+,ST5+,ST6+,ST4+", 
+                            Lights: "5-5-5-53-1", ARSCodes: "22224"
                         },
                         {
                             RouteName: "ST1-4", NextSignal: "STFIX3", Manual: true,
-                            EnRou: true, PRou: "4", Switches: "ST1-,ST3-,ST5+,ST6-", 
-                            Lights: "5-5-5-5-5-1", ARSCodes: "222224"
+                            EnRou: true, PRou: "4", Switches: "ST1-,ST3-,ST6-,ST5+,ST4-", 
+                            Lights: "5-5-5-5-53-1", ARSCodes: "222224"
                         }
                     ]
                 } 
