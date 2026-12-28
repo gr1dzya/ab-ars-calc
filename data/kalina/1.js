@@ -50,13 +50,13 @@ lines['kalina']['1'] = [
             { joint: '867', name: '811', lenses: 'YYGR',  guard: 80, service: 35, autostop: 3, y: '873',  yg: 'NEXT_y', g: 'NEXT_yg', gmod: { SignalType: 8, Pole: 1 } },   
             { joint: '869', name: 'НВ-813', lenses: 'YYGRW', guard: 80, service: 35, autostop: 3, left: true, y: '387',yg: 'NEXT_y', g: 'NEXT_g', gmod: { SignalType: 8, Pole: 1 } },   
             { joint: '871', name: 'НВ-815', lenses: 'YYGRW', guard: 80, service: 35, autostop: 3, left: true, y: '383', g: 'NEXT_g', gmod: { SignalType: 8, Pole: 1 } },   
-            { joint: '387', name: 'НВ-85',  lenses: 'BGRW',  noRY: true,  guard: 80, autostop: 3, shift: 16,  g: '381', gmod: { SignalType: 8, Pole: 1 } },   
+            { joint: '387', name: 'НВ-85',  lenses: 'GRW-BZ',  noRY: true,  guard: 80, autostop: 3, shift: 16,  g: '381', gmod: { SignalType: 8, Pole: 1 } },   
             { joint: '381', name: '379',lenses: 'X', guard: 35, autostop: 3 },   
         ]
     },
     {
         name: 'Новогеево',
-        arsDrawBreakpoint: 6,
+        arsDrawBreakpoint: 9,
         arsAllSteps: false,
         tStay: 25,
         K: 1,
@@ -101,7 +101,7 @@ lines['kalina']['1'] = [
         ],
     },
     {
-        name: 'Пэроуо',
+        name: 'Херово',
         arsDrawBreakpoint: 7,
         arsAllSteps: false,
         tStay: 25,
@@ -166,7 +166,7 @@ lines['kalina']['1'] = [
         ],
     },
     {
-        name: 'Шоссе Энтузиастоу',
+        name: 'Шоссе Пидерастов',
         arsDrawBreakpoint: 7,
         arsAllSteps: false,
         tStay: 25,
@@ -212,7 +212,7 @@ lines['kalina']['1'] = [
         ],
     },
     {
-        name: 'Аваиамоторная',
+        name: 'Аваиапозорная',
         arsDrawBreakpoint: 8,
         arsAllSteps: false,
         tStay: 30,
@@ -263,7 +263,7 @@ lines['kalina']['1'] = [
         ],
     },
     {
-        name: 'Площадь Ильича',
+        name: 'Лошадь Ильича',
         arsDrawBreakpoint: 6,
         arsAllSteps: false,
         tStay: 30,
@@ -284,7 +284,7 @@ lines['kalina']['1'] = [
         ],
     },
     {
-        name: 'Марксистская',
+        name: 'Расистская',
         arsDrawBreakpoint: 7,
         tStay: 30,
         K: 1.5,
