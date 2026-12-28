@@ -1,16 +1,171 @@
  --local R50_MODE = false
 --local RAYS = false
 local NEW_ERA = true
-local pogashenie = false
-local TwoToSix = true
-local DneprPogash = false
-local sigType = 8
+local importSignalData
+
+local function PlaceSurface()
+    importSignalData("signals-surface-1.json", 1, true)
+    importSignalData("signals-surface-2.json", 2, true)
+    importSignalData("signals-surface-1_additional.json", 1, false)
+    importSignalData("signals-surface-2_additional.json", 2, false)
+end
+
+local function PlaceImaga()
+    importSignalData("signals-imagine-1.json", 9, true)
+    importSignalData("signals-imagine-2.json", 1, true)
+    importSignalData("IMAGINE_ME3.json", 3, true)
+    importSignalData("IMAGINE_ME4.json", 2, true)
+    importSignalData("signals-imagine-1_additional.json", 9, false)
+    importSignalData("signals-imagine-2_additional.json", 1, false)
+end
+
+local function PlaceSokolka()
+    importSignalData("signals-sokolka-1.json", 1, true)
+    importSignalData("signals-sokolka-2.json", 2, true)
+    importSignalData("signals-sokolka-1_additional.json", 1, false)
+    importSignalData("signals-sokolka-2_additional.json", 2, false)
+    importSignalData("sokolka_UN3.json", 4, true)
+    importSignalData("sokolka_UN4.json", 5, true)
+    importSignalData("sokolka_TP3.json", 7, true)
+end
+
+local function PlaceRedux()
+    importSignalData("signals-crossline-redux_pony10-1.json", 6, true)
+    importSignalData("signals-crossline-redux_pony10-2.json", 7, true)
+    importSignalData("REDUX1_ADD.json", 6, false)
+    importSignalData("REDUX2_ADD.json", 7, false)
+    importSignalData("Redux_MD3.json", 2, false)
+    importSignalData("Redux_MD4.json", 1, false)
+    importSignalData("Redux_OK3.json", 4, false)
+    importSignalData("Redux_OK4.json", 5, false)
+    importSignalData("Redux_OL3.json", 8, false)
+    importSignalData("Redux_PH3.json", 3, false)
+    importSignalData("Redux_ML3.json", 9, false)
+    importSignalData("Redux_ML4.json", 10, false)
+end
+
+local function PlaceSamara()
+    importSignalData("signals-samara-1.json", 1, true)
+    importSignalData("signals-samara-2.json", 2, true)
+    importSignalData("SAMARA_1ADD.json", 1, false)
+    importSignalData("SAMARA_2ADD.json", 2, false)
+end
+
+local function PlaceZaloopline()
+    importSignalData("signals-loopline-1.json", 1, true)
+    importSignalData("loopline_ADD1.json", 1, false)
+    importSignalData("loopline_PN3.json", 7, true)
+    importSignalData("loopline_PN4.json", 6, true)
+    importSignalData("loopline_KR3.json", 4, true)
+    importSignalData("loopline_KR4.json", 3, true)
+    importSignalData("loopline_PR21.json", 25, true)
+    importSignalData("loopline_VETKA1.json", 8, true)
+    importSignalData("loopline_VETKA2.json", 5, true)
+    importSignalData("signals-loopline-2.json", 2, true)
+    importSignalData("loopline_ADD2.json", 2, false)
+    importSignalData("signals-loopline-3.json", 8, false)
+end
+
+local function PlaceMalina()
+    importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
+    importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
+    importSignalData("malina_ADD1.json", 1, false)
+    importSignalData("malina_ADD2.json", 2, false)
+    importSignalData("malina_FN3.json", 7, true)
+    importSignalData("malina_ST3.json", 11, true)
+    importSignalData("malina_ST4.json", 12, true)
+    importSignalData("malina_BR13.json", 13, true)
+    importSignalData("malina_BR14.json", 14, true)
+end
+
+local function PlaceKalina()
+    importSignalData("signals-kalina-1.json", 1, true)
+end
+
+local function PlaceCrossline()
+    importSignalData("signals-crossline_pony10-1.json", 7, true)
+    importSignalData("signals-crossline_pony10-2.json", 8, true)
+    importSignalData("cros_PTOD.json", 9, true)
+    importSignalData("cros_PTOD2.json", 14, true)
+end
+
+local maps = {
+    gm_metro_surfacemetro_w = {
+        pogashenie = false,
+        TwoToSix = false,
+        DneprPogash = false,
+        sigType = 7,
+        func = PlaceSurface,
+    },
+    gm_metro_jar_imagine_line_v4 = {
+        pogashenie = true,
+        TwoToSix = false,
+        DneprPogash = false,
+        sigType = 6,    
+        func = PlaceImaga,    
+    },
+    gm_metro_sokolka = {
+        pogashenie = false,
+        TwoToSix = true,
+        DneprPogash = false,
+        sigType = 8,    
+        func = PlaceSokolka,    
+    },
+    gm_metro_crossline_r199h = {
+        pogashenie = true,
+        TwoToSix = false,
+        DneprPogash = false,
+        sigType = 6,    
+        func = PlaceRedux,    
+    },
+    gm_smr_1993 = {
+        pogashenie = false,
+        TwoToSix = true,
+        DneprPogash = false,
+        sigType = 8,    
+        func = PlaceSamara,    
+    },
+    gm_mus_loopline_r = {
+        pogashenie = true,
+        TwoToSix = false,
+        DneprPogash = true,
+        sigType = 6,    
+        func = PlaceZaloopline,    
+    },
+    gm_mustox_neocrimson_line_a = {
+        pogashenie = true,
+        TwoToSix = false,
+        DneprPogash = false,
+        sigType = 6,    
+        func = PlaceMalina,    
+    },
+    gm_metro_kalinin_v3 = {
+        pogashenie = true,
+        TwoToSix = false,
+        DneprPogash = true,
+        sigType = 6,    
+        func = PlaceKalina,    
+    },
+    gm_metro_crossline_n4a = {
+        pogashenie = false,
+        TwoToSix = true,
+        DneprPogash = false,
+        sigType = 8,    
+        func = PlaceCrossline,    
+    }
+}
+
+local curMap = game.GetMap()
+local pogashenie = maps[curMap].pogashenie
+local TwoToSix = maps[curMap].TwoToSix
+local DneprPogash = maps[curMap].DneprPogash
+local sigType = maps[curMap].sigType
 local PogashenieCommand = 'suka'
 
 local angle_mirror = Angle(0, 180, 0)
 
-local surface = false
-local SOKOLKA = false
+local surface = curMap == 'gm_metro_surfacemetro_w'
+local SOKOLKA = curMap == 'gm_metro_sokolka'
 
 local sokolka_st = {
     TP211 = "BWY-GRW",
@@ -147,13 +302,13 @@ local function setPogashenieLights(Lights, blueLight, keepRY, laterBlue)
     return table.concat(out, "-")
 end
 
-local function reducere(ARSCodes)
+local function reducere(ARSCodes, freq)
     local parts = string.Explode("", ARSCodes)
     local out = {}
 
     for i = 1, #parts do
-        if tonumber(parts[i]) >= 4 then
-            out[i] = '4'
+        if tonumber(parts[i]) >= freq then
+            out[i] = freq
             break 
         end
         out[i] = parts[i]
@@ -205,8 +360,8 @@ local function placeSignal(position, angles, options, arsFrontName)
     ent:Spawn()
 
     ent.Name = options.Name
+    if options.NonAutoStop and NEW_ERA then ent.NonAutoStop = options.NonAutoStop end
 	if options.RouteNumberSetup then ent.RouteNumberSetup = options.RouteNumberSetup end
-    if options.NonAutoStop then ent.NonAutoStop = options.NonAutoStop end
 	if options.RouteNumber then ent.RouteNumber = options.RouteNumber end
     if SOKOLKA and sokolka_st[options.Name] and not NEW_ERA then 
         ent.LensesStr = sokolka_st[options.Name]
@@ -262,12 +417,15 @@ local function placeSignal(position, angles, options, arsFrontName)
 
     if options.Reducere then
         local i = 2
+        local freq = istable(options.Reducere) and options.Reducere[2] or 4
+        local switch = istable(options.Reducere) and tostring(options.Reducere[1]) or options.Reducere
+
         ent.Routes[i] = ent.Routes[i] or {}
-        ent.Routes[i].NextSignal = ent.Routes[1].NextSignal
-        ent.Routes[i].Lights = ent.Routes[1].Lights
-        ent.Routes[i].PogashenieLights = ent.Routes[1].PogashenieLights
-        ent.Routes[i].ARSCodes = reducere(ent.Routes[1].ARSCodes)
-        ent.Routes[i].Switches = options.Reducere
+        ent.Routes[i].Lights  = ent.Routes[i].Lights  or ent.Routes[1].Lights
+        ent.Routes[i].ARSCodes = ent.Routes[i].ARSCodes or reducere(ent.Routes[1].ARSCodes, freq)
+        ent.Routes[i].Switches  = ent.Routes[i].Switches  or switch
+        ent.Routes[i].NextSignal = ent.Routes[i].NextSignal or ent.Routes[1].NextSignal
+        ent.Routes[i].PogashenieLights = ent.Routes[i].PogashenieLights or ent.Routes[1].PogashenieLights
     end  
 
     --[[if R50_MODE then
@@ -342,7 +500,7 @@ end
     ent:Spawn()
 end]]
 
-local function importSignalData(fileName, trackID, deleteAutostop)
+importSignalData = function(fileName, trackID, deleteAutostop)
     --for k, v in pairs(ents.FindByClass("gmod_scb_autostop")) do
     --    local signal = v.Signal
     --    if signal and signal.TrackPosition and signal.TrackPosition.path.id == trackID then v:Remove() end
@@ -374,7 +532,7 @@ local function importSignalData(fileName, trackID, deleteAutostop)
             continue
         end
 
-        if signal.IsAutostop then
+        if signal.IsAutostop and NEW_ERA then
         --    if R50_MODE then
         --        local position, angles = getAutostopTrackPositionAngles(rerailTrace)
         --        placeAutostop(position, angles, signal)
@@ -457,77 +615,4 @@ printTrackData(data)
     importSignalData(args[1], tonumber(args[2]))
 end )]]
 
---[[importSignalData("signals-sokolka-1.json", 1, true)
-importSignalData("signals-sokolka-2.json", 2, true)
-importSignalData("signals-sokolka-1_additional.json", 1, false)
-importSignalData("signals-sokolka-2_additional.json", 2, false)
-importSignalData("sokolka_UN3.json", 4, true)
-importSignalData("sokolka_UN4.json", 5, true)
-importSignalData("sokolka_TP3.json", 7, true)]]
-
-
-
---[[
-importSignalData("signals-imagine-1.json", 9, true)
-importSignalData("signals-imagine-2.json", 1, true)
-importSignalData("IMAGINE_ME3.json", 3, true)
-importSignalData("IMAGINE_ME4.json", 2, true)
-importSignalData("signals-imagine-1_additional.json", 9, false)
-importSignalData("signals-imagine-2_additional.json", 1, false)
-]]
-
---[[
-importSignalData("signals-loopline-1.json", 1, true)
-importSignalData("loopline_ADD1.json", 1, false)
-importSignalData("loopline_PN3.json", 7, true)
-importSignalData("loopline_PN4.json", 6, true)
-importSignalData("loopline_KR3.json", 4, true)
-importSignalData("loopline_KR4.json", 3, true)
-importSignalData("loopline_PR21.json", 25, true)
-importSignalData("loopline_VETKA1.json", 8, true)
-importSignalData("loopline_VETKA2.json", 5, true)
-importSignalData("signals-loopline-2.json", 2, true)
-importSignalData("loopline_ADD2.json", 2, false)
-importSignalData("signals-loopline-3.json", 8, false)]]
-
---[[
-importSignalData("signals-crossline-redux_pony10-1.json", 6, true)
-importSignalData("signals-crossline-redux_pony10-2.json", 7, true)
-importSignalData("REDUX1_ADD.json", 6, false)
-importSignalData("REDUX2_ADD.json", 7, false)
-importSignalData("Redux_MD3.json", 2, false)
-importSignalData("Redux_MD4.json", 1, false)
-importSignalData("Redux_OK3.json", 4, false)
-importSignalData("Redux_OK4.json", 5, false)
-importSignalData("Redux_OL3.json", 8, false)
-importSignalData("Redux_PH3.json", 3, false)
-importSignalData("Redux_ML3.json", 9, false)
-importSignalData("Redux_ML4.json", 10, false)
-]]
---[[
-importSignalData("signals-surface-1.json", 1, true)
-importSignalData("signals-surface-2.json", 2, true)
-importSignalData("signals-surface-1_additional.json", 1, false)
-importSignalData("signals-surface-2_additional.json", 2, false)]]
-
-
---importSignalData("signals-samara-1.json", 1, true)
---importSignalData("signals-samara-2.json", 2, true)
---importSignalData("SAMARA_1ADD.json", 1, false)
---importSignalData("SAMARA_2ADD.json", 2, false)
-
--- importSignalData("signals-kalina-1.json", 1, true)
- importSignalData("signals-crossline_pony10-1.json", 7, true)
- importSignalData("signals-crossline_pony10-2.json", 8, true)
- importSignalData("cros_PTOD.json", 9, true)
- importSignalData("cros_PTOD2.json", 14, true)
---[[
-importSignalData("signals-neocrimson_pony10_new-1.json", 1, true)
-importSignalData("signals-neocrimson_pony10_new-2.json", 2, true)
-importSignalData("malina_ADD1.json", 1, false)
-importSignalData("malina_ADD2.json", 2, false)
-importSignalData("malina_FN3.json", 7, true)
-importSignalData("malina_ST3.json", 11, true)
-importSignalData("malina_ST4.json", 12, true)
-importSignalData("malina_BR13.json", 13, true)
-importSignalData("malina_BR14.json", 14, true)]]
+if maps[curMap] then maps[curMap].func() else print('Current map is not in tge config') end
