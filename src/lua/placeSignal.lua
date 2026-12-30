@@ -96,6 +96,7 @@ local maps = {
         DneprPogash = false,
         sigType = 7,
         func = PlaceSurface,
+        folder = 'surface',
     },
     gm_metro_jar_imagine_line_v4 = {
         pogashenie = true,
@@ -103,13 +104,15 @@ local maps = {
         DneprPogash = false,
         sigType = 6,    
         func = PlaceImaga,    
+        folder = 'imaga',
     },
     gm_metro_sokolka = {
         pogashenie = false,
         TwoToSix = true,
         DneprPogash = false,
         sigType = 8,    
-        func = PlaceSokolka,    
+        func = PlaceSokolka,
+        folder = 'sokolka',
     },
     gm_metro_crossline_r199h = {
         pogashenie = true,
@@ -117,20 +120,23 @@ local maps = {
         DneprPogash = false,
         sigType = 6,    
         func = PlaceRedux,    
+        folder = 'redux',
     },
     gm_smr_1993 = {
         pogashenie = false,
         TwoToSix = true,
         DneprPogash = false,
         sigType = 8,    
-        func = PlaceSamara,    
+        func = PlaceSamara,  
+        folder = 'samara',  
     },
     gm_mus_loopline_r = {
         pogashenie = true,
         TwoToSix = false,
         DneprPogash = true,
         sigType = 6,    
-        func = PlaceZaloopline,    
+        func = PlaceZaloopline,  
+        folder = 'zaloopline',  
     },
     gm_mustox_neocrimson_line_a = {
         pogashenie = true,
@@ -138,13 +144,15 @@ local maps = {
         DneprPogash = false,
         sigType = 6,    
         func = PlaceMalina,    
+        folder = 'molina',
     },
     gm_metro_kalinin_v3 = {
         pogashenie = true,
         TwoToSix = false,
         DneprPogash = true,
         sigType = 6,    
-        func = PlaceKalina,    
+        func = PlaceKalina,  
+        folder = 'kalina',  
     },
     gm_metro_crossline_n4a = {
         pogashenie = false,
@@ -152,6 +160,7 @@ local maps = {
         DneprPogash = false,
         sigType = 8,    
         func = PlaceCrossline,    
+        folder = 'crossline',
     }
 }
 
@@ -166,6 +175,7 @@ local angle_mirror = Angle(0, 180, 0)
 
 local surface = curMap == 'gm_metro_surfacemetro_w'
 local SOKOLKA = curMap == 'gm_metro_sokolka'
+local kalina = curMap == 'gm_metro_kalinin_v3'
 
 local sokolka_st = {
     TP211 = "BWY-GRW",
@@ -191,6 +201,17 @@ local sokolka_st = {
     SP163M = "BWY-GRW",
     SPD = "BYW-YRW",
     SPV = "BW-RW-M",
+}
+
+local kalina_stay = {
+    ['81M'] = 'GR',
+    NV85 = 'GRW-BX',
+    ['379'] = true,
+    ['365M'] = true,
+    ["W'347"]  = 'YBG-Rw',
+    ['343Г'] = true,
+    ['331'] = true,
+    ['317'] = true,
 }
 
 local function getSignalTrackRerailTrace(trackID, x, isBack)
@@ -384,6 +405,12 @@ local function placeSignal(position, angles, options, arsFrontName)
     --        Lights = options.Lights,
     --    },
     --})
+    if kalina and TwoToSix then
+        if not kalina_stay[options.Name] then ent.ARSOnly = true 
+        elseif kalina_stay[options.Name] ~= true then ent.LensesStr = kalina_stay[options.Name] 
+        end
+    end
+
     if options.PogashenieLights then -- замена линз при погашении
         local Routes = istable(options.PogashenieLights[2]) and options.PogashenieLights[2] or {1}
         local cleanStr = ent.LensesStr:gsub("[^BWRYGX]", "")
@@ -523,9 +550,11 @@ importSignalData = function(fileName, trackID, deleteAutostop)
 
     Metrostroi.UpdateSignalEntities()
     Metrostroi.PostSignalInitialize()
-    local json = file.Read("metrostroi_data/calc/" .. fileName, "DATA")
+    local json = file.Read("metrostroi_data/calc/" .. maps[curMap].folder .. '/' .. fileName, "DATA")
     local signals = util.JSONToTable(json)
     for k, signal in pairs(signals) do
+        if signal.IsRay then continue end
+
         local rerailTrace = getSignalTrackRerailTrace(trackID, signal.x, signal.Back or false)
         if not rerailTrace then
             print("Failed to get rerail trace for signal: ", signal.Name)
